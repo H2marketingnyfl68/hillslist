@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://hillslist.com/">
 <meta property="og:title" content="Cyber Monday 2026 Sales: Hit, Split or Hold? | Hill's List">
 <meta property="og:description" content="Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. I read the fine print on 82 retailers and call each one: buy now, buy some, or wait.">
-<meta property="og:image" content="https://hillslist.com/og.png?v=6">
+<meta property="og:image" content="https://hillslist.com/og.png?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Cyber Monday 2026, the grand finale, at hillslist.com">
@@ -1469,7 +1469,7 @@ const UPDATES = {
   "rag & bone": {verdict:"hit", status:"confirmed", discount:30, checked:"Nov 28, 2026 · retailer site + brand email", source:"https://www.rag-bone.com/black-friday-sale/",
     offer:"Black Friday: 30% off everything, no exclusions, prices as marked, in U.S. rag & bone stores and at rag-bone.com (not outlets). The email said it runs through Nov 28 at 3 a.m. ET (may be extended); the site still shows it today. New: a Cyber Sale, up to 75% off. Excludes gift cards. Items 40% or more off are final sale. Free shipping and returns.",
     note:"Hit. rag & bone went to 30% off everything for Black Friday, no exclusions, and added a Cyber Sale up to 75% off. Shop it now.",
-    pick:{v:"hit", q:"rag & bone's Cyber Monday picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. rag & bone added a Cyber Sale, up to 75% off.", call:"Hit. It's the last hurrah at rag & bone, with its Cyber Sale up to 75% off. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
+    pick:{v:"hit", q:"rag & bone's Cyber Monday picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. rag & bone added a Cyber Sale, up to 75% off.", call:"Hit. It's the final stretch at rag & bone, with its Cyber Sale up to 75% off. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
   "The Home Depot": {verdict:"hit", status:"confirmed", discount:0, checked:"Nov 20, 2026 · retailer site", source:"https://www.homedepot.com/b/Black-Friday-Deals/N-5yc1vZ1z1zdoh",
     offer:"Black Friday savings are on now through Dec 2, in stores and online, including buy-one-get-one deals on select RYOBI, Milwaukee and DEWALT power tools. Stores are closed Thanksgiving and open at 6 a.m. on Black Friday.",
     note:"Hit."},
@@ -1571,8 +1571,8 @@ const SIGNUP = {
 /* General Hot Takes not tied to one retailer */
 const TAKES = [
   {label:"Cyber Monday timing", v:"hit", q:"Is Cyber Monday the last chance?",
-   offer:"Black Friday was great, but here's the last hurrah. Cyber Monday is the grand finale, and many sales end between Nov 30 and Dec 2.",
-   call:"Hit. This is the finale, so don't sit on your cart. If my call on a store is Hit, shop it now, before sizes and stock run out."}
+   offer:"Black Friday was the opening act. Cyber Monday is the closing number, and many sales end between Nov 30 and Dec 2.",
+   call:"Hit. This is the final bow, so don't sit on your cart. If my call on a store is Hit, shop it now. Post-holiday sales will be good, but you might not get the exact size or color you've been hoping for."}
 ];
 $("#picksGrid").innerHTML = TAKES.map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick)).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
   <article class="pick${d.pick.special?" special":""}">
@@ -1827,7 +1827,7 @@ $("#spin").addEventListener("click", () => {
 (function(){
   const btn = document.getElementById("shareBtn"), msg = document.getElementById("shareMsg");
   if(!btn) return;
-  const url = "https://hillslist.com/", text = "Black Friday was great, but here's the last hurrah: Cyber Monday, the grand finale! Hillary read the fine print on every sale and calls each one. Shop smart:";
+  const url = "https://hillslist.com/", text = "Cyber Monday is the grand finale! Hillary read the fine print on every sale and calls each one. Shop smart:";
   btn.addEventListener("click", async () => {
     if(navigator.share){
       try{ await navigator.share({title:"Hill's List", text, url}); return; }catch(e){ if(e && e.name === "AbortError") return; }
