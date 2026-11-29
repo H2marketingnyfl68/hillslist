@@ -98,8 +98,8 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${SITE}/og.png?v=5">
-<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Cyber Monday ${year} Edit at hillslist.com">
+<meta property="og:image" content="${SITE}/og.png?v=6">
+<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Cyber Monday ${year}, the grand finale, at hillslist.com">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Hillary Herskowitz">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
@@ -129,7 +129,7 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
   <p class="discl">Prices and terms change fast. Always confirm the final price, exclusions and return policy at checkout. Some links on Hill's List are affiliate links, so I may earn a commission if you buy. It never changes my Hit, Split or Hold.</p>
   ${related.length ? `<h2>More ${esc(d.category)} calls</h2>
   <ul class="more">${related.map(x => `<li><a href="/${slug(x.name)}/">${esc(x.name)} <span class="sr">(${V[x.verdict]})</span></a></li>`).join("")}</ul>` : ""}
-  <h2>Every Cyber Monday sale I'm tracking</h2>
+  <h2>The grand finale: every Cyber Monday sale I'm tracking</h2>
   <p><a href="/#floor">See all ${DEALS.length} retailers and my call on each one</a>.</p>
 </div></main>
 <footer><div class="wrap">hillslist.com · Hit, Split or Hold? · © Hill's List ${year} · <a href="/#disclaimer">Fine print</a> · <a href="/#a11y">Accessibility</a></div></footer>
