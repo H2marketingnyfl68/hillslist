@@ -68,13 +68,13 @@ const trim = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(" ", n - 1))
 
 function page(d) {
   const s = slug(d.name), url = `${SITE}/${s}/`, v = V[d.verdict];
-  const title = `${d.name} Black Friday ${year} Sale: Hit, Split or Hold? | Hill's List`;
-  const desc = d.offer ? trim(`${d.name} Black Friday ${year}: ${d.offer} My call: ${v}.`, 158)
-                       : `Is the ${d.name} Black Friday ${year} sale worth it? My call: ${v}. Offer details are still being checked.`;
+  const title = `${d.name} Cyber Monday ${year} Sale: Hit, Split or Hold? | Hill's List`;
+  const desc = d.offer ? trim(`${d.name} Cyber Monday ${year}: ${d.offer} My call: ${v}.`, 158)
+                       : `Is the ${d.name} Cyber Monday ${year} sale worth it? My call: ${v}. Offer details are still being checked.`;
   const shop = shopUrl(d);
   const related = deals.filter(x => x.category === d.category && x.name !== d.name);
   const ld = { "@context": "https://schema.org", "@graph": [
-    { "@type": "WebPage", "@id": url, url, name: `${d.name} Black Friday ${year} Sale: Hit, Split or Hold?`, description: desc, inLanguage: "en-US",
+    { "@type": "WebPage", "@id": url, url, name: `${d.name} Cyber Monday ${year} Sale: Hit, Split or Hold?`, description: desc, inLanguage: "en-US",
       dateModified: today, isPartOf: { "@id": SITE + "/#site" }, author: { "@id": SITE + "/#hillary" },
       about: { "@type": "Organization", name: d.name } },
     { "@type": "BreadcrumbList", itemListElement: [
@@ -98,8 +98,8 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${SITE}/og.png?v=4">
-<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Black Friday ${year} Edit at hillslist.com">
+<meta property="og:image" content="${SITE}/og.png?v=5">
+<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Cyber Monday ${year} Edit at hillslist.com">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Hillary Herskowitz">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
@@ -112,11 +112,11 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
 <a class="skip" href="#content">Skip to content</a>
 <header><div class="wrap bar">
   <a class="logo" href="/" aria-label="Hill's List, home">hill's list<b aria-hidden="true">.</b></a>
-  <a class="back" href="/#floor">All Black Friday deals</a>
+  <a class="back" href="/#floor">All Cyber Monday deals</a>
 </div></header>
 <main id="content" tabindex="-1"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Hill's List</a> / ${esc(d.category)} / ${esc(d.name)}</nav>
-  <h1>${esc(d.name)} Black Friday ${year}: <em>${v}</em></h1>
+  <h1>${esc(d.name)} Cyber Monday ${year}: <em>${v}</em></h1>
   <div class="call ${d.verdict}">
     <div><span class="tag ${d.verdict}">${v}</span></div>
     ${d.note ? `<p>${esc(d.note)}</p>` : ""}
@@ -129,7 +129,7 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
   <p class="discl">Prices and terms change fast. Always confirm the final price, exclusions and return policy at checkout. Some links on Hill's List are affiliate links, so I may earn a commission if you buy. It never changes my Hit, Split or Hold.</p>
   ${related.length ? `<h2>More ${esc(d.category)} calls</h2>
   <ul class="more">${related.map(x => `<li><a href="/${slug(x.name)}/">${esc(x.name)} <span class="sr">(${V[x.verdict]})</span></a></li>`).join("")}</ul>` : ""}
-  <h2>Every Black Friday sale I'm tracking</h2>
+  <h2>Every Cyber Monday sale I'm tracking</h2>
   <p><a href="/#floor">See all ${DEALS.length} retailers and my call on each one</a>.</p>
 </div></main>
 <footer><div class="wrap">hillslist.com · Hit, Split or Hold? · © Hill's List ${year} · <a href="/#disclaimer">Fine print</a> · <a href="/#a11y">Accessibility</a></div></footer>
