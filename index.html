@@ -1243,7 +1243,7 @@ const DEALS = [
   {name:"Quince", category:"Bags & Travel", verdict:"hit", status:"review", discount:0,
    offer:"",
    note:"",
-   checked:"", source:"", pick:{v:"hit", q:"Quince: buy now or wait?", call:"Hit. Quince's biggest sale ever is here, with new deals every day through Nov 30. Shop the drops."}}
+   checked:"", source:"", pick:{v:"hit", q:"Quince: will Cyber Monday be the day?", call:"I've been hitting Quince every day and I'm still waiting for some of my favs to go on sale. Here's hoping Cyber Monday will be that day. New deals drop daily through Nov 30."}}
 ];
 
 DEALS.push(
@@ -1348,7 +1348,7 @@ const UPDATES = {
   "Amazon": {verdict:"hit", status:"confirmed", discount:60, checked:"Nov 19, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026",
     offer:"Black Friday Week is live now through Nov 30: up to 60% off electronics, beauty, fashion, toys and more, with new daily deal drops.",
     note:"It's live. Buy now if your item is in today's deals.",
-    pick:{q:"Will Amazon's Black Friday be as good as 2025?", call:"About the same as 2025, but don't wait around. Jump on the sale now, because offers are disappearing quickly. If something on your list is in today's deals, buy it. Extra deal drops land on Black Friday and Cyber Monday at midnight and 8 a.m. PT."}},
+    pick:{q:"Amazon on Cyber Monday: buy now or wait?", call:"Don't wait around. Amazon's sale runs through Cyber Monday, Nov 30, and offers are disappearing quickly. Extra deal drops land on Cyber Monday at midnight and 8 a.m. PT. If something on your list is in today's deals, buy it."}},
   "Best Buy": {verdict:"hit", status:"confirmed", discount:0, checked:"Nov 28, 2026 · retailer site", source:"https://corporate.bestbuy.com/2026/black-friday-sale-deals/",
     offer:"The 10-day Black Friday sale (Nov 19–28) has wrapped up. Cyber Sunday has launched today, Nov 29 (doorbusters end 11:59 p.m. CT). Next: Cyber Monday, Nov 30 (ends 11:59 p.m. CT), then Cyber Week deals, Dec 1–6.",
     note:"Hit. The Black Friday sale is live. Shop now, and check back for new deals as they drop."},
@@ -1378,8 +1378,7 @@ const UPDATES = {
     note:"Stacked discounts. Hard to beat."},
   "Gap": {verdict:"hit", status:"confirmed", discount:60, checked:"Nov 28, 2026 · Hillary + retailer site", source:"https://www.gap.com/browse/new/really-big-deals?cid=1168077",
     offer:"Gap has switched to Cyber Monday deals: 50% off everything (excludes select collabs, bags and beauty), plus 60% off \"really big deals\" online, now including outerwear, sweaters, matching PJs, sweats and accessories. 50% off GapBags and select fragrances. Extra 10% off in the Gap app (from Gap's text; not shown on the site). No codes or end dates posted.",
-    note:"Hit.",
-    pick:{special:true, label:"Special note", v:"split", q:"GapStudio! Zac Posen", offer:"Zac Posen's new 12-piece Winter 2026 capsule is live at gap.com and select stores. $54 to $268.", call:"The new capsule is live. Buy what you love fast. But grab some of his current GapStudio pieces now. Some are deeply discounted.", url:"https://www.gap.com/browse/new/gapstudio?cid=3045197", shop:"GapStudio"}},
+    note:"Hit."},
   "Banana Republic": {verdict:"hit", status:"confirmed", discount:40, checked:"Nov 24, 2026 · retailer site", source:"https://bananarepublic.gap.com/",
     offer:"The Black Friday Event has launched: 40% off your full-price purchase, including cashmere. Exclusions apply. No end date posted.",
     note:"Hit."},
@@ -1470,7 +1469,7 @@ const UPDATES = {
   "rag & bone": {verdict:"hit", status:"confirmed", discount:30, checked:"Nov 28, 2026 · retailer site + brand email", source:"https://www.rag-bone.com/black-friday-sale/",
     offer:"Black Friday: 30% off everything, no exclusions, prices as marked, in U.S. rag & bone stores and at rag-bone.com (not outlets). The email said it runs through Nov 28 at 3 a.m. ET (may be extended); the site still shows it today. New: a Cyber Sale, up to 75% off. Excludes gift cards. Items 40% or more off are final sale. Free shipping and returns.",
     note:"Hit. rag & bone went to 30% off everything for Black Friday, no exclusions, and added a Cyber Sale up to 75% off. Shop it now.",
-    pick:{v:"hit", q:"rag & bone's Black Friday picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. Everything is 30% off through Nov 28.", call:"Hit. rag & bone just went deeper: 30% off everything through Nov 28. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
+    pick:{v:"hit", q:"rag & bone's Cyber Monday picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. rag & bone added a Cyber Sale, up to 75% off.", call:"Hit. It's the last hurrah at rag & bone, with its Cyber Sale up to 75% off. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
   "The Home Depot": {verdict:"hit", status:"confirmed", discount:0, checked:"Nov 20, 2026 · retailer site", source:"https://www.homedepot.com/b/Black-Friday-Deals/N-5yc1vZ1z1zdoh",
     offer:"Black Friday savings are on now through Dec 2, in stores and online, including buy-one-get-one deals on select RYOBI, Milwaukee and DEWALT power tools. Stores are closed Thanksgiving and open at 6 a.m. on Black Friday.",
     note:"Hit."},
@@ -1571,9 +1570,9 @@ const SIGNUP = {
 /* picks */
 /* General Hot Takes not tied to one retailer */
 const TAKES = [
-  {label:"Black Friday timing", v:"hold", q:"Will Black Friday deals get better closer to Black Friday?",
-   offer:"Early \"Black Friday\" sales are already everywhere. So do you buy now or wait?",
-   call:"Yes, I'm betting on it. The early sales are the warm-up, and the real markdowns hit Thanksgiving week. Unless my call is Hit, hold your cart. Amazon is the exception. Grab those deals now."}
+  {label:"Cyber Monday timing", v:"hit", q:"Is Cyber Monday the last chance?",
+   offer:"Black Friday was great, but here's the last hurrah. Cyber Monday is the grand finale, and many sales end between Nov 30 and Dec 2.",
+   call:"Hit. This is the finale, so don't sit on your cart. If my call on a store is Hit, shop it now, before sizes and stock run out."}
 ];
 $("#picksGrid").innerHTML = TAKES.map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick)).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
   <article class="pick${d.pick.special?" special":""}">
