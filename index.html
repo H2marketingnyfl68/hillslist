@@ -1583,7 +1583,7 @@ const SIGNUP = {
 /* picks */
 /* General Hot Takes not tied to one retailer */
 const TAKES = [
-  {label:"Giving Tuesday", v:"hit", q:"Shopped out? Now give.",
+  {label:"Giving Tuesday", off:true, v:"hit", q:"Shopped out? Now give.",
    offer:"Giving Tuesday was Dec 1. After a week of deals, it was a day to give back to the causes you care about.",
    call:"Hit. Missed it? It's not too late. Pick a cause you love and give, even a little."},
   {label:"Bombas", v:"hit", ends:"2026-12-03T07:59:00Z", q:"Shop and give at the same time",
@@ -1596,7 +1596,7 @@ const TAKES = [
    offer:"Black Friday was the opening act. Cyber Monday is the closing number, and many sales end between Nov 30 and Dec 2.",
    call:"Hit. This is the final bow, so don't sit on your cart. If my call on a store is Hit, shop it now. Post-holiday sales will be good, but you might not get the exact size or color you've been hoping for."}
 ];
-$("#picksGrid").innerHTML = TAKES.filter(t => !t.ends || Date.parse(t.ends) > NOW).map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick && !d.pick.off && d.status !== "review" && d.verdict !== "hold")).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
+$("#picksGrid").innerHTML = TAKES.filter(t => !t.off && (!t.ends || Date.parse(t.ends) > NOW)).map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick && !d.pick.off && d.status !== "review" && d.verdict !== "hold")).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
   <article class="pick${d.pick.special?" special":""}">
     <div class="row"><span class="who">${esc(d.pick.label||d.name)}</span><span class="tag ${d.pick.v||d.verdict}">${V[d.pick.v||d.verdict]}</span></div>
     <div class="q">${esc(d.pick.q)}</div>
