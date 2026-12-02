@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cyber Monday 2026 Sales: Hit, Split or Hold? | Hill's List</title>
+<title>The Holiday Edit: Hit, Split or Hold? | Hill's List</title>
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hill's List">
 <meta property="og:url" content="https://hillslist.com/">
-<meta property="og:title" content="Cyber Monday 2026 Sales: Hit, Split or Hold? | Hill's List">
+<meta property="og:title" content="The Holiday Edit: Hit, Split or Hold? | Hill's List">
 <meta property="og:description" content="Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. I read the fine print on 82 retailers and call each one: buy now, buy some, or wait.">
 <meta property="og:image" content="https://hillslist.com/og.png?v=7">
 <meta property="og:image:width" content="1200">
@@ -47,7 +47,7 @@
   {
    "@type": "WebPage",
    "url": "https://hillslist.com/",
-   "name": "Cyber Monday 2026 Sales: Hit, Split or Hold?",
+   "name": "The Holiday Edit: Hit, Split or Hold?",
    "description": "Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. Hillary Herskowitz reads the fine print on 82 retailers and calls each one: buy now, buy some, or wait.",
    "isPartOf": {
     "@id": "https://hillslist.com/#site"
@@ -262,6 +262,20 @@ h2 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--hol
 .signup-msg{margin:6px 0 0;font-size:15px;color:var(--mute)}
 .signup-msg:empty{display:none}
 .signup-msg.ok{color:var(--hit)}.signup-msg.err{color:var(--hold)}
+/* today's strongest deals */
+#today{padding:32px 0 8px}
+.tops{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:620px){.tops{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.tops{grid-template-columns:repeat(3,1fr)}}
+.top{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c,var(--hit));border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.top.split{--c:var(--split)}
+.top .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top .who{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em}
+.top p{color:#d9d4e2;font-size:16px}
+.top .acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.top .acts a.seecall{font-size:15px;font-weight:600;color:var(--mute);text-underline-offset:3px}
+.endsb{display:inline-block;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#15131a;background:var(--hold);padding:3px 9px;border-radius:99px}
+.chip.ends[aria-pressed="true"]{background:var(--hold);border-color:var(--hold);color:#111}
 /* picks */
 .picks{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:720px){.picks{grid-template-columns:repeat(2,1fr)}.pick.special{grid-column:1/-1}}
@@ -354,30 +368,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
 footer .logo{font-size:26px;color:var(--ink)}
 footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 
-/* Black Friday countdown strip */
-.bfbar{background:linear-gradient(90deg,#2b1330 0%,#17151d 50%,#0f2a24 100%);border-bottom:1px solid var(--line);color:var(--ink)}
-.bfbar[hidden]{display:none}
-.bfbar .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;min-height:48px;padding-top:8px;padding-bottom:8px;text-align:center}
-.bfbar .lbl{margin:0;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
-.bfbar .lbl em{font-style:normal;color:var(--hold)}
-.cd{display:flex;gap:6px}
-.cd[hidden]{display:none}
-.cd span{display:inline-flex;align-items:baseline;justify-content:center;gap:2px;min-width:50px;padding:3px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-family:var(--display);font-weight:900;font-size:18px;line-height:1.3;color:var(--hit);font-variant-numeric:tabular-nums}
-.cd small{font-family:var(--sans);font-weight:600;font-size:11px;color:var(--mute);text-transform:uppercase}
-.bfbar .bflink{font-size:14px;font-weight:600;color:var(--mute);text-underline-offset:3px}
-.bfbar .bflink:hover{color:var(--ink)}
-@media(max-width:620px){.bfbar .bflink{display:none}.cd span{min-width:44px;font-size:16px;padding:2px 6px}.bfbar .lbl{font-size:13px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 
-<div class="bfbar" id="bfbar" role="region" aria-label="Cyber Monday countdown"><div class="wrap">
-  <p class="lbl" id="bfLbl">The grand finale: <em>Cyber Monday, Nov 30</em></p>
-  <div class="cd" id="bfCd" aria-hidden="true" hidden><span id="cdD">0<small>d</small></span><span id="cdH">00<small>h</small></span><span id="cdM">00<small>m</small></span><span id="cdS">00<small>s</small></span></div>
-  <p class="sr" id="bfSr"></p>
-  <a class="bflink" href="#floor">See what's on sale now <span aria-hidden="true">→</span></a>
-</div></div>
 
 <header><div class="wrap bar">
   <a class="logo" href="#top" aria-label="Hill's List, home">hill's list<b aria-hidden="true">.</b></a>
@@ -389,13 +384,13 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 </div></header>
 
 <main id="top">
-<h1 class="sr" id="content" tabindex="-1"><span class="edition">Cyber Monday 2026</span> Sales: Hit, Split or Hold? Hill's List</h1>
+<h1 class="sr" id="content" tabindex="-1">The Holiday Edit: Hit, Split or Hold? Hill's List</h1>
 <div class="wrap intro-top">
-  <div class="eyebrow live"><span class="dot" aria-hidden="true"></span>The grand finale: <span class="edition">Cyber Monday 2026</span> Edit</div>
+  <div class="eyebrow live"><span class="dot" aria-hidden="true"></span>The Holiday Edit</div>
   <h2 class="htitle"><span class="hit">Hit,</span> <span class="split">Split</span><span class="hold">or Hold?</span></h2>
-  <p class="lede"><strong>Scoops on steals, one spin at a time.</strong> <a href="#reel" class="lede-link">Spin the Deal Reel</a> for a Cyber Monday deal and my call on it. It's the grand finale, so make it count. Want the whole List? Scroll down. I've read all the fine print so you don't have to. <span class="sig">— Hillary</span></p>
-  <div class="today" role="region" aria-label="It's Giving Tuesday">
-    <p><strong>It's Giving Tuesday.</strong> While we've been wound up in a shopping frenzy, here are a few <a href="#thoughts">Hot Takes on Giving Tuesday</a>. Some sales are still running through Dec 2, too. Please share Hill's List with your friends!</p>
+  <p class="lede"><strong>Scoops on steals, one spin at a time.</strong> <a href="#reel" class="lede-link">Spin the Deal Reel</a> for a holiday deal and my call on it. Want the whole List? Scroll down. I've read all the fine print so you don't have to. <span class="sig">— Hillary</span></p>
+  <div class="today" role="region" aria-label="Today's message">
+    <p><strong>Cyber Week isn't over.</strong> Some of the best sales end tonight, so check <a href="#floor" id="endsLink">Ends Tonight</a> before you go to bed. Please share Hill's List with your friends!</p>
     <button type="button" class="sharebtn" id="shareBtn">Share Hill's List</button>
     <p class="sharemsg" id="shareMsg" role="status" aria-live="polite"></p>
   </div>
@@ -405,7 +400,11 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <li><span class="tag hold">Hold</span> Wait</li>
   </ul>
 </div>
-<section id="reel" class="first"><div class="wrap">
+<section id="today" class="first" aria-labelledby="todayH"><div class="wrap">
+  <div class="sh"><h2 id="todayH">Today's <em>strongest deals</em></h2><p>My top calls right now. Every one is a live sale I've checked.</p></div>
+  <div class="tops" id="topGrid"></div>
+</div></section>
+<section id="reel"><div class="wrap">
   <div class="reel">
     <div class="reel-top">
       <h2 class="reel-title"><span class="star" aria-hidden="true">★</span> The Deal <em>Reel</em></h2>
@@ -468,7 +467,7 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 </div></section>
 
 <section id="floor"><div class="wrap">
-  <div class="sh"><h2>The deal <em>floor</em></h2><p class="lede">Every sale in the Cyber Monday grand finale, with my call on each one.</p></div>
+  <div class="sh"><h2>The deal <em>floor</em></h2><p class="lede">Every sale I'm tracking, with my call on each one.</p></div>
 
   <div class="howto" role="region" aria-labelledby="howtoH">
     <h3 id="howtoH">How to use it</h3>
@@ -501,28 +500,28 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <h3><a class="rlink" href="https://hillslist.com/academy-sports-outdoors/">Academy Sports + Outdoors</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Sports &amp; Outdoors</span><span class="status confirmed">Confirmed</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.academy.com/c/shops/cyber-monday" target="_blank" rel="noopener">Source<span class="sr"> for the Academy Sports + Outdoors offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Week, online only, from Nov 30: 30% off full-price clothes and shoes and 20% off full-price sports and outdoor products. Excludes firearms, ammo and suppressors. No end date posted.</div>
-    <div class="note">Hit. The Black Friday sale has started. Shop now.</div>
+    <div class="note">Hit. Cyber Week deals are on, online only.</div>
     <div class="shop"><a class="shopbtn" href="https://www.academy.com/c/shops/black-friday" target="_blank" rel="noopener">Shop Academy Sports + Outdoors<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-adidas">
     <h3><a class="rlink" href="https://hillslist.com/adidas/">Adidas</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Activewear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.adidas.com/us/black_friday" target="_blank" rel="noopener">Source<span class="sr"> for the Adidas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Activewear</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.adidas.com/us/black_friday" target="_blank" rel="noopener">Source<span class="sr"> for the Adidas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Monday: an extra 40% off full-price and sale styles with code CYBER, Nov 29 through Dec 2 at 11:59 p.m. PT, online at adidas.com only. Many exclusions, including Samba, Gazelle, Campus, SL 72, Spezial, Stan Smith, Superstar, select Ultraboost and adizero, Y-3 and other collaborations, World Cup 26 jerseys, final sale items and gift cards.</div>
-    <div class="note">Hit. The public Black Friday sale is live, up to 60% off.</div>
+    <div class="note">Hit. Extra 40% off with code CYBER, ending tonight.</div>
     <div class="shop"><a class="shopbtn" href="https://www.adidas.com/us" target="_blank" rel="noopener">Shop Adidas<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-alo">
-    <h3><a class="rlink" href="https://hillslist.com/alo/">Alo</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-alo">
+    <h3><a class="rlink" href="https://hillslist.com/alo/">Alo</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Activewear</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · Hillary + brand email</span><a class="srclink" href="https://www.aloyoga.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Alo offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Alo's Black Friday sale (30% off sitewide, prices as marked, at aloyoga.com) ended Nov 30, per Alo's &quot;Ends tonight&quot; email. It excluded gift cards, Gift of Glow, Gear Sets, ALO Atelier, cashmere and the new sunglasses collection. No new offer confirmed yet.</div>
-    <div class="note">Has launched. It's the sale to shop. Just like I thought, the fabulous new sunglasses are excluded from the sale.</div>
+    <div class="note">Hold. The Black Friday sale has ended. Wait for the next one.</div>
     <div class="shop"><a class="shopbtn" href="https://www.aloyoga.com/" target="_blank" rel="noopener">Shop Alo<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-amazon">
-    <h3><a class="rlink" href="https://hillslist.com/amazon/">Amazon</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-amazon">
+    <h3><a class="rlink" href="https://hillslist.com/amazon/">Amazon</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.aboutamazon.com/news/retail/when-is-amazon-cyber-monday-faq" target="_blank" rel="noopener">Source<span class="sr"> for the Amazon offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Amazon's Black Friday Week and Cyber Monday event (Nov 19–30) has ended. No new sale confirmed yet.</div>
-    <div class="note">It's live. Buy now if your item is in today's deals.</div>
+    <div class="note">Hold. The Cyber Monday event has ended. Wait for the next deal drop.</div>
     <div class="shop"><a class="shopbtn" href="https://www.amazon.com/" target="_blank" rel="noopener">Shop Amazon<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-ann-taylor">
@@ -539,32 +538,32 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.anthropologie.com/" target="_blank" rel="noopener">Shop Anthropologie<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-asics">
-    <h3><a class="rlink" href="https://hillslist.com/asics/">ASICS</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-asics">
+    <h3><a class="rlink" href="https://hillslist.com/asics/">ASICS</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Activewear</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span><a class="srclink" href="https://www.asics.com/us/en-us/cyber-deals/c/aa70101910/" target="_blank" rel="noopener">Source<span class="sr"> for the ASICS offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">ASICS Cyber Deals ended Nov 30 at 11:59 p.m. ET: OneASICS members got $80 off $200+ (applied automatically), plus 20% off select clothing and accessories, online only. No new offer confirmed yet.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Cyber Deals have ended. Wait for the next sale.</div>
     <div class="shop"><a class="shopbtn" href="https://www.asics.com/us/en-us/" target="_blank" rel="noopener">Shop ASICS<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-athleta">
     <h3><a class="rlink" href="https://hillslist.com/athleta/">Athleta</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Activewear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://athleta.gap.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Athleta offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Activewear</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://athleta.gap.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Athleta offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Still showing on Athleta's site on Dec 2: 40% off everything, no code, plus up to 70% off new sale styles and an extra 15% off with code PLUS15, billed as &quot;Ends tonight&quot; (no date posted). Athleta's emails had said it ended Dec 1. Exclusions apply.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://athleta.gap.com/" target="_blank" rel="noopener">Shop Athleta<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-avec-les-filles">
-    <h3><a class="rlink" href="https://hillslist.com/avec-les-filles/">Avec Les Filles</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-avec-les-filles">
+    <h3><a class="rlink" href="https://hillslist.com/avec-les-filles/">Avec Les Filles</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://aveclesfilles.com/collections/sale-1" target="_blank" rel="noopener">Source<span class="sr"> for the Avec Les Filles offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Black Friday flash sale and 30% off sitewide have ended. The site shows only per-item sale markdowns (mostly about 30% off) and free ground shipping on $75+. No new offer confirmed yet.</div>
-    <div class="note">Hit if you want the jacket: half off won't get better. It's a daily flash sale, so check back for a new deal each day.</div>
+    <div class="note">Hold. The flash sale has ended. Wait for the next one.</div>
     <div class="shop"><a class="shopbtn" href="https://www.aveclesfilles.com/" target="_blank" rel="noopener">Shop Avec Les Filles<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-away">
-    <h3><a class="rlink" href="https://hillslist.com/away/">Away</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-away">
+    <h3><a class="rlink" href="https://hillslist.com/away/">Away</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.awaytravel.com/pages/sale-terms" target="_blank" rel="noopener">Source<span class="sr"> for the Away offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Away's Black Friday event (25% off sitewide, up to 40% off select styles, extra 10% off $750+) ended Dec 1 at 11:59 p.m. PT, per its sale terms. No new sale confirmed yet.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Black Friday event has ended. Wait for the next sale.</div>
     <div class="shop"><a class="shopbtn" href="https://www.awaytravel.com/" target="_blank" rel="noopener">Shop Away<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-banana-republic">
@@ -574,44 +573,44 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://bananarepublic.gap.com/" target="_blank" rel="noopener">Shop Banana Republic<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-bass-pro-shops">
-    <h3><a class="rlink" href="https://hillslist.com/bass-pro-shops/">Bass Pro Shops</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-bass-pro-shops">
+    <h3><a class="rlink" href="https://hillslist.com/bass-pro-shops/">Bass Pro Shops</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Sports &amp; Outdoors</span><span class="status confirmed">Confirmed</span><span>Checked Nov 23, 2026 · retailer site</span><a class="srclink" href="https://www.basspro.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Bass Pro Shops offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Black Friday Week Sale (up to 50% off) ended Nov 29. Still on: Club Member Mondays (every Monday through Dec 21): CLUB Mastercard holders save an extra 10% on all merchandise, including sale and clearance, in stores and online, with code CMMSAVE10. Excludes boats and ATVs.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Black Friday sale has ended. CLUB cardholders can still use Club Member Mondays.</div>
     <div class="shop"><a class="shopbtn" href="https://www.basspro.com/" target="_blank" rel="noopener">Shop Bass Pro Shops<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-b-is">
-    <h3><a class="rlink" href="https://hillslist.com/beis/">BÉIS</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-b-is">
+    <h3><a class="rlink" href="https://hillslist.com/beis/">BÉIS</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://beistravel.com/pages/promotions" target="_blank" rel="noopener">Source<span class="sr"> for the BÉIS offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">BÉIS's Black Friday and Cyber Monday sale ended Nov 30 at 11:59 p.m. PT. Now on its site: up to 20% off travel sets and free shipping on orders of $140+, for a limited time. No end date posted.</div>
-    <div class="note">Hit. Shop quick before the stock runs out.</div>
+    <div class="note">Hold. The big sale has ended. Sets are up to 20% off for now.</div>
     <div class="shop"><a class="shopbtn" href="https://beistravel.com/" target="_blank" rel="noopener">Shop BÉIS<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-best-buy">
     <h3><a class="rlink" href="https://hillslist.com/best-buy/">Best Buy</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Tech &amp; Appliances</span><span class="status confirmed">Confirmed</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://corporate.bestbuy.com/2026/holiday-calendar/" target="_blank" rel="noopener">Source<span class="sr"> for the Best Buy offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Monday ended Nov 30 at 11:59 p.m. CT. Cyber Week deals run Dec 1–6. Next up: Last-Minute Savings, Dec 18–24.</div>
-    <div class="note">Hit. The Black Friday sale is live. Shop now, and check back for new deals as they drop.</div>
+    <div class="note">Hit. Cyber Week deals run through Dec 6.</div>
     <div class="shop"><a class="shopbtn" href="https://www.bestbuy.com/" target="_blank" rel="noopener">Shop Best Buy<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-bloomingdale-s">
     <h3><a class="rlink" href="https://hillslist.com/bloomingdales/">Bloomingdale's</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.bloomingdales.com/shop/sale/black-friday-deals?id=1005423" target="_blank" rel="noopener">Source<span class="sr"> for the Bloomingdale's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.bloomingdales.com/shop/sale/black-friday-deals?id=1005423" target="_blank" rel="noopener">Source<span class="sr"> for the Bloomingdale's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Monday Buy More, Save More: 15–25% off qualifying purchases, online and in stores, ends today, Dec 2. No code. Loyallists also get a $25 reward for every $100 spent on Canada Goose and select items, through Dec 2. Free holiday shipping for everyone through Dec 22.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.bloomingdales.com/" target="_blank" rel="noopener">Shop Bloomingdale's<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-boem">
-    <h3><a class="rlink" href="https://hillslist.com/boem/">Boem</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-boem">
+    <h3><a class="rlink" href="https://hillslist.com/boem/">Boem</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.shopboem.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Boem offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Boem's Nov 30 email offered 20% off everything, with no code or dates. Its site showed no sale banner on Dec 2. No current offer confirmed.</div>
-    <div class="note">Hit. A Charleston favorite.</div>
+    <div class="note">Hold. No sale is showing right now. Still a Charleston favorite.</div>
     <div class="shop"><a class="shopbtn" href="https://www.shopboem.com/" target="_blank" rel="noopener">Shop Boem<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-bombas">
     <h3><a class="rlink" href="https://hillslist.com/bombas/">Bombas</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel &amp; Basics</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · Hillary + brand email</span><a class="srclink" href="https://bombas.com/pages/promo-offer-terms" target="_blank" rel="noopener">Source<span class="sr"> for the Bombas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Apparel &amp; Basics</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · Hillary + brand email</span><a class="srclink" href="https://bombas.com/pages/promo-offer-terms" target="_blank" rel="noopener">Source<span class="sr"> for the Bombas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Up to 40% off packs of socks, underwear and tees, plus 25% off everything else, applied automatically (or code BIGHOLIDAY25), online and in Bombas stores. Ends tonight, Dec 2 at 11:59 p.m. PT, per Bombas' terms page and Dec 2 email. Select slippers and shoes are up to 40% off. Excludes gift cards. Can't be combined with the new-customer discount. Free shipping on orders over $75.</div>
     <div class="note">Hit. Now we're talking: up to 40% off packs, and 25% off everything else.</div>
     <div class="shop"><a class="shopbtn" href="https://bombas.com/" target="_blank" rel="noopener">Shop Bombas<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
@@ -627,35 +626,35 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <h3><a class="rlink" href="https://hillslist.com/calvin-klein/">Calvin Klein</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.calvinklein.us/en/calvin-klein-coupons" target="_blank" rel="noopener">Source<span class="sr"> for the Calvin Klein offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Cyber Monday sale ended Dec 2 at 3 a.m. PT. Now: Gift More, Save More, an extra 20% off $100+ or an extra 30% off $150+, taken in cart, no code, at calvinklein.us through Dec 7 at 11:59 p.m. PT. Excludes Calvin Klein Collection. Sale styles up to 70% off. Free shipping on $75+.</div>
-    <div class="note">Hit. The real Black Friday sale is live.</div>
+    <div class="note">Hit. Extra 30% off $150+ through Dec 7.</div>
     <div class="shop"><a class="shopbtn" href="https://www.calvinklein.us/en/women/apparel/" target="_blank" rel="noopener">Shop Calvin Klein<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-charlotte-tilbury">
-    <h3><a class="rlink" href="https://hillslist.com/charlotte-tilbury/">Charlotte Tilbury</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-charlotte-tilbury">
+    <h3><a class="rlink" href="https://hillslist.com/charlotte-tilbury/">Charlotte Tilbury</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.charlottetilbury.com/us/products/black-friday-beauty-deals" target="_blank" rel="noopener">Source<span class="sr"> for the Charlotte Tilbury offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Cyber Monday 25% off everything has ended. Still on, no end dates posted: up to 45% off select beauty kits, up to 70% off select fragrance, and a free mini mascara and lipstick with $125+. Free delivery and returns on orders over $50.</div>
-    <div class="note">Good for stocking up on icons you already use. Mystery bags are a gamble.</div>
+    <div class="note">Split. Kits and fragrance are deeply discounted now; wait on everything else.</div>
     <div class="shop"><a class="shopbtn" href="https://www.charlottetilbury.com/us" target="_blank" rel="noopener">Shop Charlotte Tilbury<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-coach">
-    <h3><a class="rlink" href="https://hillslist.com/coach/">Coach</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-coach">
+    <h3><a class="rlink" href="https://hillslist.com/coach/">Coach</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.coach.com/shop/sale/view-all" target="_blank" rel="noopener">Source<span class="sr"> for the Coach offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Coach's Black Friday extra 25% off ended Dec 1 at 11:59 p.m. ET. Its sale page still shows marked-down styles (about 25% off), with no event or end date posted.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Black Friday extra 25% off has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.coach.com/" target="_blank" rel="noopener">Shop Coach<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-coach-outlet">
-    <h3><a class="rlink" href="https://hillslist.com/coach-outlet/">Coach Outlet</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.coach.com/shop/outlet/black-friday-deals/view-all" target="_blank" rel="noopener">Source<span class="sr"> for the Coach Outlet offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+<article class="item hold" id="r-coach-outlet">
+    <h3><a class="rlink" href="https://hillslist.com/coach-outlet/">Coach Outlet</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.coach.com/shop/outlet/black-friday-deals/view-all" target="_blank" rel="noopener">Source<span class="sr"> for the Coach Outlet offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Coach Outlet's site still shows Extra 25% Off Deals on Dec 2 (sale styles about 26–36% off), with no end date, though its email said the extra 25% ended Dec 1 at 11:59 p.m. ET. Online and in Coach Outlet stores.</div>
-    <div class="note">Already Black Friday pricing. Check that your bag shows the extra 25%.</div>
+    <div class="note">Hold until I can confirm the extra 25% off is still on. Its email said it ended Dec 1.</div>
     <div class="shop"><a class="shopbtn" href="https://www.coachoutlet.com/" target="_blank" rel="noopener">Shop Coach Outlet<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-costco">
-    <h3><a class="rlink" href="https://hillslist.com/costco/">Costco</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-costco">
+    <h3><a class="rlink" href="https://hillslist.com/costco/">Costco</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.costco.com/o/-/black-friday" target="_blank" rel="noopener">Source<span class="sr"> for the Costco offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Costco's Black Friday deals (Nov 27–30) and holiday savings (through Nov 30) have ended. No new offer confirmed yet.</div>
-    <div class="note">New deals drop Black Friday weekend. Members only.</div>
+    <div class="note">Hold. The Black Friday deals have ended. Members only.</div>
     <div class="shop"><a class="shopbtn" href="https://www.costco.com/" target="_blank" rel="noopener">Shop Costco<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-crate-barrel">
@@ -665,39 +664,39 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.crateandbarrel.com/" target="_blank" rel="noopener">Shop Crate &amp; Barrel<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-dolce-vita">
-    <h3><a class="rlink" href="https://hillslist.com/dolce-vita/">Dolce Vita</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-dolce-vita">
+    <h3><a class="rlink" href="https://hillslist.com/dolce-vita/">Dolce Vita</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Shoes</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.dolcevita.com/collections/cyber-week-sale" target="_blank" rel="noopener">Source<span class="sr"> for the Dolce Vita offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Dolce Vita's Cyber Monday 30% off (code CYBER) and Cyber Week Preview (up to 50% off select styles) were set to end Dec 2 at about 6 a.m. ET, per its email fine print, but its site still showed both banners on Dec 2 morning, with no end date. Check the code at checkout. Excludes gift cards and final sale.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Cyber Monday code was set to end this morning.</div>
     <div class="shop"><a class="shopbtn" href="https://www.dolcevita.com/" target="_blank" rel="noopener">Shop Dolce Vita<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-dsw">
-    <h3><a class="rlink" href="https://hillslist.com/dsw/">DSW</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-dsw">
+    <h3><a class="rlink" href="https://hillslist.com/dsw/">DSW</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Shoes</span><span class="status review">Needs review</span><span>Checked Nov 18, 2026 · retailer site</span><a class="srclink" href="https://www.dsw.com/" target="_blank" rel="noopener">Source<span class="sr"> for the DSW offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">DSW's Early Black Friday offer (up to 30% off select brands, code BOOTFRIDAY) is out of date, and I couldn't confirm what's running now: DSW's site doesn't load for automated checks.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold until I can confirm a current sale.</div>
     <div class="shop"><a class="shopbtn" href="https://www.dsw.com/" target="_blank" rel="noopener">Shop DSW<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-everlane">
     <h3><a class="rlink" href="https://hillslist.com/everlane/">Everlane</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://support.everlane.com/en_us/black-friday-2026-offer-details-exclusions-BJI5KX9Cfe" target="_blank" rel="noopener">Source<span class="sr"> for the Everlane offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://support.everlane.com/en_us/black-friday-2026-offer-details-exclusions-BJI5KX9Cfe" target="_blank" rel="noopener">Source<span class="sr"> for the Everlane offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Ends tonight: 40% off everything (select styles, per the fine print), no code, through Dec 2 at 11:59 p.m. PT. Everlane's email says online only; its offer-details page says online and in stores. The Cyber Monday 50% off has ended. Exclusions apply.</div>
-    <div class="note">Sitewide and already labeled Black Friday, so waiting is unlikely to beat it.</div>
+    <div class="note">Hit. 40% off everything ends tonight.</div>
     <div class="shop"><a class="shopbtn" href="https://www.everlane.com/" target="_blank" rel="noopener">Shop Everlane<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-fitflop">
-    <h3><a class="rlink" href="https://hillslist.com/fitflop/">FitFlop</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-fitflop">
+    <h3><a class="rlink" href="https://hillslist.com/fitflop/">FitFlop</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Shoes</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span></div>
     <div class="off">FitFlop's Black Friday sale (up to 40% off boots, sneakers and slippers, plus an extra 10% off with code EXTRA10) ended Nov 30; the code ended Dec 1 at 8 a.m. GMT (3 a.m. ET). No new offer confirmed yet.</div>
-    <div class="note">Hit. It's FitFlop's Black Friday sale, and up to 40% off is a good number. Check that your style is included.</div>
+    <div class="note">Hold. The Black Friday sale has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.fitflop.com/us/en/" target="_blank" rel="noopener">Shop FitFlop<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-free-people">
-    <h3><a class="rlink" href="https://hillslist.com/free-people/">Free People</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-free-people">
+    <h3><a class="rlink" href="https://hillslist.com/free-people/">Free People</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.freepeople.com/current-sale/" target="_blank" rel="noopener">Source<span class="sr"> for the Free People offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Cyber Monday extra 40% off sale no longer shows on Free People's site. Still on: free standard shipping and returns on all orders. No new sale confirmed yet.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The extra 40% off sale has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.freepeople.com/" target="_blank" rel="noopener">Shop Free People<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-gap">
@@ -707,11 +706,11 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.gap.com/" target="_blank" rel="noopener">Shop Gap<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-h-m">
-    <h3><a class="rlink" href="https://hillslist.com/h-and-m/">H&amp;M</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-h-m">
+    <h3><a class="rlink" href="https://hillslist.com/h-and-m/">H&amp;M</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span><a class="srclink" href="https://www2.hm.com/en_us/index.html" target="_blank" rel="noopener">Source<span class="sr"> for the H&amp;M offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">H&amp;M's Cyber Monday Exclusive (up to 60% off, online only) was set to end Nov 30, per its final-hours email (an earlier email said Dec 1, and H&amp;M says it may extend the sale). No new offer confirmed yet.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The Cyber Monday sale has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www2.hm.com/en_us/" target="_blank" rel="noopener">Shop H&amp;M<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-hoka">
@@ -721,88 +720,88 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.hoka.com/en/us/" target="_blank" rel="noopener">Shop HOKA<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-indie-lee">
-    <h3><a class="rlink" href="https://hillslist.com/indie-lee/">Indie Lee</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-indie-lee">
+    <h3><a class="rlink" href="https://hillslist.com/indie-lee/">Indie Lee</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://indielee.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Indie Lee offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Indie Lee's extended 30% off ended Nov 30 at 11:59 p.m. PT, per its terms, though some pages still show it. A free Botanicals Discovery Set with $100+ shows in one banner, without terms. No new offer confirmed yet.</div>
-    <div class="note">Hit. 30% off, and it runs through Nov 29.</div>
+    <div class="note">Hold. The 30% off has ended, though some pages still show it.</div>
     <div class="shop"><a class="shopbtn" href="https://indielee.com/" target="_blank" rel="noopener">Shop Indie Lee<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-j-crew">
     <h3><a class="rlink" href="https://hillslist.com/jcrew/">J.Crew</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.jcrew.com/shop/black-friday-event" target="_blank" rel="noopener">Source<span class="sr"> for the J.Crew offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Monday's 40% off your purchase and the CYBER code no longer show. Now: up to 40% off select everyday and winter styles and an extra 60% off sale styles. No code or end date posted.</div>
-    
+    <div class="note">Hit. Extra 60% off sale styles.</div>
     <div class="shop"><a class="shopbtn" href="https://www.jcrew.com/" target="_blank" rel="noopener">Shop J.Crew<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-jcpenney">
-    <h3><a class="rlink" href="https://hillslist.com/jcpenney/">JCPenney</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-jcpenney">
+    <h3><a class="rlink" href="https://hillslist.com/jcpenney/">JCPenney</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.jcpenney.com/d/cyber-monday" target="_blank" rel="noopener">Source<span class="sr"> for the JCPenney offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Black Friday deals ended Nov 29. JCPenney's Cyber Days event is on now, with Cyber Deals marked across the site. No discount range or end date posted.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. Cyber Days is on, but no discounts or end date are posted.</div>
     <div class="shop"><a class="shopbtn" href="https://www.jcpenney.com/" target="_blank" rel="noopener">Shop JCPenney<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-kate-spade">
     <h3><a class="rlink" href="https://hillslist.com/kate-spade/">Kate Spade</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.katespadeoutlet.com/shop/deals/cyber-monday" target="_blank" rel="noopener">Source<span class="sr"> for the Kate Spade offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.katespadeoutlet.com/shop/deals/cyber-monday" target="_blank" rel="noopener">Source<span class="sr"> for the Kate Spade offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Kate Spade Outlet Cyber Sale, last day today: up to 70% off, plus an extra 25% off 1,000+ styles online (the fine print runs that through Dec 28 at 11:59 p.m. PT) and an extra 10% off, applied automatically, online and in outlet shops, through tonight, Dec 2 at 11:59 p.m. PT. Doorbuster bags (like 4 Lucy wristlets for $99) through Dec 2; they don't take the extra 10%. Free tote with $150+ through Dec 2, while supplies last. Free ground shipping on orders over $50. Not valid at katespade.com, which says its up to 50% off select full-price styles is extended (its email said through Dec 2 at 11:59 p.m. PT; no new end date posted).</div>
-    <div class="note">I don't expect Black Friday to beat this. Note: this is the Outlet, not katespade.com.</div>
+    <div class="note">Hit. It's the last day of the Outlet's Cyber Sale. Note: this is the Outlet, not katespade.com.</div>
     <div class="shop"><a class="shopbtn" href="https://www.katespadeoutlet.com/shop/deals/" target="_blank" rel="noopener">Shop Kate Spade<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-kiehl-s">
-    <h3><a class="rlink" href="https://hillslist.com/kiehls/">Kiehl's</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-kiehl-s">
+    <h3><a class="rlink" href="https://hillslist.com/kiehls/">Kiehl's</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Nov 19, 2026 · retailer site</span><a class="srclink" href="https://www.kiehls.com/skincare-advice/holiday-gift-guide.html" target="_blank" rel="noopener">Source<span class="sr"> for the Kiehl's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">No Black Friday sale posted yet. Kiehl's 2026 Holiday Gift Guide shows many items at 30% off, with the discount applied in the cart.</div>
-    
+    <div class="note">Hold until I can confirm a current sale.</div>
     <div class="shop"><a class="shopbtn" href="https://www.kiehls.com/" target="_blank" rel="noopener">Shop Kiehl's<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-kipling">
-    <h3><a class="rlink" href="https://hillslist.com/kipling/">Kipling</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://us.kipling.com/pages/todays-offers" target="_blank" rel="noopener">Source<span class="sr"> for the Kipling offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+<article class="item hold" id="r-kipling">
+    <h3><a class="rlink" href="https://hillslist.com/kipling/">Kipling</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://us.kipling.com/pages/todays-offers" target="_blank" rel="noopener">Source<span class="sr"> for the Kipling offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Still showing on Kipling's site on Dec 2: 50% off sitewide (exclusions marked with an asterisk), plus an extra 15% off orders of $120+, and up to 60% off select Outlet styles. No code or end date posted; Kipling's email had said it ended Dec 1. Free shipping on all U.S. orders.</div>
-    <div class="note">Check whether the bag you want is in the sale.</div>
+    <div class="note">Hold until I can confirm the Cyber Monday sale is still on. Its email said it ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.kipling-usa.com/" target="_blank" rel="noopener">Shop Kipling<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-laura-mercier">
-    <h3><a class="rlink" href="https://hillslist.com/laura-mercier/">Laura Mercier</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-laura-mercier">
+    <h3><a class="rlink" href="https://hillslist.com/laura-mercier/">Laura Mercier</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span><a class="srclink" href="https://www.lauramercier.com/pages/current-offers" target="_blank" rel="noopener">Source<span class="sr"> for the Laura Mercier offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Laura Mercier's 30% off sitewide (plus up to 50% off select online-only items and a free gift with $95+) ended Nov 30. No new offer confirmed yet.</div>
-    <div class="note">Hit. Laura Mercier calls this its best offer of the year, and it runs through Nov 30. Holiday sets are excluded.</div>
+    <div class="note">Hold. The 30% off sitewide has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.lauramercier.com/" target="_blank" rel="noopener">Shop Laura Mercier<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-loft">
     <h3><a class="rlink" href="https://hillslist.com/loft/">LOFT</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.loft.com/" target="_blank" rel="noopener">Source<span class="sr"> for the LOFT offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.loft.com/" target="_blank" rel="noopener">Source<span class="sr"> for the LOFT offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Ends tonight: 50% off everything at loft.com plus an extra 20% off everything, no code, prices as marked, through Dec 2 (the email says it ends Dec 3 at 2:59 a.m. ET; the extra 20% also applies in U.S. LOFT stores with barcode, not Outlet). Also through Dec 2 at loft.com: $25 tops and sweaters, $30 pants, $75 outerwear, $35 jeans (not Selvedge) and free standard shipping with no minimum. Excludes cashmere, Sneak Preview and third-party brands. Separately, 25% off cashmere through Dec 25.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.loft.com/" target="_blank" rel="noopener">Shop LOFT<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-lululemon">
-    <h3><a class="rlink" href="https://hillslist.com/lululemon/">lululemon</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-lululemon">
+    <h3><a class="rlink" href="https://hillslist.com/lululemon/">lululemon</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Activewear</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span><a class="srclink" href="https://shop.lululemon.com/story/black-friday" target="_blank" rel="noopener">Source<span class="sr"> for the lululemon offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Black Friday and Cyber Monday sale (marked styles up to 50% off, in stores, online and in the app) ended Nov 30 at 11:59 p.m. PT. No new offer confirmed yet.</div>
-    <div class="note">Hit. The Black Friday sale is live, up to 50% off. Shop now.</div>
+    <div class="note">Hold. The Black Friday sale has ended. We Made Too Much markdowns are still there.</div>
     <div class="shop"><a class="shopbtn" href="https://shop.lululemon.com/" target="_blank" rel="noopener">Shop lululemon<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-lulus">
     <h3><a class="rlink" href="https://hillslist.com/lulus/">Lulus</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.lulus.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Lulus offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">25% off sitewide with code BFCM26, now extended through Dec 3 at 11:59 p.m. PT, on lulus.com and the Lulus app. Also buy 2 sale items, get a third free, for a limited time (sale items are final sale). Excludes gift cards. Can't be combined with other codes.</div>
-    <div class="note">Hit. Lulus calls this its best Black Friday offer, so I'm not waiting.</div>
+    <div class="note">Hit. Lulus extended its best offer one more day, through Dec 3.</div>
     <div class="shop"><a class="shopbtn" href="https://www.lulus.com/" target="_blank" rel="noopener">Shop Lulus<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-macy-s">
     <h3><a class="rlink" href="https://hillslist.com/macys/">Macy's</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.macys.com/shop/sale/cyber-monday-deals/home?id=49051" target="_blank" rel="noopener">Source<span class="sr"> for the Macy's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Week deals: up to 70% off holiday décor and more, up to 60% off furniture and mattresses, plus an extra 30% off women's, men's, kids' and jewelry with code FRIEND (extra 25–40% off handbags, extra 10–30% off home). No end dates posted.</div>
-    <div class="note">Already Black Friday pricing. If it's in the sale now, buy it.</div>
+    <div class="note">Hit. Extra 30% off with code FRIEND, plus Cyber Week deals.</div>
     <div class="shop"><a class="shopbtn" href="https://www.macys.com/" target="_blank" rel="noopener">Shop Macy's<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-madewell">
     <h3><a class="rlink" href="https://hillslist.com/madewell/">Madewell</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.madewell.com/womens/black-friday/" target="_blank" rel="noopener">Source<span class="sr"> for the Madewell offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Now: 40% off women's styles and up to 50% off gifts, with code JOLLY on select styles (tiles show 40% or 50% off). Also 25% off when you mix and match 3 or more tees. No end date posted. The 40% off everything ended on Cyber Monday.</div>
-    <div class="note">40% off everything is Madewell's Black Friday number.</div>
+    <div class="note">Hit. Code JOLLY takes 40–50% off select styles.</div>
     <div class="shop"><a class="shopbtn" href="https://www.madewell.com/" target="_blank" rel="noopener">Shop Madewell<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-mango">
@@ -812,18 +811,18 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit. Mango's deals usually don't get better than this, and they usually come with a $200 minimum anyway.</div>
     <div class="shop"><a class="shopbtn" href="https://shop.mango.com/us" target="_blank" rel="noopener">Shop Mango<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-marc-jacobs">
-    <h3><a class="rlink" href="https://hillslist.com/marc-jacobs/">Marc Jacobs</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-marc-jacobs">
+    <h3><a class="rlink" href="https://hillslist.com/marc-jacobs/">Marc Jacobs</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span></div>
     <div class="off">Marc Jacobs' Winter Sale extra 25% off select sale items and its Cyber Specials ran through Dec 1. I couldn't confirm what's running now: its site blocks automated checks.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold until I can confirm what's running now.</div>
     <div class="shop"><a class="shopbtn" href="https://www.marcjacobs.com/" target="_blank" rel="noopener">Shop Marc Jacobs<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-meijer">
-    <h3><a class="rlink" href="https://hillslist.com/meijer/">Meijer</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-meijer">
+    <h3><a class="rlink" href="https://hillslist.com/meijer/">Meijer</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.meijer.com/shopping/weekly-ad" target="_blank" rel="noopener">Source<span class="sr"> for the Meijer offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The new weekly ad and holiday deals run Dec 2–8.</div>
-    <div class="note">Check the ad dates for your item before you go.</div>
+    <div class="note">Split. Buy what's in this week's ad (Dec 2–8); wait on the rest.</div>
     <div class="shop"><a class="shopbtn" href="https://www.meijer.com/" target="_blank" rel="noopener">Shop Meijer<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-michaels">
@@ -833,11 +832,11 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     
     <div class="shop"><a class="shopbtn" href="https://www.michaels.com/" target="_blank" rel="noopener">Shop Michaels<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-naturalizer">
-    <h3><a class="rlink" href="https://hillslist.com/naturalizer/">Naturalizer</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-naturalizer">
+    <h3><a class="rlink" href="https://hillslist.com/naturalizer/">Naturalizer</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Shoes</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · brand email</span></div>
     <div class="off">Naturalizer's Cyber Monday extra 40% off (code MONDAY40) ended Dec 1 at 11:59 p.m. CT. No new offer confirmed yet.</div>
-    <div class="note">Already a Black Friday offer.</div>
+    <div class="note">Hold. The Cyber Monday code has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.naturalizer.com/" target="_blank" rel="noopener">Shop Naturalizer<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-new-balance">
@@ -854,11 +853,11 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.nike.com/" target="_blank" rel="noopener">Shop Nike<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-nordstrom">
-    <h3><a class="rlink" href="https://hillslist.com/nordstrom/">Nordstrom</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-nordstrom">
+    <h3><a class="rlink" href="https://hillslist.com/nordstrom/">Nordstrom</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.nordstrom.com/browse/sale/black-friday/women" target="_blank" rel="noopener">Source<span class="sr"> for the Nordstrom offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Black Friday Sale (billed as Cyber Monday deals, up to 60% off) and the gift-card bonus ended Dec 1. Nordstrom's menus still list Cyber Sale sections, but I couldn't confirm their terms.</div>
-    <div class="note">Runs through Cyber Monday, so this is the Black Friday sale.</div>
+    <div class="note">Hold. The Black Friday sale has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://www.nordstrom.com/" target="_blank" rel="noopener">Shop Nordstrom<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-nordstrom-rack">
@@ -870,7 +869,7 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-nuface">
     <h3><a class="rlink" href="https://hillslist.com/nuface/">NuFACE</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.mynuface.com/pages/black-friday-cyber-monday-2026" target="_blank" rel="noopener">Source<span class="sr"> for the NuFACE offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.mynuface.com/pages/black-friday-cyber-monday-2026" target="_blank" rel="noopener">Source<span class="sr"> for the NuFACE offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Up to 50% off sitewide: 30% off, 40% off orders of $500+ and 50% off $750+, no code. NuFACE's Dec 1 email said the sale ends at midnight; its earlier terms said Dec 2 at 11:59 p.m. ET, and its site still shows the tiers on Dec 2, plus free Power Patches with $750+ while supplies last. Free shipping.</div>
     <div class="note">NuFACE calls these its best prices of the year.</div>
     <div class="shop"><a class="shopbtn" href="https://www.mynuface.com/" target="_blank" rel="noopener">Shop NuFACE<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
@@ -882,25 +881,25 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit for sale and clearance styles. Sizes in popular cuts sell out fast once early sales launch, so waiting risks losing your size.</div>
     <div class="shop"><a class="shopbtn" href="https://www.nydj.com/" target="_blank" rel="noopener">Shop NYDJ<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-old-navy">
-    <h3><a class="rlink" href="https://hillslist.com/old-navy/">Old Navy</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554" target="_blank" rel="noopener">Source<span class="sr"> for the Old Navy offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Cyber Monday sale: 50–60% off everything, even new arrivals, plus an extra 20% off when you spend $100+, online only, for a limited time. No code. Exclusions apply. No end date posted.</div>
-    <div class="note">Stacked discounts. Hard to beat.</div>
+<article class="item hold" id="r-old-navy">
+    <h3><a class="rlink" href="https://hillslist.com/old-navy/">Old Navy</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554" target="_blank" rel="noopener">Source<span class="sr"> for the Old Navy offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Old Navy's Cyber Monday sale (50–60% off everything, plus an extra 20% off $100+, online only) still showed on its site on Dec 2, but its countdown had run out. I couldn't confirm it's still on.</div>
+    <div class="note">Hold until I can confirm the Cyber Monday sale is still on.</div>
     <div class="shop"><a class="shopbtn" href="https://oldnavy.gap.com/" target="_blank" rel="noopener">Shop Old Navy<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-parke">
-    <h3><a class="rlink" href="https://hillslist.com/parke/">Parke</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-parke">
+    <h3><a class="rlink" href="https://hillslist.com/parke/">Parke</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · Hillary + retailer site</span><a class="srclink" href="https://parkeofficial.com/collections/bfcm-sale-2026" target="_blank" rel="noopener">Source<span class="sr"> for the Parke offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Parke's Black Friday sale (20% off as marked across its BFCM Sale collection) has ended: the Varsity Mockneck is back to $130, and the collection's pieces show sold out. Parke has a big, loyal following, and its restocks tend to sell out fast. The homepage says the next drop is coming soon.</div>
-    
+    <div class="note">Hold. The sale has ended. Watch for the next drop.</div>
     <div class="shop"><a class="shopbtn" href="https://parkeofficial.com/" target="_blank" rel="noopener">Shop Parke<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-paula-s-choice">
-    <h3><a class="rlink" href="https://hillslist.com/paulas-choice/">Paula's Choice</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Nov 20, 2026 · retailer site</span><a class="srclink" href="https://www.paulaschoice.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Paula's Choice offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Black Friday sale is on now: 30% off sitewide with code CYBER26, plus 1 free gift on $100+ or 3 free gifts on $150+.</div>
-    <div class="note">Paula's Choice's Black Friday offer, already live.</div>
+<article class="item hold" id="r-paula-s-choice">
+    <h3><a class="rlink" href="https://hillslist.com/paulas-choice/">Paula's Choice</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Nov 20, 2026 · retailer site</span><a class="srclink" href="https://www.paulaschoice.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Paula's Choice offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Paula's Choice's Black Friday offer (30% off sitewide with code CYBER26) was last confirmed Nov 20. I couldn't confirm what's running now: its site doesn't load for automated checks.</div>
+    <div class="note">Hold until I can confirm a current sale.</div>
     <div class="shop"><a class="shopbtn" href="https://www.paulaschoice.com/" target="_blank" rel="noopener">Shop Paula's Choice<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-perricone-md">
@@ -917,25 +916,25 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.potterybarn.com/" target="_blank" rel="noopener">Shop Pottery Barn<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-quince">
-    <h3><a class="rlink" href="https://hillslist.com/quince/">Quince</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-quince">
+    <h3><a class="rlink" href="https://hillslist.com/quince/">Quince</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · Hillary + retailer site</span><a class="srclink" href="https://www.quince.com/end-of-year-sale" target="_blank" rel="noopener">Source<span class="sr"> for the Quince offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Quince's Black Friday and Cyber Monday deals (its biggest sale ever, with new deals daily) ended Nov 30 at 11:59 p.m. PT. Its site now has an End of Year Sale with markdowns on select items (like a lamp at 40% off through Dec 4); no sitewide discount posted. Free shipping and 365-day returns.</div>
-    <div class="note">Hit. Quince's biggest sale ever is here, with new deals every day through Nov 30. Shop the drops.</div>
+    <div class="note">Split. Buy the End of Year markdowns you love; wait on the rest.</div>
     <div class="shop"><a class="shopbtn" href="https://www.quince.com/shop/black-friday-deals-2026" target="_blank" rel="noopener">Shop Quince<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-rag-bone">
-    <h3><a class="rlink" href="https://hillslist.com/rag-and-bone/">rag &amp; bone</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-rag-bone">
+    <h3><a class="rlink" href="https://hillslist.com/rag-and-bone/">rag &amp; bone</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.rag-bone.com/black-friday-sale/" target="_blank" rel="noopener">Source<span class="sr"> for the rag &amp; bone offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Cyber Sale (up to 75% off select styles, online only) ended Dec 2 at 3 a.m. ET, per rag &amp; bone's email, and no longer shows on its site. Some items still show 25% off, applied in cart. No new sale confirmed yet.</div>
-    <div class="note">Hit. rag &amp; bone went to 30% off everything for Black Friday, no exclusions, and added a Cyber Sale up to 75% off. Shop it now.</div>
+    <div class="note">Hold. The Cyber Sale ended this morning.</div>
     <div class="shop"><a class="shopbtn" href="https://www.rag-bone.com/" target="_blank" rel="noopener">Shop rag &amp; bone<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-sephora">
-    <h3><a class="rlink" href="https://hillslist.com/sephora/">Sephora</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-sephora">
+    <h3><a class="rlink" href="https://hillslist.com/sephora/">Sephora</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.sephora.com/beauty/cyber-week-deals-preview" target="_blank" rel="noopener">Source<span class="sr"> for the Sephora offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Sephora's Black Friday deals ran through Nov 30. Its Cyber Monday deals page is up, but I couldn't confirm current offers.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold until I can confirm current offers.</div>
     <div class="shop"><a class="shopbtn" href="https://www.sephora.com/" target="_blank" rel="noopener">Shop Sephora<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-sharkninja">
@@ -945,39 +944,39 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit. Deals vary by model, so check yours.</div>
     <div class="shop"><a class="shopbtn" href="https://www.sharkninja.com/" target="_blank" rel="noopener">Shop SharkNinja<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-sick-science">
-    <h3><a class="rlink" href="https://hillslist.com/sick-science/">Sick Science</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-sick-science">
+    <h3><a class="rlink" href="https://hillslist.com/sick-science/">Sick Science</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Nov 28, 2026 · retailer site</span><a class="srclink" href="https://sicksciencelabs.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Sick Science offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">SickScience Labs exosome skincare. Black Friday on sicksciencelabs.com (30% off everything, serums and sets, no code) ran through Nov 29. No new offer confirmed yet. Ulta's 30%-off serum deal no longer shows on its product pages.</div>
-    <div class="note">Hit. One of my favorite beauty brands. ShapeShift has helped with my turkey neck, so I'm not waiting on this one. 30% off everything on sicksciencelabs.com through Nov 29.</div>
+    <div class="note">Hold. The Black Friday sale has ended. Still one of my favorite beauty brands.</div>
     <div class="shop"><a class="shopbtn" href="https://www.ulta.com/brand/sickscience-labs" target="_blank" rel="noopener">Shop Sick Science<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-skims">
     <h3><a class="rlink" href="https://hillslist.com/skims/">SKIMS</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Underwear &amp; Sleepwear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://skims.com/pages/promo-terms" target="_blank" rel="noopener">Source<span class="sr"> for the SKIMS offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Underwear &amp; Sleepwear</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://skims.com/pages/promo-terms" target="_blank" rel="noopener">Source<span class="sr"> for the SKIMS offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Black Friday Cyber Monday Sale, ending tonight, Dec 2 at 11:59 p.m. PT: 30% off sitewide, including NikeSKIMS (except the NikeSKIMS Waffle Racer), online and in SKIMS U.S. stores, applied automatically. Sale styles get an extra 30% off (40% in SKIMS Outlet stores). Free U.S. shipping on $75+. Bundles, multi-buys and gift cards excluded.</div>
-    <div class="note">Hit. It's SKIMS' Black Friday sale, it runs through Dec 2, and sale styles get an extra 30% off on top.</div>
+    <div class="note">Hit. 30% off sitewide ends tonight, and sale styles get an extra 30% off.</div>
     <div class="shop"><a class="shopbtn" href="https://skims.com/" target="_blank" rel="noopener">Shop SKIMS<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-spanx">
-    <h3><a class="rlink" href="https://hillslist.com/spanx/">Spanx</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-spanx">
+    <h3><a class="rlink" href="https://hillslist.com/spanx/">Spanx</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Apparel</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://www.spanx.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Spanx offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Spanx's extended sale (up to 50% off sitewide, plus an extra 30% off select sale styles for up to 70% off) and the free blanket with $350+ ended Dec 2 at 7 a.m. ET, per its fine print. No new offer confirmed yet.</div>
-    <div class="note">Hit. Spanx calls this its biggest sale of the year. Just know that deeper markdowns are final sale.</div>
+    <div class="note">Hold. The sale ended this morning.</div>
     <div class="shop"><a class="shopbtn" href="https://www.spanx.com/" target="_blank" rel="noopener">Shop Spanx<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-supergoop-">
-    <h3><a class="rlink" href="https://hillslist.com/supergoop/">Supergoop!</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-supergoop-">
+    <h3><a class="rlink" href="https://hillslist.com/supergoop/">Supergoop!</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Beauty</span><span class="status review">Needs review</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://supergoop.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Supergoop! offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Supergoop's 20% off sitewide, Super Steals (up to 40% off select SPF) and free gifts ($70+ and $90+) were set to end Dec 1 at 11:59 p.m. ET. On Dec 2 its site still shows them next to an expired countdown, so they may come down any time.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold. The sale was set to end Dec 1.</div>
     <div class="shop"><a class="shopbtn" href="https://supergoop.com/" target="_blank" rel="noopener">Shop Supergoop!<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-target">
     <h3><a class="rlink" href="https://hillslist.com/target/">Target</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information" target="_blank" rel="noopener">Source<span class="sr"> for the Target offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information" target="_blank" rel="noopener">Source<span class="sr"> for the Target offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Monday (Nov 30) has ended. Target Plus deals end today, Dec 2: up to 60% off toys and holiday décor, and up to 50% off cookware, bakeware and shoes. Next: Target Circle members get 10% off Target GiftCards Dec 5–6 (up to $50 per transaction). Deal of the Day and Holiday Price Match continue through Dec 24.</div>
-    <div class="note">Hit. Target's Black Friday sale has launched.</div>
+    <div class="note">Hit for the Target Plus deals, which end tonight.</div>
     <div class="shop"><a class="shopbtn" href="https://www.target.com/" target="_blank" rel="noopener">Shop Target<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-the-home-depot">
@@ -989,30 +988,30 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-the-noli-shop">
     <h3><a class="rlink" href="https://hillslist.com/the-noli-shop/">The Noli Shop</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://thenolishop.com/" target="_blank" rel="noopener">Source<span class="sr"> for the The Noli Shop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://thenolishop.com/" target="_blank" rel="noopener">Source<span class="sr"> for the The Noli Shop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Extended one more day: 30% off everything, no code (it comes off in your bag), through tonight, Dec 2 at midnight ET, per Noli's Dec 2 email, which says there's no extension after this one. Sale styles up to 70% off.</div>
     <div class="note">Sitewide with no code. Popular pieces are selling down.</div>
     <div class="shop"><a class="shopbtn" href="https://thenolishop.com/" target="_blank" rel="noopener">Shop The Noli Shop<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-think-royln">
-    <h3><a class="rlink" href="https://hillslist.com/think-royln/">Think Royln</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-think-royln">
+    <h3><a class="rlink" href="https://hillslist.com/think-royln/">Think Royln</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://thinkroyln.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Think Royln offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Think Royln's 25% off sitewide (code EXTRA25) ran through Nov 30. No new offer confirmed yet.</div>
-    <div class="note">The sale already runs through Black Friday weekend, so there's no reason to wait unless a deeper offer is announced. Free shipping starts at $150.</div>
+    <div class="note">Hold. The 25% off sitewide has ended.</div>
     <div class="shop"><a class="shopbtn" href="https://thinkroyln.com/" target="_blank" rel="noopener">Shop Think Royln<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-tj-maxx">
-    <h3><a class="rlink" href="https://hillslist.com/tj-maxx/">TJ Maxx</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-tj-maxx">
+    <h3><a class="rlink" href="https://hillslist.com/tj-maxx/">TJ Maxx</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Nov 27, 2026 · brand email</span><a class="srclink" href="https://tjmaxx.tjx.com/" target="_blank" rel="noopener">Source<span class="sr"> for the TJ Maxx offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">No Black Friday discount. Today's &quot;Black Friday Exclusive&quot; email offers 24-hour early access online but names no discount. Free shipping on $89+ with code SHIP89. Holiday returns are extended, and participating stores have longer hours.</div>
-    
+    <div class="note">Hold. No sale, just everyday prices and new markdowns.</div>
     <div class="shop"><a class="shopbtn" href="https://tjmaxx.tjx.com/" target="_blank" rel="noopener">Shop TJ Maxx<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-tommy-john">
-    <h3><a class="rlink" href="https://hillslist.com/tommy-john/">Tommy John</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-tommy-john">
+    <h3><a class="rlink" href="https://hillslist.com/tommy-john/">Tommy John</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Underwear &amp; Sleepwear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · brand email</span><a class="srclink" href="https://tommyjohn.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Tommy John offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">The Cyber Monday 50% off sitewide (code CYBER50) ended Dec 1. Now, per Tommy John's Dec 2 email: up to 20% off men's underwear and undershirt multipacks, women's underwear 5 for $60, Downtime sleep sets from $78, Ultimate Comfort Bras $38 (no code) and up to 75% off clearance, at tommyjohn.com and Tommy John stores. No end dates given. Free standard shipping on $75+.</div>
-    <div class="note">Hit. Check that code BF50 works at checkout.</div>
+    <div class="note">Split. Multipacks and clearance are discounted; the rest isn't.</div>
     <div class="shop"><a class="shopbtn" href="https://tommyjohn.com/" target="_blank" rel="noopener">Shop Tommy John<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-travelpro">
@@ -1022,46 +1021,46 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Buy now if you need it before you travel.</div>
     <div class="shop"><a class="shopbtn" href="https://www.travelpro.com/" target="_blank" rel="noopener">Shop Travelpro<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-tumi">
-    <h3><a class="rlink" href="https://hillslist.com/tumi/">TUMI</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-tumi">
+    <h3><a class="rlink" href="https://hillslist.com/tumi/">TUMI</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Bags &amp; Travel</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · retailer site</span><a class="srclink" href="https://www.tumi.com/c/gifting/black-friday/" target="_blank" rel="noopener">Source<span class="sr"> for the TUMI offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">TUMI's extra 15% off sale styles ended Nov 30. Its site shows a Semi-Annual Sale (up to 30% off) and Build Your Set (10%, 15% or 20% off 2, 3 or 4 full-price items), but I couldn't confirm the dates.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Hold until I can confirm the sale dates.</div>
     <div class="shop"><a class="shopbtn" href="https://www.tumi.com/" target="_blank" rel="noopener">Shop TUMI<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-ulta">
     <h3><a class="rlink" href="https://hillslist.com/ulta/">Ulta</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.ulta.com/promotion/big-holiday-beauty-sale" target="_blank" rel="noopener">Source<span class="sr"> for the Ulta offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Big Holiday Beauty Sale, up to 40% off, in stores and online through Dec 24 at 11:59 p.m. CT, with deals changing weekly (for example, up to 40% off makeup through Dec 5; a new wave Dec 6–12). Members also get a free robe or throw with a $75 select fragrance purchase, through Jan 1. The Cyber Monday deals ended Dec 1. Free shipping on $35+.</div>
-    <div class="note">Hit. Ulta's Black Friday sale is live.</div>
+    <div class="note">Hit. The Big Holiday Beauty Sale runs through Dec 24, with new deals each week.</div>
     <div class="shop"><a class="shopbtn" href="https://www.ulta.com/" target="_blank" rel="noopener">Shop Ulta<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-uncommon-goods">
-    <h3><a class="rlink" href="https://hillslist.com/uncommon-goods/">Uncommon Goods</a></h3><span class="tag hit">Hit</span>
+<article class="item hold" id="r-uncommon-goods">
+    <h3><a class="rlink" href="https://hillslist.com/uncommon-goods/">Uncommon Goods</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Kids &amp; Gifts</span><span class="status review">Needs review</span><span>Checked Dec 1, 2026 · brand email</span><a class="srclink" href="https://www.uncommongoods.com/sets/black-friday-deals" target="_blank" rel="noopener">Source<span class="sr"> for the Uncommon Goods offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Uncommon Goods' Cyber Monday deals on select gifts ended Nov 30, per its &quot;Last chance&quot; email. No new sale confirmed yet.</div>
-    <div class="note">Good for gifting now.</div>
+    <div class="note">Hold. The Cyber Monday deals have ended. Still good for gifting.</div>
     <div class="shop"><a class="shopbtn" href="https://www.uncommongoods.com/" target="_blank" rel="noopener">Shop Uncommon Goods<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-uniqlo">
-    <h3><a class="rlink" href="https://hillslist.com/uniqlo/">Uniqlo</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-uniqlo">
+    <h3><a class="rlink" href="https://hillslist.com/uniqlo/">Uniqlo</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.uniqlo.com/us/en/spl/black-friday-sale" target="_blank" rel="noopener">Source<span class="sr"> for the Uniqlo offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Black Friday has ended. Uniqlo's Cyber Week deals are on: limited-time, online-only lower prices, per its site and Dec 1 email. No specific prices or end dates posted. Sign-up offers: $10 off $75+ in the app, $5 off $50+ online for email sign-ups.</div>
-    <div class="note">Hit.</div>
+    <div class="note">Split. Cyber Week prices are online only and vary by item.</div>
     <div class="shop"><a class="shopbtn" href="https://www.uniqlo.com/us/en/" target="_blank" rel="noopener">Shop Uniqlo<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-white-house-black-market">
-    <h3><a class="rlink" href="https://hillslist.com/white-house-black-market/">White House Black Market</a></h3><span class="tag hit">Hit</span>
+<article class="item split" id="r-white-house-black-market">
+    <h3><a class="rlink" href="https://hillslist.com/white-house-black-market/">White House Black Market</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · Hillary + retailer site</span><a class="srclink" href="https://www.whitehouseblackmarket.com/store/page/holiday-shop" target="_blank" rel="noopener">Source<span class="sr"> for the White House Black Market offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Flash (50% off everything) has ended. Now: 25% off your entire purchase, for a limited time, no end date posted. Exclusions apply. Also: buy $100 in gift cards and get $20 to spend later.</div>
-    <div class="note">Hit. 40% off is a strong deal.</div>
+    <div class="note">Split. 25% off is fine, but it was 50% off on Cyber Monday. Buy only what you need now.</div>
     <div class="shop"><a class="shopbtn" href="https://www.whitehouseblackmarket.com/store/category/new/cat210006" target="_blank" rel="noopener">Shop White House Black Market<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-williams-sonoma">
     <h3><a class="rlink" href="https://hillslist.com/williams-sonoma/">Williams Sonoma</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 2, 2026 · retailer site</span><a class="srclink" href="https://www.williams-sonoma.com/shop/sale-special-offer/black-friday-deals/" target="_blank" rel="noopener">Source<span class="sr"> for the Williams Sonoma offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">Cyber Week deals: up to 60% off All-Clad, Breville, Le Creuset and more. Clearance up to 75% off. Free shipping on thousands of items. No end date posted.</div>
-    <div class="note">Order by Nov 20 at 12 p.m. PT for Thanksgiving delivery.</div>
+    <div class="note">Hit. Cyber Week deals are up to 60% off.</div>
     <div class="shop"><a class="shopbtn" href="https://www.williams-sonoma.com/" target="_blank" rel="noopener">Shop Williams Sonoma<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-zara">
@@ -1237,24 +1236,24 @@ function shopUrl(d){
  checked / source: shown on each card when filled in
 */
 const DEALS = [
-  {name:"Bombas", category:"Apparel & Basics", verdict:"hit", status:"confirmed", discount:40,
+  {top:"Up to 40% off packs, and 25% off everything else.", ends:"2026-12-03T07:59:00Z", name:"Bombas", category:"Apparel & Basics", verdict:"hit", status:"confirmed", discount:40,
    offer:"Up to 40% off packs of socks, underwear and tees, plus 25% off everything else, applied automatically (or code BIGHOLIDAY25), online and in Bombas stores. Ends tonight, Dec 2 at 11:59 p.m. PT, per Bombas' terms page and Dec 2 email. Select slippers and shoes are up to 40% off. Excludes gift cards. Can't be combined with the new-customer discount. Free shipping on orders over $75.",
    note:"Hit. Now we're talking: up to 40% off packs, and 25% off everything else.",
    checked:"Dec 2, 2026 · Hillary + brand email", source:"https://bombas.com/pages/promo-offer-terms"},
   {name:"Quince", category:"Bags & Travel", verdict:"hit", status:"review", discount:0,
    offer:"",
    note:"",
-   checked:"", source:"", pick:{v:"hit", q:"Quince: will Cyber Monday be the day?", call:"I've been hitting Quince every day and I'm still waiting for some of my favs to go on sale. Here's hoping Cyber Monday will be that day. New deals drop daily through Nov 30."}}
+   checked:"", source:"", pick:{v:"hit", off:true, q:"Quince: will Cyber Monday be the day?", call:"I've been hitting Quince every day and I'm still waiting for some of my favs to go on sale. Here's hoping Cyber Monday will be that day. New deals drop daily through Nov 30."}}
 ];
 
 DEALS.push(
-  {name:"Athleta", category:"Activewear", verdict:"hit", status:"confirmed", discount:70,
+  {ends:"2026-12-03T04:59:00Z", name:"Athleta", category:"Activewear", verdict:"hit", status:"confirmed", discount:70,
    offer:"Still showing on Athleta's site on Dec 2: 40% off everything, no code, plus up to 70% off new sale styles and an extra 15% off with code PLUS15, billed as \"Ends tonight\" (no date posted). Athleta's emails had said it ended Dec 1. Exclusions apply.",
    note:"Hit.",
    checked:"Dec 2, 2026 · retailer site", source:"https://athleta.gap.com/"},
-  {name:"Think Royln", category:"Bags & Travel", verdict:"hit", status:"review", discount:25,
+  {name:"Think Royln", category:"Bags & Travel", verdict:"hold", status:"review", discount:25,
    offer:"Think Royln's 25% off sitewide (code EXTRA25) ran through Nov 30. No new offer confirmed yet.",
-   note:"The sale already runs through Black Friday weekend, so there's no reason to wait unless a deeper offer is announced. Free shipping starts at $150.",
+   note:"Hold. The 25% off sitewide has ended.",
    checked:"Dec 1, 2026 · retailer site", source:"https://thinkroyln.com/"}
 );
 
@@ -1279,243 +1278,256 @@ Object.entries(MORE).forEach(([category, names]) => names.forEach(name =>
 const W = "Nov 18, 2026 · retailer site";
 const E = "Nov 18, 2026 · brand email", E17 = "Nov 17, 2026 · brand email", E15 = "Nov 15, 2026 · brand email";
 const UPDATES = {
-  "Adidas": {source:"https://www.adidas.com/us/black_friday", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 1, 2026 · retailer site",
+  "Adidas": {ends:"2026-12-03T07:59:00Z", source:"https://www.adidas.com/us/black_friday", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 1, 2026 · retailer site",
     offer:"Cyber Monday: an extra 40% off full-price and sale styles with code CYBER, Nov 29 through Dec 2 at 11:59 p.m. PT, online at adidas.com only. Many exclusions, including Samba, Gazelle, Campus, SL 72, Spezial, Stan Smith, Superstar, select Ultraboost and adizero, Y-3 and other collaborations, World Cup 26 jerseys, final sale items and gift cards.",
-    note:"Hit. The public Black Friday sale is live, up to 60% off."},
-  "ASICS": {source:"https://www.asics.com/us/en-us/cyber-deals/c/aa70101910/", verdict:"hit", status:"review", discount:30, checked:"Dec 1, 2026 · brand email",
+    note:"Hit. Extra 40% off with code CYBER, ending tonight."},
+  "ASICS": {source:"https://www.asics.com/us/en-us/cyber-deals/c/aa70101910/", verdict:"hold", status:"review", discount:30, checked:"Dec 1, 2026 · brand email",
     offer:"ASICS Cyber Deals ended Nov 30 at 11:59 p.m. ET: OneASICS members got $80 off $200+ (applied automatically), plus 20% off select clothing and accessories, online only. No new offer confirmed yet.",
-    note:"Hit."},
-  "Ann Taylor": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.anntaylor.com/",
+    note:"Hold. The Cyber Deals have ended. Wait for the next sale."},
+  "Ann Taylor": {top:"30% off full-price styles through Dec 4, no code.", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.anntaylor.com/",
     offer:"New: 30% off full-price styles, no code, prices as marked, in U.S. Ann Taylor stores (not Factory) and at anntaylor.com, Dec 2 through Dec 4 at 2:59 a.m. ET. Excludes Core Suiting, The Premium Collection, The Preview and third-party brands. Plus an extra 50% off sale styles, today only, Dec 2 (ends 11:59 p.m. ET); final sale items can't be returned. Free shipping on $150+. The 50% off everything ended Dec 1.",
     note:"Hit."},
-  "LOFT": {source:"https://www.loft.com/", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site + brand email",
+  "LOFT": {top:"50% off everything, plus an extra 20% off.", ends:"2026-12-03T07:59:00Z", source:"https://www.loft.com/", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Ends tonight: 50% off everything at loft.com plus an extra 20% off everything, no code, prices as marked, through Dec 2 (the email says it ends Dec 3 at 2:59 a.m. ET; the extra 20% also applies in U.S. LOFT stores with barcode, not Outlet). Also through Dec 2 at loft.com: $25 tops and sweaters, $30 pants, $75 outerwear, $35 jeans (not Selvedge) and free standard shipping with no minimum. Excludes cashmere, Sneak Preview and third-party brands. Separately, 25% off cashmere through Dec 25.",
     note:"Hit."},
-  "Everlane": {source:"https://support.everlane.com/en_us/black-friday-2026-offer-details-exclusions-BJI5KX9Cfe", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 2, 2026 · retailer site + brand email",
+  "Everlane": {ends:"2026-12-03T07:59:00Z", source:"https://support.everlane.com/en_us/black-friday-2026-offer-details-exclusions-BJI5KX9Cfe", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Ends tonight: 40% off everything (select styles, per the fine print), no code, through Dec 2 at 11:59 p.m. PT. Everlane's email says online only; its offer-details page says online and in stores. The Cyber Monday 50% off has ended. Exclusions apply.",
-    note:"Sitewide and already labeled Black Friday, so waiting is unlikely to beat it."},
-  "Coach": {source:"https://www.coach.com/shop/sale/view-all", verdict:"hit", status:"review", discount:25, checked:"Dec 2, 2026 · retailer site",
+    note:"Hit. 40% off everything ends tonight."},
+  "Coach": {source:"https://www.coach.com/shop/sale/view-all", verdict:"hold", status:"review", discount:25, checked:"Dec 2, 2026 · retailer site",
     offer:"Coach's Black Friday extra 25% off ended Dec 1 at 11:59 p.m. ET. Its sale page still shows marked-down styles (about 25% off), with no event or end date posted.",
-    note:"Hit."},
-  "Charlotte Tilbury": {source:"https://www.charlottetilbury.com/us/products/black-friday-beauty-deals", verdict:"hit", status:"confirmed", discount:45, checked:"Dec 2, 2026 · retailer site",
+    note:"Hold. The Black Friday extra 25% off has ended."},
+  "Charlotte Tilbury": {source:"https://www.charlottetilbury.com/us/products/black-friday-beauty-deals", verdict:"split", status:"confirmed", discount:45, checked:"Dec 2, 2026 · retailer site",
     offer:"The Cyber Monday 25% off everything has ended. Still on, no end dates posted: up to 45% off select beauty kits, up to 70% off select fragrance, and a free mini mascara and lipstick with $125+. Free delivery and returns on orders over $50.",
-    note:"Good for stocking up on icons you already use. Mystery bags are a gamble."},
+    note:"Split. Kits and fragrance are deeply discounted now; wait on everything else."},
   "SharkNinja": {source:"https://www.sharkninja.com/sales-offers/shop-all-sale", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site",
     offer:"The Cyber Monday code CYBER ended Dec 1. Now on SharkNinja's site: markdowns and free gifts with select purchases (like a free handheld vacuum, a $99.99 value), applied in cart while supplies last. No end dates posted. Free shipping on $99+.",
     note:"Hit. Deals vary by model, so check yours."},
-  "Tommy John": {source:"https://tommyjohn.com/", verdict:"hit", status:"confirmed", discount:20, checked:"Dec 2, 2026 · brand email",
+  "Tommy John": {source:"https://tommyjohn.com/", verdict:"split", status:"confirmed", discount:20, checked:"Dec 2, 2026 · brand email",
     offer:"The Cyber Monday 50% off sitewide (code CYBER50) ended Dec 1. Now, per Tommy John's Dec 2 email: up to 20% off men's underwear and undershirt multipacks, women's underwear 5 for $60, Downtime sleep sets from $78, Ultimate Comfort Bras $38 (no code) and up to 75% off clearance, at tommyjohn.com and Tommy John stores. No end dates given. Free standard shipping on $75+.",
-    note:"Hit. Check that code BF50 works at checkout."},
+    note:"Split. Multipacks and clearance are discounted; the rest isn't."},
   "Ulta": {source:"https://www.ulta.com/promotion/big-holiday-beauty-sale", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 2, 2026 · retailer site",
     offer:"Big Holiday Beauty Sale, up to 40% off, in stores and online through Dec 24 at 11:59 p.m. CT, with deals changing weekly (for example, up to 40% off makeup through Dec 5; a new wave Dec 6–12). Members also get a free robe or throw with a $75 select fragrance purchase, through Jan 1. The Cyber Monday deals ended Dec 1. Free shipping on $35+.",
-    note:"Hit. Ulta's Black Friday sale is live."},
-  "Naturalizer": {verdict:"hit", status:"review", discount:40, checked:"Dec 2, 2026 · brand email",
+    note:"Hit. The Big Holiday Beauty Sale runs through Dec 24, with new deals each week."},
+  "Naturalizer": {verdict:"hold", status:"review", discount:40, checked:"Dec 2, 2026 · brand email",
     offer:"Naturalizer's Cyber Monday extra 40% off (code MONDAY40) ended Dec 1 at 11:59 p.m. CT. No new offer confirmed yet.",
-    note:"Already a Black Friday offer."},
-  "Dolce Vita": {source:"https://www.dolcevita.com/collections/cyber-week-sale", verdict:"hit", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site + brand email",
+    note:"Hold. The Cyber Monday code has ended."},
+  "Dolce Vita": {source:"https://www.dolcevita.com/collections/cyber-week-sale", verdict:"hold", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Dolce Vita's Cyber Monday 30% off (code CYBER) and Cyber Week Preview (up to 50% off select styles) were set to end Dec 2 at about 6 a.m. ET, per its email fine print, but its site still showed both banners on Dec 2 morning, with no end date. Check the code at checkout. Excludes gift cards and final sale.",
-    note:"Hit."},
-  "The Noli Shop": {category:"Apparel", verdict:"hit", status:"confirmed", discount:70, checked:"Dec 2, 2026 · brand email", source:"https://thenolishop.com/",
+    note:"Hold. The Cyber Monday code was set to end this morning."},
+  "The Noli Shop": {ends:"2026-12-03T05:00:00Z", category:"Apparel", verdict:"hit", status:"confirmed", discount:70, checked:"Dec 2, 2026 · brand email", source:"https://thenolishop.com/",
     offer:"Extended one more day: 30% off everything, no code (it comes off in your bag), through tonight, Dec 2 at midnight ET, per Noli's Dec 2 email, which says there's no extension after this one. Sale styles up to 70% off.",
     note:"Sitewide with no code. Popular pieces are selling down."},
   "Perricone MD": {source:"https://www.perriconemd.com/c/offers/", verdict:"hit", status:"confirmed", discount:54, checked:"Dec 2, 2026 · retailer site",
     offer:"Cyber Week deals from $15 to $99, plus a free gift ($243 value) with $200+, through Dec 3, per Perricone's site (its email said Dec 2). Holiday sale: code HH26 takes up to 40% off nearly everything through Dec 27 at 11:59 p.m. PT or while supplies last. Jumbo sizes up to 54% off through Dec 31, online only. The Neuropeptide up to 50% off no longer shows. Excludes subscriptions. Free shipping on $75+.",
     note:"Perricone started Cyber Week early, and these are its biggest savings of the year. Best value if you already use the product: bigger size, lower price."},
-  "NuFACE": {source:"https://www.mynuface.com/pages/black-friday-cyber-monday-2026", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site + brand email",
+  "NuFACE": {ends:"2026-12-03T04:59:00Z", source:"https://www.mynuface.com/pages/black-friday-cyber-monday-2026", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Up to 50% off sitewide: 30% off, 40% off orders of $500+ and 50% off $750+, no code. NuFACE's Dec 1 email said the sale ends at midnight; its earlier terms said Dec 2 at 11:59 p.m. ET, and its site still shows the tiers on Dec 2, plus free Power Patches with $750+ while supplies last. Free shipping.",
     note:"NuFACE calls these its best prices of the year."},
-  "Kipling": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://us.kipling.com/pages/todays-offers",
+  "Kipling": {verdict:"hold", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://us.kipling.com/pages/todays-offers",
     offer:"Still showing on Kipling's site on Dec 2: 50% off sitewide (exclusions marked with an asterisk), plus an extra 15% off orders of $120+, and up to 60% off select Outlet styles. No code or end date posted; Kipling's email had said it ended Dec 1. Free shipping on all U.S. orders.",
-    note:"Check whether the bag you want is in the sale."},
-  "Marc Jacobs": {verdict:"hit", status:"review", discount:50, checked:"Dec 1, 2026 · brand email",
+    note:"Hold until I can confirm the Cyber Monday sale is still on. Its email said it ended."},
+  "Marc Jacobs": {verdict:"hold", status:"review", discount:50, checked:"Dec 1, 2026 · brand email",
     offer:"Marc Jacobs' Winter Sale extra 25% off select sale items and its Cyber Specials ran through Dec 1. I couldn't confirm what's running now: its site blocks automated checks.",
-    note:"Hit."},
+    note:"Hold until I can confirm what's running now."},
   "Travelpro": {source:"https://travelpro.com/", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Cyber Week sale: up to 60% off sitewide, no code, through Dec 6, per Travelpro's Dec 1 email. Free ground shipping on orders over $100. Deals include the VersaPack+ Carry-On at $162.50 and the Roundtrip Carry-on at $120.",
     note:"Buy now if you need it before you travel."},
-  "Supergoop!": {verdict:"hit", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://supergoop.com/",
+  "Supergoop!": {verdict:"hold", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://supergoop.com/",
     offer:"Supergoop's 20% off sitewide, Super Steals (up to 40% off select SPF) and free gifts ($70+ and $90+) were set to end Dec 1 at 11:59 p.m. ET. On Dec 2 its site still shows them next to an expired countdown, so they may come down any time.",
-    note:"Hit."},
-  "H&M": {verdict:"hit", status:"review", discount:60, checked:"Dec 1, 2026 · brand email", source:"https://www2.hm.com/en_us/index.html",
+    note:"Hold. The sale was set to end Dec 1."},
+  "H&M": {verdict:"hold", status:"review", discount:60, checked:"Dec 1, 2026 · brand email", source:"https://www2.hm.com/en_us/index.html",
     offer:"H&M's Cyber Monday Exclusive (up to 60% off, online only) was set to end Nov 30, per its final-hours email (an earlier email said Dec 1, and H&M says it may extend the sale). No new offer confirmed yet.",
-    note:"Hit."},
-  "lululemon": {source:"https://shop.lululemon.com/story/black-friday", verdict:"hit", status:"review", discount:40, checked:"Dec 1, 2026 · brand email",
+    note:"Hold. The Cyber Monday sale has ended."},
+  "lululemon": {source:"https://shop.lululemon.com/story/black-friday", verdict:"hold", status:"review", discount:40, checked:"Dec 1, 2026 · brand email",
     offer:"The Black Friday and Cyber Monday sale (marked styles up to 50% off, in stores, online and in the app) ended Nov 30 at 11:59 p.m. PT. No new offer confirmed yet.",
-    note:"Hit. The Black Friday sale is live, up to 50% off. Shop now."},
-  "Kate Spade": {category:"Bags & Travel", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · retailer site + brand email",
+    note:"Hold. The Black Friday sale has ended. We Made Too Much markdowns are still there."},
+  "Kate Spade": {top:"Outlet: up to 70% off, plus an extra 25% and 10% off.", ends:"2026-12-03T07:59:00Z", category:"Bags & Travel", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · retailer site + brand email",
     source:"https://www.katespadeoutlet.com/shop/deals/cyber-monday",
     offer:"Kate Spade Outlet Cyber Sale, last day today: up to 70% off, plus an extra 25% off 1,000+ styles online (the fine print runs that through Dec 28 at 11:59 p.m. PT) and an extra 10% off, applied automatically, online and in outlet shops, through tonight, Dec 2 at 11:59 p.m. PT. Doorbuster bags (like 4 Lucy wristlets for $99) through Dec 2; they don't take the extra 10%. Free tote with $150+ through Dec 2, while supplies last. Free ground shipping on orders over $50. Not valid at katespade.com, which says its up to 50% off select full-price styles is extended (its email said through Dec 2 at 11:59 p.m. PT; no new end date posted).",
-    note:"I don't expect Black Friday to beat this. Note: this is the Outlet, not katespade.com."},
-  "Amazon": {verdict:"hit", status:"review", discount:60, checked:"Dec 1, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/when-is-amazon-cyber-monday-faq",
+    note:"Hit. It's the last day of the Outlet's Cyber Sale. Note: this is the Outlet, not katespade.com."},
+  "Amazon": {verdict:"hold", status:"review", discount:60, checked:"Dec 1, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/when-is-amazon-cyber-monday-faq",
     offer:"Amazon's Black Friday Week and Cyber Monday event (Nov 19–30) has ended. No new sale confirmed yet.",
-    note:"It's live. Buy now if your item is in today's deals.",
+    note:"Hold. The Cyber Monday event has ended. Wait for the next deal drop.",
     pick:{q:"Amazon on Cyber Monday: buy now or wait?", call:"Don't wait around. Amazon's sale runs through Cyber Monday, Nov 30, and offers are disappearing quickly. Extra deal drops land on Cyber Monday at midnight and 8 a.m. PT. If something on your list is in today's deals, buy it."}},
   "Best Buy": {verdict:"hit", status:"confirmed", discount:0, checked:"Dec 1, 2026 · retailer site", source:"https://corporate.bestbuy.com/2026/holiday-calendar/",
     offer:"Cyber Monday ended Nov 30 at 11:59 p.m. CT. Cyber Week deals run Dec 1–6. Next up: Last-Minute Savings, Dec 18–24.",
-    note:"Hit. The Black Friday sale is live. Shop now, and check back for new deals as they drop."},
-  "Target": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information",
+    note:"Hit. Cyber Week deals run through Dec 6."},
+  "Target": {ends:"2026-12-03T04:59:00Z", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information",
     offer:"Cyber Monday (Nov 30) has ended. Target Plus deals end today, Dec 2: up to 60% off toys and holiday décor, and up to 50% off cookware, bakeware and shoes. Next: Target Circle members get 10% off Target GiftCards Dec 5–6 (up to $50 per transaction). Deal of the Day and Holiday Price Match continue through Dec 24.",
-    note:"Hit. Target's Black Friday sale has launched."},
+    note:"Hit for the Target Plus deals, which end tonight."},
   "Macy's": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 2, 2026 · retailer site", source:"https://www.macys.com/shop/sale/cyber-monday-deals/home?id=49051",
     offer:"Cyber Week deals: up to 70% off holiday décor and more, up to 60% off furniture and mattresses, plus an extra 30% off women's, men's, kids' and jewelry with code FRIEND (extra 25–40% off handbags, extra 10–30% off home). No end dates posted.",
-    note:"Already Black Friday pricing. If it's in the sale now, buy it."},
-  "Nordstrom": {verdict:"hit", status:"review", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.nordstrom.com/browse/sale/black-friday/women",
+    note:"Hit. Extra 30% off with code FRIEND, plus Cyber Week deals."},
+  "Nordstrom": {verdict:"hold", status:"review", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.nordstrom.com/browse/sale/black-friday/women",
     offer:"The Black Friday Sale (billed as Cyber Monday deals, up to 60% off) and the gift-card bonus ended Dec 1. Nordstrom's menus still list Cyber Sale sections, but I couldn't confirm their terms.",
-    note:"Runs through Cyber Monday, so this is the Black Friday sale."},
+    note:"Hold. The Black Friday sale has ended."},
   "Nordstrom Rack": {verdict:"hit", status:"confirmed", discount:35, checked:"Dec 2, 2026 · retailer site", source:"https://www.nordstromrack.com/clearance/limited-time-deals",
     offer:"Price drops, no end dates posted: extra 35% off select women's regular-price boots, up to an extra 35% off Stuart Weitzman, extra 25% off select jewelry and watches, up to an extra 30% off select beauty, extra 25% off luggage and up to an extra 25% off select home. The extra 40% off clearance was set to end Dec 1 (its menu still says \"Final Day\").",
     note:"Hit."},
   "Nike": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 1, 2026 · retailer site", source:"https://www.nike.com/w/cyber-monday-pqs2",
     offer:"Cyber Monday: extra 25% off with code CYBER. Up to 50% off best sellers. Extra 40% off select Jordan styles. The daily deals (extra 30–40% off) ended Nov 30. No end date posted.",
     note:"Hit."},
-  "Sephora": {source:"https://www.sephora.com/beauty/cyber-week-deals-preview", verdict:"hit", status:"review", discount:50, checked:"Dec 1, 2026 · retailer site",
+  "Sephora": {source:"https://www.sephora.com/beauty/cyber-week-deals-preview", verdict:"hold", status:"review", discount:50, checked:"Dec 1, 2026 · retailer site",
     offer:"Sephora's Black Friday deals ran through Nov 30. Its Cyber Monday deals page is up, but I couldn't confirm current offers.",
-    note:"Hit."},
-  "Coach Outlet": {verdict:"hit", status:"confirmed", discount:36, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.coach.com/shop/outlet/black-friday-deals/view-all",
+    note:"Hold until I can confirm current offers."},
+  "Coach Outlet": {verdict:"hold", status:"review", discount:36, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.coach.com/shop/outlet/black-friday-deals/view-all",
     offer:"Coach Outlet's site still shows Extra 25% Off Deals on Dec 2 (sale styles about 26–36% off), with no end date, though its email said the extra 25% ended Dec 1 at 11:59 p.m. ET. Online and in Coach Outlet stores.",
-    note:"Already Black Friday pricing. Check that your bag shows the extra 25%."},
-  "Old Navy": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 1, 2026 · retailer site", source:"https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554",
-    offer:"Cyber Monday sale: 50–60% off everything, even new arrivals, plus an extra 20% off when you spend $100+, online only, for a limited time. No code. Exclusions apply. No end date posted.",
-    note:"Stacked discounts. Hard to beat."},
+    note:"Hold until I can confirm the extra 25% off is still on. Its email said it ended Dec 1."},
+  "Old Navy": {verdict:"hold", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://oldnavy.gap.com/page/black-friday-cyber-monday-deals?cid=1166554",
+    offer:"Old Navy's Cyber Monday sale (50–60% off everything, plus an extra 20% off $100+, online only) still showed on its site on Dec 2, but its countdown had run out. I couldn't confirm it's still on.",
+    note:"Hold until I can confirm the Cyber Monday sale is still on."},
   "Gap": {verdict:"hit", status:"confirmed", discount:60, checked:"Nov 28, 2026 · Hillary + retailer site", source:"https://www.gap.com/browse/new/really-big-deals?cid=1168077",
     offer:"Gap has switched to Cyber Monday deals: 50% off everything (excludes select collabs, bags and beauty), plus 60% off \"really big deals\" online, now including outerwear, sweaters, matching PJs, sweats and accessories. 50% off GapBags and select fragrances. Extra 10% off in the Gap app (from Gap's text; not shown on the site). No codes or end dates posted.",
     note:"Hit."},
   "Banana Republic": {verdict:"hit", status:"confirmed", discount:40, checked:"Dec 1, 2026 · retailer site", source:"https://bananarepublic.gap.com/",
     offer:"The Cyber Event: 40% off your purchase, including new arrivals, sale and cashmere, plus an extra 40% off sale styles. Event exclusives from $40. No code. Exclusions apply. No end date posted.",
     note:"Hit."},
-  "FitFlop": {verdict:"hit", status:"review", discount:40, checked:"Dec 1, 2026 · brand email",
+  "FitFlop": {verdict:"hold", status:"review", discount:40, checked:"Dec 1, 2026 · brand email",
     offer:"FitFlop's Black Friday sale (up to 40% off boots, sneakers and slippers, plus an extra 10% off with code EXTRA10) ended Nov 30; the code ended Dec 1 at 8 a.m. GMT (3 a.m. ET). No new offer confirmed yet.",
-    note:"Hit. It's FitFlop's Black Friday sale, and up to 40% off is a good number. Check that your style is included."},
+    note:"Hold. The Black Friday sale has ended."},
   "HOKA": {source:"https://www.hoka.com/en/us/black-friday-cyber-monday/", verdict:"hit", status:"confirmed", discount:20, checked:"Dec 2, 2026 · Hillary + retailer site",
     offer:"Sale styles up to 30% off, including up to 20% off the Bondi 9 ($140, was $175) and other select styles and colors, for a limited time, while supplies last. Discount applied at checkout. Members (free to join): $40 off $200+, $50 off $250+, $60 off $300+, plus free socks with $250+, still show on HOKA's site on Dec 2 with no end date, though HOKA's emails dated them through Dec 1. Cyber exclusive: the Rincon 3 for $99, for a limited time.",
     note:"Hit."},
   "New Balance": {verdict:"hit", status:"confirmed", discount:40, checked:"Dec 1, 2026 · brand email",
     offer:"Cyber Monday: up to 40% off select styles at newbalance.com and participating stores, Nov 19 through Dec 28. Free shipping on all orders. Exclusions apply.",
     note:"Hit if your style is in the sale. Up to 40% off is a strong New Balance number."},
-  "Uniqlo": {source:"https://www.uniqlo.com/us/en/spl/black-friday-sale", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site + brand email",
+  "Uniqlo": {source:"https://www.uniqlo.com/us/en/spl/black-friday-sale", verdict:"split", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"Black Friday has ended. Uniqlo's Cyber Week deals are on: limited-time, online-only lower prices, per its site and Dec 1 email. No specific prices or end dates posted. Sign-up offers: $10 off $75+ in the app, $5 off $50+ online for email sign-ups.",
-    note:"Hit."},
+    note:"Split. Cyber Week prices are online only and vary by item."},
   "NYDJ": {verdict:"hit", status:"confirmed", discount:40, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://nydj.com/collections/40-off-holiday-sale",
     offer:"The Cyber Monday sale (40% off sitewide with code YAYDENIM, including an extra 40% off already-reduced sale jeans) ended Dec 1 at 11:59 p.m. ET. NYDJ's site now shows a 40% Off Holiday Sale collection, with no code or end date posted, and a Dec 2 email introduces a new $99 jean. Extended holiday returns on purchases Nov 1–Dec 25. NYDJ.com.",
     note:"Hit for sale and clearance styles. Sizes in popular cuts sell out fast once early sales launch, so waiting risks losing your size."},
-  "Mango": {source:"https://shop.mango.com/us/en", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · retailer site + brand email",
+  "Mango": {top:"30% off everything with code HOLIDAY30, through Dec 10.", source:"https://shop.mango.com/us/en", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · retailer site + brand email",
     offer:"New: Holiday Savings, 30% off everything with code HOLIDAY30, in stores and online, through Dec 10, per Mango's Dec 1 email (the site banner shows it too). Excludes items marked New Collection. The banner also mentions $190 without saying what it applies to. The Black Friday and Cyber Monday sales have ended.",
     note:"Hit. Mango's deals usually don't get better than this, and they usually come with a $200 minimum anyway."},
   "Lulus": {verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.lulus.com/",
     offer:"25% off sitewide with code BFCM26, now extended through Dec 3 at 11:59 p.m. PT, on lulus.com and the Lulus app. Also buy 2 sale items, get a third free, for a limited time (sale items are final sale). Excludes gift cards. Can't be combined with other codes.",
-    note:"Hit. Lulus calls this its best Black Friday offer, so I'm not waiting."},
+    note:"Hit. Lulus extended its best offer one more day, through Dec 3."},
   "Madewell": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://www.madewell.com/womens/black-friday/",
     offer:"Now: 40% off women's styles and up to 50% off gifts, with code JOLLY on select styles (tiles show 40% or 50% off). Also 25% off when you mix and match 3 or more tees. No end date posted. The 40% off everything ended on Cyber Monday.",
-    note:"40% off everything is Madewell's Black Friday number."},
+    note:"Hit. Code JOLLY takes 40–50% off select styles."},
   "Anthropologie": {verdict:"hit", status:"confirmed", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://www.anthropologie.com/help/current-promotions",
     offer:"Extra 50% off sale styles (final sale; excludes sale furniture, Terrain and wedding gowns). The Cyber Monday 30% off dresses no longer shows. New: 40% off sweaters, 40% off boots and slippers, up to 40% off candles and glassware, 30% off holiday décor and up to 30% off select beauty. Free shipping on $50+. No end dates posted.",
     note:"Hit."},
-  "Free People": {verdict:"hit", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://www.freepeople.com/current-sale/",
+  "Free People": {verdict:"hold", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://www.freepeople.com/current-sale/",
     offer:"The Cyber Monday extra 40% off sale no longer shows on Free People's site. Still on: free standard shipping and returns on all orders. No new sale confirmed yet.",
-    note:"Hit."},
+    note:"Hold. The extra 40% off sale has ended."},
   "Pottery Barn": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 1, 2026 · retailer site", source:"https://www.potterybarn.com/shop/sale/black-friday-deals/",
     offer:"Cyber Monday: up to 70% off, with furniture up to 60% off and bedding up to 70% off. No end date posted. Some exclusions apply.",
     note:"Hit."},
   "Williams Sonoma": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.williams-sonoma.com/shop/sale-special-offer/black-friday-deals/",
     offer:"Cyber Week deals: up to 60% off All-Clad, Breville, Le Creuset and more. Clearance up to 75% off. Free shipping on thousands of items. No end date posted.",
-    note:"Order by Nov 20 at 12 p.m. PT for Thanksgiving delivery."},
+    note:"Hit. Cyber Week deals are up to 60% off."},
   "Crate & Barrel": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.crateandbarrel.com/sale/black-friday-sale/",
     offer:"Cyber Deals: up to 50% off, with bestselling furniture marked \"ends tomorrow\" (no date posted). Sale up to 60% off décor and more. Free shipping on $79+. Exclusions apply.",
     note:"Hit."},
-  "TUMI": {verdict:"hit", status:"review", discount:40, checked:"Dec 1, 2026 · retailer site", source:"https://www.tumi.com/c/gifting/black-friday/",
+  "TUMI": {verdict:"hold", status:"review", discount:40, checked:"Dec 1, 2026 · retailer site", source:"https://www.tumi.com/c/gifting/black-friday/",
     offer:"TUMI's extra 15% off sale styles ended Nov 30. Its site shows a Semi-Annual Sale (up to 30% off) and Build Your Set (10%, 15% or 20% off 2, 3 or 4 full-price items), but I couldn't confirm the dates.",
-    note:"Hit."},
-  "BÉIS": {verdict:"hit", status:"confirmed", discount:20, checked:"Dec 2, 2026 · retailer site", source:"https://beistravel.com/pages/promotions",
+    note:"Hold until I can confirm the sale dates."},
+  "BÉIS": {verdict:"hold", status:"confirmed", discount:20, checked:"Dec 2, 2026 · retailer site", source:"https://beistravel.com/pages/promotions",
     offer:"BÉIS's Black Friday and Cyber Monday sale ended Nov 30 at 11:59 p.m. PT. Now on its site: up to 20% off travel sets and free shipping on orders of $140+, for a limited time. No end date posted.",
-    note:"Hit. Shop quick before the stock runs out."},
-  "Away": {verdict:"hit", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://www.awaytravel.com/pages/sale-terms",
+    note:"Hold. The big sale has ended. Sets are up to 20% off for now."},
+  "Away": {verdict:"hold", status:"review", discount:40, checked:"Dec 2, 2026 · retailer site", source:"https://www.awaytravel.com/pages/sale-terms",
     offer:"Away's Black Friday event (25% off sitewide, up to 40% off select styles, extra 10% off $750+) ended Dec 1 at 11:59 p.m. PT, per its sale terms. No new sale confirmed yet.",
-    note:"Hit."},
+    note:"Hold. The Black Friday event has ended. Wait for the next sale."},
   "Brooklinen": {verdict:"hit", status:"confirmed", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://www.brooklinen.com/pages/black-friday-cyber-monday-deals",
     offer:"Still showing on Dec 2: 25% off sitewide with code BFCM26 (\"ends soon,\" no date posted), and eight bundles at 50% off until Dec 3 at 8 a.m. ET. Free shipping over $100.",
     note:"Hit."},
-  "Paula's Choice": {verdict:"hit", status:"confirmed", discount:30, checked:"Nov 20, 2026 · retailer site", source:"https://www.paulaschoice.com/",
-    offer:"Black Friday sale is on now: 30% off sitewide with code CYBER26, plus 1 free gift on $100+ or 3 free gifts on $150+.",
-    note:"Paula's Choice's Black Friday offer, already live."},
-  "DSW": {verdict:"hit", status:"review", discount:30, checked:W, source:"https://www.dsw.com/",
+  "Paula's Choice": {verdict:"hold", status:"review", discount:30, checked:"Nov 20, 2026 · retailer site", source:"https://www.paulaschoice.com/",
+    offer:"Paula's Choice's Black Friday offer (30% off sitewide with code CYBER26) was last confirmed Nov 20. I couldn't confirm what's running now: its site doesn't load for automated checks.",
+    note:"Hold until I can confirm a current sale."},
+  "DSW": {verdict:"hold", status:"review", discount:30, checked:W, source:"https://www.dsw.com/",
     offer:"DSW's Early Black Friday offer (up to 30% off select brands, code BOOTFRIDAY) is out of date, and I couldn't confirm what's running now: DSW's site doesn't load for automated checks.",
-    note:"Hit."},
-  "Uncommon Goods": {verdict:"hit", status:"review", discount:70, checked:"Dec 1, 2026 · brand email", source:"https://www.uncommongoods.com/sets/black-friday-deals",
+    note:"Hold until I can confirm a current sale."},
+  "Uncommon Goods": {verdict:"hold", status:"review", discount:70, checked:"Dec 1, 2026 · brand email", source:"https://www.uncommongoods.com/sets/black-friday-deals",
     offer:"Uncommon Goods' Cyber Monday deals on select gifts ended Nov 30, per its \"Last chance\" email. No new sale confirmed yet.",
-    note:"Good for gifting now."},
-  "Bloomingdale's": {verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · retailer site", source:"https://www.bloomingdales.com/shop/sale/black-friday-deals?id=1005423",
+    note:"Hold. The Cyber Monday deals have ended. Still good for gifting."},
+  "Bloomingdale's": {ends:"2026-12-03T04:59:00Z", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · retailer site", source:"https://www.bloomingdales.com/shop/sale/black-friday-deals?id=1005423",
     offer:"Cyber Monday Buy More, Save More: 15–25% off qualifying purchases, online and in stores, ends today, Dec 2. No code. Loyallists also get a $25 reward for every $100 spent on Canada Goose and select items, through Dec 2. Free holiday shipping for everyone through Dec 22.",
     note:"Hit."},
-  "Alo": {verdict:"hit", status:"review", discount:30, checked:"Dec 1, 2026 · Hillary + brand email", source:"https://www.aloyoga.com/",
+  "Alo": {verdict:"hold", status:"review", discount:30, checked:"Dec 1, 2026 · Hillary + brand email", source:"https://www.aloyoga.com/",
     offer:"Alo's Black Friday sale (30% off sitewide, prices as marked, at aloyoga.com) ended Nov 30, per Alo's \"Ends tonight\" email. It excluded gift cards, Gift of Glow, Gear Sets, ALO Atelier, cashmere and the new sunglasses collection. No new offer confirmed yet.",
-    note:"Has launched. It's the sale to shop. Just like I thought, the fabulous new sunglasses are excluded from the sale."},
-  "Calvin Klein": {verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · retailer site", source:"https://www.calvinklein.us/en/calvin-klein-coupons",
+    note:"Hold. The Black Friday sale has ended. Wait for the next one."},
+  "Calvin Klein": {top:"Extra 30% off $150+ through Dec 7, and sale styles up to 70% off.", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · retailer site", source:"https://www.calvinklein.us/en/calvin-klein-coupons",
     offer:"The Cyber Monday sale ended Dec 2 at 3 a.m. PT. Now: Gift More, Save More, an extra 20% off $100+ or an extra 30% off $150+, taken in cart, no code, at calvinklein.us through Dec 7 at 11:59 p.m. PT. Excludes Calvin Klein Collection. Sale styles up to 70% off. Free shipping on $75+.",
-    note:"Hit. The real Black Friday sale is live."},
-  "Indie Lee": {verdict:"hit", status:"review", discount:30, checked:"Dec 1, 2026 · retailer site", source:"https://indielee.com/",
+    note:"Hit. Extra 30% off $150+ through Dec 7."},
+  "Indie Lee": {verdict:"hold", status:"review", discount:30, checked:"Dec 1, 2026 · retailer site", source:"https://indielee.com/",
     offer:"Indie Lee's extended 30% off ended Nov 30 at 11:59 p.m. PT, per its terms, though some pages still show it. A free Botanicals Discovery Set with $100+ shows in one banner, without terms. No new offer confirmed yet.",
-    note:"Hit. 30% off, and it runs through Nov 29."},
-  "Laura Mercier": {verdict:"hit", status:"review", discount:50, checked:"Dec 1, 2026 · brand email", source:"https://www.lauramercier.com/pages/current-offers",
+    note:"Hold. The 30% off has ended, though some pages still show it."},
+  "Laura Mercier": {verdict:"hold", status:"review", discount:50, checked:"Dec 1, 2026 · brand email", source:"https://www.lauramercier.com/pages/current-offers",
     offer:"Laura Mercier's 30% off sitewide (plus up to 50% off select online-only items and a free gift with $95+) ended Nov 30. No new offer confirmed yet.",
-    note:"Hit. Laura Mercier calls this its best offer of the year, and it runs through Nov 30. Holiday sets are excluded."},
-  "SKIMS": {verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · brand email", source:"https://skims.com/pages/promo-terms",
+    note:"Hold. The 30% off sitewide has ended."},
+  "SKIMS": {ends:"2026-12-03T07:59:00Z", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · brand email", source:"https://skims.com/pages/promo-terms",
     offer:"Black Friday Cyber Monday Sale, ending tonight, Dec 2 at 11:59 p.m. PT: 30% off sitewide, including NikeSKIMS (except the NikeSKIMS Waffle Racer), online and in SKIMS U.S. stores, applied automatically. Sale styles get an extra 30% off (40% in SKIMS Outlet stores). Free U.S. shipping on $75+. Bundles, multi-buys and gift cards excluded.",
-    note:"Hit. It's SKIMS' Black Friday sale, it runs through Dec 2, and sale styles get an extra 30% off on top."},
-  "Spanx": {verdict:"hit", status:"review", discount:70, checked:"Dec 2, 2026 · brand email", source:"https://www.spanx.com/",
+    note:"Hit. 30% off sitewide ends tonight, and sale styles get an extra 30% off."},
+  "Spanx": {verdict:"hold", status:"review", discount:70, checked:"Dec 2, 2026 · brand email", source:"https://www.spanx.com/",
     offer:"Spanx's extended sale (up to 50% off sitewide, plus an extra 30% off select sale styles for up to 70% off) and the free blanket with $350+ ended Dec 2 at 7 a.m. ET, per its fine print. No new offer confirmed yet.",
-    note:"Hit. Spanx calls this its biggest sale of the year. Just know that deeper markdowns are final sale."},
-  "White House Black Market": {verdict:"hit", status:"confirmed", discount:25, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://www.whitehouseblackmarket.com/store/page/holiday-shop",
+    note:"Hold. The sale ended this morning."},
+  "White House Black Market": {verdict:"split", status:"confirmed", discount:25, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://www.whitehouseblackmarket.com/store/page/holiday-shop",
     offer:"Cyber Flash (50% off everything) has ended. Now: 25% off your entire purchase, for a limited time, no end date posted. Exclusions apply. Also: buy $100 in gift cards and get $20 to spend later.",
-    note:"Hit. 40% off is a strong deal."},
-  "rag & bone": {verdict:"hit", status:"review", discount:25, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.rag-bone.com/black-friday-sale/",
+    note:"Split. 25% off is fine, but it was 50% off on Cyber Monday. Buy only what you need now."},
+  "rag & bone": {verdict:"hold", status:"review", discount:25, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.rag-bone.com/black-friday-sale/",
     offer:"The Cyber Sale (up to 75% off select styles, online only) ended Dec 2 at 3 a.m. ET, per rag & bone's email, and no longer shows on its site. Some items still show 25% off, applied in cart. No new sale confirmed yet.",
-    note:"Hit. rag & bone went to 30% off everything for Black Friday, no exclusions, and added a Cyber Sale up to 75% off. Shop it now.",
+    note:"Hold. The Cyber Sale ended this morning.",
     pick:{v:"hit", q:"rag & bone's Cyber Monday picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. rag & bone added a Cyber Sale, up to 75% off.", call:"Hit. It's the final stretch at rag & bone, with its Cyber Sale up to 75% off. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
   "The Home Depot": {verdict:"hit", status:"confirmed", discount:0, checked:"Dec 1, 2026 · retailer site", source:"https://www.homedepot.com/b/Appliances/Cyber-Monday-Deals/N-5yc1vZbv1wZ1z26sjd",
     offer:"Cyber Monday deals run Nov 30–Dec 6, including up to $1,700 off select refrigerators. Some offers end Dec 2, like up to $1,250 off select appliance purchases with free delivery on $398+.",
     note:"Hit."},
-  "Costco": {verdict:"hit", status:"review", discount:0, checked:"Dec 1, 2026 · retailer site", source:"https://www.costco.com/o/-/black-friday",
+  "Costco": {verdict:"hold", status:"review", discount:0, checked:"Dec 1, 2026 · retailer site", source:"https://www.costco.com/o/-/black-friday",
     offer:"Costco's Black Friday deals (Nov 27–30) and holiday savings (through Nov 30) have ended. No new offer confirmed yet.",
-    note:"New deals drop Black Friday weekend. Members only."},
-  "JCPenney": {source:"https://www.jcpenney.com/d/cyber-monday", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site",
+    note:"Hold. The Black Friday deals have ended. Members only."},
+  "JCPenney": {source:"https://www.jcpenney.com/d/cyber-monday", verdict:"hold", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site",
     offer:"The Black Friday deals ended Nov 29. JCPenney's Cyber Days event is on now, with Cyber Deals marked across the site. No discount range or end date posted.",
-    note:"Hit."},
-  "Meijer": {source:"https://www.meijer.com/shopping/weekly-ad", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site",
+    note:"Hold. Cyber Days is on, but no discounts or end date are posted."},
+  "Meijer": {source:"https://www.meijer.com/shopping/weekly-ad", verdict:"split", status:"confirmed", discount:0, checked:"Dec 2, 2026 · retailer site",
     offer:"The new weekly ad and holiday deals run Dec 2–8.",
-    note:"Check the ad dates for your item before you go."},
+    note:"Split. Buy what's in this week's ad (Dec 2–8); wait on the rest."},
   "Academy Sports + Outdoors": {verdict:"hit", status:"confirmed", discount:30, checked:"Dec 1, 2026 · retailer site", source:"https://www.academy.com/c/shops/cyber-monday",
     offer:"Cyber Week, online only, from Nov 30: 30% off full-price clothes and shoes and 20% off full-price sports and outdoor products. Excludes firearms, ammo and suppressors. No end date posted.",
-    note:"Hit. The Black Friday sale has started. Shop now."},
-  "Bass Pro Shops": {verdict:"hit", status:"confirmed", discount:50, checked:"Nov 23, 2026 · retailer site", source:"https://www.basspro.com/",
+    note:"Hit. Cyber Week deals are on, online only."},
+  "Bass Pro Shops": {verdict:"hold", status:"confirmed", discount:50, checked:"Nov 23, 2026 · retailer site", source:"https://www.basspro.com/",
     offer:"The Black Friday Week Sale (up to 50% off) ended Nov 29. Still on: Club Member Mondays (every Monday through Dec 21): CLUB Mastercard holders save an extra 10% on all merchandise, including sale and clearance, in stores and online, with code CMMSAVE10. Excludes boats and ATVs.",
-    note:"Hit."},
-  "Avec Les Filles": {verdict:"hit", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://aveclesfilles.com/collections/sale-1",
+    note:"Hold. The Black Friday sale has ended. CLUB cardholders can still use Club Member Mondays."},
+  "Avec Les Filles": {verdict:"hold", status:"review", discount:50, checked:"Dec 2, 2026 · retailer site", source:"https://aveclesfilles.com/collections/sale-1",
     offer:"The Black Friday flash sale and 30% off sitewide have ended. The site shows only per-item sale markdowns (mostly about 30% off) and free ground shipping on $75+. No new offer confirmed yet.",
-    note:"Hit if you want the jacket: half off won't get better. It's a daily flash sale, so check back for a new deal each day."},
-  "J.Crew": {status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.jcrew.com/shop/black-friday-event",
+    note:"Hold. The flash sale has ended. Wait for the next one."},
+  "J.Crew": {note:"Hit. Extra 60% off sale styles.", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 2, 2026 · retailer site", source:"https://www.jcrew.com/shop/black-friday-event",
     offer:"Cyber Monday's 40% off your purchase and the CYBER code no longer show. Now: up to 40% off select everyday and winter styles and an extra 60% off sale styles. No code or end date posted."},
-  "Kiehl's": {status:"review", discount:30, checked:"Nov 19, 2026 · retailer site", source:"https://www.kiehls.com/skincare-advice/holiday-gift-guide.html",
+  "Kiehl's": {note:"Hold until I can confirm a current sale.", verdict:"hold", status:"review", discount:30, checked:"Nov 19, 2026 · retailer site", source:"https://www.kiehls.com/skincare-advice/holiday-gift-guide.html",
     offer:"No Black Friday sale posted yet. Kiehl's 2026 Holiday Gift Guide shows many items at 30% off, with the discount applied in the cart."},
-  "Quince": {verdict:"hit", status:"confirmed", discount:30, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://www.quince.com/end-of-year-sale",
+  "Quince": {verdict:"split", status:"confirmed", discount:30, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://www.quince.com/end-of-year-sale",
     offer:"Quince's Black Friday and Cyber Monday deals (its biggest sale ever, with new deals daily) ended Nov 30 at 11:59 p.m. PT. Its site now has an End of Year Sale with markdowns on select items (like a lamp at 40% off through Dec 4); no sitewide discount posted. Free shipping and 365-day returns.",
-    note:"Hit. Quince's biggest sale ever is here, with new deals every day through Nov 30. Shop the drops."},
-  "TJ Maxx": {status:"confirmed", discount:0, checked:"Nov 27, 2026 · brand email", source:"https://tjmaxx.tjx.com/",
+    note:"Split. Buy the End of Year markdowns you love; wait on the rest."},
+  "TJ Maxx": {note:"Hold. No sale, just everyday prices and new markdowns.", verdict:"hold", status:"confirmed", discount:0, checked:"Nov 27, 2026 · brand email", source:"https://tjmaxx.tjx.com/",
     offer:"No Black Friday discount. Today's \"Black Friday Exclusive\" email offers 24-hour early access online but names no discount. Free shipping on $89+ with code SHIP89. Holiday returns are extended, and participating stores have longer hours."},
-  "Parke": {status:"review", discount:20, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://parkeofficial.com/collections/bfcm-sale-2026",
+  "Parke": {note:"Hold. The sale has ended. Watch for the next drop.", verdict:"hold", status:"review", discount:20, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://parkeofficial.com/collections/bfcm-sale-2026",
     offer:"Parke's Black Friday sale (20% off as marked across its BFCM Sale collection) has ended: the Varsity Mockneck is back to $130, and the collection's pieces show sold out. Parke has a big, loyal following, and its restocks tend to sell out fast. The homepage says the next drop is coming soon."},
-  "Boem": {verdict:"hit", status:"review", discount:20, checked:"Dec 2, 2026 · retailer site", source:"https://www.shopboem.com/",
+  "Boem": {verdict:"hold", status:"review", discount:20, checked:"Dec 2, 2026 · retailer site", source:"https://www.shopboem.com/",
     offer:"Boem's Nov 30 email offered 20% off everything, with no code or dates. Its site showed no sale banner on Dec 2. No current offer confirmed.",
-    note:"Hit. A Charleston favorite."},
+    note:"Hold. No sale is showing right now. Still a Charleston favorite."},
   "Michaels": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 2, 2026 · retailer site + brand email", source:"https://www.michaels.com/lp/black-friday",
     offer:"Cyber Sale, Dec 2–5 per Michaels' Dec 2 email: up to 70% off online, up to 70% off trees and 35% off yarn, plus 40% off all regular-price purchases online with code CYBER40NOW (exclusions apply; no end date posted for the code). Free shipping on online orders of $39+ for a limited time."},
   "Zara": {verdict:"hit", status:"confirmed", discount:40, checked:"Nov 27, 2026 · Hillary + retailer site", source:"https://www.zara.com/us/",
     offer:"Zara's sale has launched: 40% off selected items, online and in the app since Nov 26 at 5 p.m. ET, and in stores Nov 27. No end date posted.",
     note:"Hit."},
-  "Sick Science": {verdict:"hit", note:"Hit. One of my favorite beauty brands. ShapeShift has helped with my turkey neck, so I'm not waiting on this one. 30% off everything on sicksciencelabs.com through Nov 29.", status:"review", discount:30, checked:"Nov 28, 2026 · retailer site", source:"https://sicksciencelabs.com/",
+  "Sick Science": {verdict:"hold", note:"Hold. The Black Friday sale has ended. Still one of my favorite beauty brands.", status:"review", discount:30, checked:"Nov 28, 2026 · retailer site", source:"https://sicksciencelabs.com/",
     offer:"SickScience Labs exosome skincare. Black Friday on sicksciencelabs.com (30% off everything, serums and sets, no code) ran through Nov 29. No new offer confirmed yet. Ulta's 30%-off serum deal no longer shows on its product pages."}
 };
 if(!DEALS.find(d=>d.name==="Kate Spade")) DEALS.push({name:"Kate Spade", category:"Bags & Travel", verdict:"hit", status:"review", discount:0, offer:"", note:"", checked:"", source:""});
 DEALS.forEach(d => { if(UPDATES[d.name]) Object.assign(d, UPDATES[d.name]); });
+/* Credibility rules: an expired or unconfirmed sale is never shown as a Hit.
+   ends: when the sale ends (ISO time, UTC). Once it passes, the card flips to Hold automatically.
+   top: one line for "Today's strongest deals" (only shown while the call is Hit or Split). */
+const NOW = Date.now();
+DEALS.forEach(d => {
+  if(d.ends && Date.parse(d.ends) <= NOW){
+    d.verdict = "hold"; d.status = "review"; d.top = ""; d.ends = "";
+    d.note = "Hold. This sale has ended. I'll update my call soon.";
+    d.offer = "This sale has ended. " + (d.offer||"");
+  }
+  if(d.status === "review" && d.verdict !== "hold") d.verdict = "hold";
+});
+const endsTonight = d => !!d.ends && Date.parse(d.ends) - NOW <= 864e5;
 
 const V = {hit:"Hit", split:"Split", hold:"Hold"};
 const S = {confirmed:"Confirmed", announced:"Announced", expected:"Expected", review:"Needs review"};
@@ -1571,10 +1583,10 @@ const SIGNUP = {
 /* picks */
 /* General Hot Takes not tied to one retailer */
 const TAKES = [
-  {label:"Giving Tuesday", special:true, v:"hit", q:"Shopped out? Now give.",
-   offer:"Tuesday, Dec 1, is Giving Tuesday. After a week of deals, it's a day to give back to the causes you care about.",
-   call:"Hit. Pick a cause you love and give, even a little. Many charities have donors matching gifts today, so ask if there's a match before you give."},
-  {label:"Bombas", v:"hit", q:"Shop and give at the same time",
+  {label:"Giving Tuesday", v:"hit", q:"Shopped out? Now give.",
+   offer:"Giving Tuesday was Dec 1. After a week of deals, it was a day to give back to the causes you care about.",
+   call:"Hit. Missed it? It's not too late. Pick a cause you love and give, even a little."},
+  {label:"Bombas", v:"hit", ends:"2026-12-03T07:59:00Z", q:"Shop and give at the same time",
    offer:"For every Bombas item you buy, Bombas donates an essential clothing item to someone experiencing homelessness. A 4-pack of socks powers four donations. Its sale runs through Dec 2: up to 40% off packs, 25% off everything else.",
    call:"Hit. Stock up on packs and the giving multiplies.", url:"https://bombas.com/", shop:"Bombas"},
   {label:"Uncommon Goods", v:"hit", q:"Gifts that give back",
@@ -1584,7 +1596,7 @@ const TAKES = [
    offer:"Black Friday was the opening act. Cyber Monday is the closing number, and many sales end between Nov 30 and Dec 2.",
    call:"Hit. This is the final bow, so don't sit on your cart. If my call on a store is Hit, shop it now. Post-holiday sales will be good, but you might not get the exact size or color you've been hoping for."}
 ];
-$("#picksGrid").innerHTML = TAKES.map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick)).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
+$("#picksGrid").innerHTML = TAKES.filter(t => !t.ends || Date.parse(t.ends) > NOW).map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick && !d.pick.off && d.status !== "review" && d.verdict !== "hold")).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
   <article class="pick${d.pick.special?" special":""}">
     <div class="row"><span class="who">${esc(d.pick.label||d.name)}</span><span class="tag ${d.pick.v||d.verdict}">${V[d.pick.v||d.verdict]}</span></div>
     <div class="q">${esc(d.pick.q)}</div>
@@ -1594,25 +1606,27 @@ $("#picksGrid").innerHTML = TAKES.map(t => ({name:t.label, verdict:t.v, offer:t.
   </article>`).join("");
 
 /* floor */
-let verdict = "all";
+let verdict = "all", endsOnly = false;
 const cats = [...new Set(DEALS.map(d => d.category))].sort();
 $("#cat").innerHTML = `<option value="">All categories</option>` + cats.map(c => `<option>${esc(c)}</option>`).join("");
 
 function chips(){
   const n = v => v === "all" ? DEALS.length : DEALS.filter(d => d.verdict === v).length;
   $("#vchips").innerHTML = ["all","hit","split","hold"].filter(v => v!=="split" || n(v) > 0).map(v =>
-    `<button class="chip" data-v="${v}" aria-pressed="${v===verdict}" aria-label="${v==="all"?"All":V[v]}, ${n(v)} retailers">${v==="all"?"All":V[v]}<span class="n" aria-hidden="true">${n(v)}</span></button>`).join("");
+    `<button class="chip" data-v="${v}" aria-pressed="${v===verdict}" aria-label="${v==="all"?"All":V[v]}, ${n(v)} retailers">${v==="all"?"All":V[v]}<span class="n" aria-hidden="true">${n(v)}</span></button>`).join("") +
+    (DEALS.some(endsTonight) ? `<button class="chip ends" data-ends="1" aria-pressed="${endsOnly}" aria-label="Ends tonight, ${DEALS.filter(endsTonight).length} retailers">Ends tonight<span class="n" aria-hidden="true">${DEALS.filter(endsTonight).length}</span></button>` : "");
 }
 $("#vchips").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if(!b) return;
-  verdict = b.dataset.v; chips(); render();
+  if(b.dataset.ends) endsOnly = !endsOnly; else verdict = b.dataset.v;
+  chips(); render();
 });
 
 function card(d){
   const page = "https://hillslist.com/" + d.name.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/['’.!]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"") + "/";
   return `<article class="item ${d.verdict}" id="r-${esc(d.name.replace(/\W+/g,"-").toLowerCase())}">
     <h3><a class="rlink" href="${page}">${esc(d.name)}</a></h3><span class="tag ${d.verdict}">${V[d.verdict]}</span>
-    <div class="sub"><span>${esc(d.category)}</span><span class="status ${d.status}">${S[d.status]}</span>${d.checked?`<span>Checked ${esc(d.checked)}</span>`:""}${d.source?`<a class="srclink" href="${esc(d.source)}" target="_blank" rel="noopener">Source<span class="sr"> for the ${esc(d.name)} offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a>`:""}</div>
+    <div class="sub"><span>${esc(d.category)}</span><span class="status ${d.status}">${S[d.status]}</span>${endsTonight(d)?`<span class="endsb">Ends tonight</span>`:""}${d.checked?`<span>Checked ${esc(d.checked)}</span>`:""}${d.source?`<a class="srclink" href="${esc(d.source)}" target="_blank" rel="noopener">Source<span class="sr"> for the ${esc(d.name)} offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a>`:""}</div>
     <div class="off">${d.offer ? esc(d.offer) : "I'm still checking this offer. Hold for now."}</div>
     ${d.note?`<div class="note">${esc(d.note)}</div>`:""}
     ${shopUrl(d)?`<div class="shop"><a class="shopbtn" href="${esc(shopUrl(d))}" target="_blank" rel="noopener${d.aff?" sponsored":""}">Shop ${esc(d.name)}<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>${d.aff?`<span class="afflabel">Affiliate link</span>`:""}</div>`:""}
@@ -1620,7 +1634,7 @@ function card(d){
 }
 function render(){
   const q = $("#q").value.trim().toLowerCase(), c = $("#cat").value, s = $("#sort").value;
-  let rows = DEALS.filter(d => (verdict==="all"||d.verdict===verdict) && (!c||d.category===c) && (!q||d.name.toLowerCase().includes(q)));
+  let rows = DEALS.filter(d => (verdict==="all"||d.verdict===verdict) && (!endsOnly||endsTonight(d)) && (!c||d.category===c) && (!q||d.name.toLowerCase().includes(q)));
   const az = (a,b)=>a.name.localeCompare(b.name, "en", {sensitivity:"base"});
   rows.sort(s==="az" ? az
           : s==="discount" ? (a,b)=>b.discount-a.discount || az(a,b)
@@ -1642,6 +1656,36 @@ document.getElementById("azbar").addEventListener("click", e => {
 });
 ["#q","#cat","#sort"].forEach(id => $(id).addEventListener("input", render));
 chips(); render();
+
+/* today's strongest deals + the "Ends Tonight" link */
+function showCard(id){
+  verdict = "all"; endsOnly = false; $("#q").value = ""; $("#cat").value = ""; chips(); render();
+  const c = document.getElementById(id); if(!c) return;
+  c.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"center"});
+  c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash");
+  c.setAttribute("tabindex","-1"); c.focus({preventScroll:true});
+}
+(function(){
+  const tops = DEALS.filter(d => d.top && d.verdict !== "hold")
+    .sort((a,b) => (endsTonight(b)?1:0)-(endsTonight(a)?1:0) || a.name.localeCompare(b.name));
+  if(!tops.length){ document.getElementById("today").hidden = true; return; }
+  $("#topGrid").innerHTML = tops.map(d => { const id = "r-" + d.name.replace(/\W+/g,"-").toLowerCase(), u = shopUrl(d); return `
+  <article class="top ${d.verdict}">
+    <div class="row"><span class="who">${esc(d.name)}</span><span class="tag ${d.verdict}">${V[d.verdict]}</span></div>
+    ${endsTonight(d)?`<div><span class="endsb">Ends tonight</span></div>`:""}
+    <p>${esc(d.top)}</p>
+    <div class="acts">${u?`<a class="shopbtn" href="${esc(u)}" target="_blank" rel="noopener${d.aff?" sponsored":""}">Shop ${esc(d.name)}<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>`:""}<a class="seecall" href="#${id}" data-card="${id}">See my call<span class="sr"> on ${esc(d.name)}</span></a></div>
+  </article>`; }).join("");
+  $("#topGrid").addEventListener("click", e => { const a = e.target.closest("a[data-card]"); if(!a) return; e.preventDefault(); showCard(a.dataset.card); });
+})();
+(function(){
+  const l = document.getElementById("endsLink"); if(!l) return;
+  if(!DEALS.some(endsTonight)){ l.removeAttribute("id"); return; }
+  l.addEventListener("click", e => {
+    e.preventDefault(); verdict = "all"; endsOnly = true; $("#q").value = ""; $("#cat").value = ""; chips(); render();
+    document.getElementById("floor").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  });
+})();
 
 /* ---------- slot machine ---------- */
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1753,7 +1797,7 @@ $("#spin").addEventListener("click", () => {
     link.onclick = e => {
       // Clear any floor filters so the card is always there, then jump and highlight it
       e.preventDefault();
-      verdict = "all"; $("#q").value = ""; $("#cat").value = ""; chips(); render();
+      verdict = "all"; endsOnly = false; $("#q").value = ""; $("#cat").value = ""; chips(); render();
       const card = document.getElementById(link.getAttribute("href").slice(1));
       if(card){ card.scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"center"});
         card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
@@ -1796,40 +1840,6 @@ $("#spin").addEventListener("click", () => {
   });
   const update = () => { up.hidden = window.scrollY < 600; };
   addEventListener("scroll", update, {passive:true}); update();
-})();
-</script>
-<script>
-/* ---------- Cyber Monday countdown (Eastern Time) ---------- */
-(function(){
-  const bar = document.getElementById("bfbar"); if(!bar) return;
-  const BF = Date.UTC(2026,10,27,5), CM = Date.UTC(2026,10,30,5), END = Date.UTC(2026,11,1,5); // midnight ET
-  const lbl = document.getElementById("bfLbl"), cd = document.getElementById("bfCd"), sr = document.getElementById("bfSr");
-  const el = {d:document.getElementById("cdD"), h:document.getElementById("cdH"), m:document.getElementById("cdM"), s:document.getElementById("cdS")};
-  const pad = n => String(n).padStart(2,"0");
-  let lastSr = "", timer;
-  function set(node, val, unit){ node.firstChild.nodeValue = val; }
-  function tick(){
-    const now = Date.now();
-    if(now >= END){ bar.hidden = true; clearInterval(timer); return; }
-    let target, html, spoken;
-    if(now < BF){ target = BF; html = "Black Friday <em>in</em>"; }
-    else if(now < BF + 864e5){ target = CM; html = "<span class=\"bfw\">The big day is here! Shop til you drop · </span>Cyber Monday <em>in</em>"; }
-    else if(now < CM){ target = CM; html = "<span class=\"bfw\">The grand finale · </span>Cyber Monday <em>in</em>"; }
-    else { target = 0; html = "It's <em>Cyber Monday</em> · the grand finale"; }
-    if(lbl.innerHTML !== html) lbl.innerHTML = html;
-    if(!target){ cd.hidden = true; spoken = "It's Cyber Monday, the grand finale."; }
-    else {
-      const t = Math.max(0, Math.floor((target - now)/1000));
-      const d = Math.floor(t/86400), h = Math.floor(t%86400/3600), m = Math.floor(t%3600/60), sec = t%60;
-      set(el.d, d); set(el.h, pad(h)); set(el.m, pad(m)); set(el.s, pad(sec));
-      cd.hidden = false;
-      const days = d + (h||m||sec ? 1 : 0);
-      spoken = (target === BF ? "Black Friday is Friday, November 27" : "The grand finale: Cyber Monday is Monday, November 30") +
-               (days > 1 ? ", " + days + " days away." : days === 1 ? ", within a day." : ".");
-    }
-    if(spoken !== lastSr){ sr.textContent = spoken; lastSr = spoken; } // changes about once a day; not a live region
-  }
-  tick(); timer = setInterval(tick, 1000);
 })();
 </script>
 <script>
