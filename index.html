@@ -12,13 +12,13 @@
 <meta property="og:site_name" content="Hill's List">
 <meta property="og:url" content="https://hillslist.com/">
 <meta property="og:title" content="The Holiday Edit: Hit, Split or Hold? | Hill's List">
-<meta property="og:description" content="Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. I read the fine print on 82 retailers and call each one: buy now, buy some, or wait.">
+<meta property="og:description" content="The Holiday Edit: most of the deepest discounts are done, but there are still deals to be had. I read the fine print on 81 retailers and call each one: buy now, buy some, or wait.">
 <meta property="og:image" content="https://hillslist.com/og.png?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? Cyber Monday 2026, the grand finale, at hillslist.com">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. I read the fine print on 82 retailers and call each one: buy now, buy some, or wait.">
+<meta name="description" content="The Holiday Edit: most of the deepest discounts are done, but there are still deals to be had. I read the fine print on 81 retailers and call each one: buy now, buy some, or wait.">
 <meta name="google-site-verification" content="xqenI9TKrQvPsNyeSgu2Z6p3xT9hLYDrBg799xpOMtE" />
 <meta name="author" content="Hillary Herskowitz">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -48,17 +48,17 @@
    "@type": "WebPage",
    "url": "https://hillslist.com/",
    "name": "The Holiday Edit: Hit, Split or Hold?",
-   "description": "Cyber Monday 2026 is the grand finale of the pre-holiday shopping frenzy. Hillary Herskowitz reads the fine print on 82 retailers and calls each one: buy now, buy some, or wait.",
+   "description": "The Holiday Edit: most of the deepest discounts are done, but there are still deals to be had. Hillary Herskowitz reads the fine print on 81 retailers and calls each one: buy now, buy some, or wait.",
    "isPartOf": {
     "@id": "https://hillslist.com/#site"
    },
    "author": {
     "@id": "https://hillslist.com/#hillary"
    },
-   "dateModified": "2026-12-06",
+   "dateModified": "2026-12-08",
    "about": {
     "@type": "Thing",
-    "name": "Cyber Monday 2026 sales"
+    "name": "Holiday 2026 sales"
    }
   },
   {
@@ -66,10 +66,10 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "When is Cyber Monday 2026?",
+     "name": "Are there still holiday deals after Cyber Monday?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Cyber Monday 2026 is Monday, November 30. It's the grand finale of the pre-holiday shopping frenzy that kicked off before Black Friday. Many retailers started their Cyber Monday deals over the weekend, and some run through December 1 or 2."
+      "text": "Yes. Cyber Monday was November 30, and most of the deepest discounts are done for now, but plenty of retailers are running holiday sales through Christmas. If you need gifts by December 24, check each store's order-by date."
      }
     },
     {
@@ -82,7 +82,7 @@
     },
     {
      "@type": "Question",
-     "name": "Which Cyber Monday sales have already started?",
+     "name": "Which holiday sales are on right now?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Lots of them. Filter the deal floor by Hit to see the sales I think are worth buying now, and check the date on each card to see when I last confirmed it."
@@ -93,7 +93,7 @@
      "name": "How often is Hill's List updated?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Every day through the Cyber Monday finale. I check retailer sites and sale emails, read the fine print, and update the offers and my calls."
+      "text": "Every day through the holidays. I check retailer sites and sale emails, read the fine print, and update the offers and my calls."
      }
     }
    ]
@@ -368,10 +368,30 @@ footer{border-top:1px solid var(--line);padding:36px 0 110px;color:var(--dim);fo
 footer .logo{font-size:26px;color:var(--ink)}
 footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 
+/* Holiday countdown strip */
+.bfbar{background:linear-gradient(90deg,#2b1330 0%,#17151d 50%,#0f2a24 100%);border-bottom:1px solid var(--line);color:var(--ink)}
+.bfbar[hidden]{display:none}
+.bfbar .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;min-height:48px;padding-top:8px;padding-bottom:8px;text-align:center}
+.bfbar .lbl{margin:0;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.bfbar .lbl em{font-style:normal;color:var(--hold)}
+.cd{display:flex;gap:6px}
+.cd[hidden]{display:none}
+.cd span{display:inline-flex;align-items:baseline;justify-content:center;gap:2px;min-width:50px;padding:3px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-family:var(--display);font-weight:900;font-size:18px;line-height:1.3;color:var(--hit);font-variant-numeric:tabular-nums}
+.cd small{font-family:var(--sans);font-weight:600;font-size:11px;color:var(--mute);text-transform:uppercase}
+.bfbar .bflink{font-size:14px;font-weight:600;color:var(--mute);text-underline-offset:3px}
+.bfbar .bflink:hover{color:var(--ink)}
+@media(max-width:620px){.bfbar .bflink{display:none}.cd span{min-width:44px;font-size:16px;padding:2px 6px}.bfbar .lbl{font-size:13px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
+
+<div class="bfbar" id="bfbar" role="region" aria-label="Holiday countdown"><div class="wrap">
+  <p class="lbl" id="bfLbl">Happy Hanukkah! · <em>Christmas is Dec 25</em></p>
+  <div class="cd" id="bfCd" aria-hidden="true" hidden><span id="cdD">0<small>d</small></span><span id="cdH">00<small>h</small></span><span id="cdM">00<small>m</small></span><span id="cdS">00<small>s</small></span></div>
+  <p class="sr" id="bfSr"></p>
+  <a class="bflink" href="#floor">See what's on sale now <span aria-hidden="true">→</span></a>
+</div></div>
 
 
 <header><div class="wrap bar">
@@ -526,8 +546,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-ann-taylor">
     <h3><a class="rlink" href="https://hillslist.com/ann-taylor/">Ann Taylor</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 6, 2026 · Hillary + retailer site + brand email</span><a class="srclink" href="https://www.anntaylor.com/sale/ann-coupons-and-special-offers/cat1510004/" target="_blank" rel="noopener">Source<span class="sr"> for the Ann Taylor offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Up to 50% off your purchase, including new arrivals, prices as marked, Dec 4–6, in U.S. Ann Taylor stores (not Factory) and at anntaylor.com. Its site lists the end as Dec 7 at 2:59 a.m. ET (11:59 p.m. PT Dec 6). Also online through then: winter favorites from $30 and free standard shipping, no minimum. Excludes The Premium Collection, The Preview and third-party brands.</div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · Hillary + brand email</span><a class="srclink" href="https://www.anntaylor.com/sale/ann-coupons-and-special-offers/cat1510004/" target="_blank" rel="noopener">Source<span class="sr"> for the Ann Taylor offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">The Dec 4–6 up to 50% off has ended. New, per Ann Taylor's Dec 7 email: 4 Days of Holiday Deals, up to 40% off your full-price purchase, prices as marked, Dec 7–10, plus an extra 50% off sale styles Dec 7–9 (final sale can't be returned), in U.S. Ann Taylor stores (not Factory) and at anntaylor.com. The 50% off select outerwear was online Dec 7 only. Excludes Core Suiting, The Premium Collection, The Preview and third-party brands.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.anntaylor.com/" target="_blank" rel="noopener">Shop Ann Taylor<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -589,15 +609,15 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-best-buy">
     <h3><a class="rlink" href="https://hillslist.com/best-buy/">Best Buy</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Tech &amp; Appliances</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site</span><a class="srclink" href="https://corporate.bestbuy.com/2026/holiday-deals/" target="_blank" rel="noopener">Source<span class="sr"> for the Best Buy offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Cyber Week deals run through today, Dec 6. Next: an Apple Sales Event Dec 7–10, Gift-Ready Deals (up to 50% off) Dec 11–17 and Last-Minute Savings Dec 18–24, plus 24 Days of More, a one-day offer each day through Dec 24.</div>
+    <div class="sub"><span>Tech &amp; Appliances</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://corporate.bestbuy.com/2026/holiday-deals/" target="_blank" rel="noopener">Source<span class="sr"> for the Best Buy offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Cyber Week deals ended Dec 6. Now: an Apple Sales Event, Dec 7–10. Next: Gift-Ready Deals (up to 50% off) Dec 11–17 and Last-Minute Savings Dec 18–24, plus 24 Days of More, a one-day offer each day at BestBuy.com through Dec 24.</div>
     <div class="note">Hit. Cyber Week deals run through Dec 6.</div>
     <div class="shop"><a class="shopbtn" href="https://www.bestbuy.com/" target="_blank" rel="noopener">Shop Best Buy<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-bloomingdale-s">
     <h3><a class="rlink" href="https://hillslist.com/bloomingdales/">Bloomingdale's</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 4, 2026 · retailer site</span><a class="srclink" href="https://www.bloomingdales.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Bloomingdale's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Friends &amp; Family: 25% off a large selection of items, through Dec 16. Loyallists also get a $25 reward for every $100 spent on select items, through Dec 16. Designer Sale: an extra 20% off, through Dec 6. Free holiday shipping for everyone through Dec 22. No codes.</div>
+    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.bloomingdales.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Bloomingdale's offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Friends &amp; Family: 25% off a large selection of items (20–25% off jewelry and home), through Dec 16. Loyallists also get a $25 reward for every $100 spent on select items, through Dec 16. The Designer Sale's extra 20% off ended Dec 6; the Designer Sale itself shows up to 60% off, no end date posted. Free holiday shipping for everyone through Dec 22, plus extended returns. No codes.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.bloomingdales.com/" target="_blank" rel="noopener">Shop Bloomingdale's<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -610,8 +630,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hold" id="r-bombas">
     <h3><a class="rlink" href="https://hillslist.com/bombas/">Bombas</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Apparel &amp; Basics</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site</span><a class="srclink" href="https://bombas.com/pages/promo-offer-terms" target="_blank" rel="noopener">Source<span class="sr"> for the Bombas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">The holiday sale (up to 40% off packs, 25% off everything else, code BIGHOLIDAY25) ran through Dec 2 at 11:59 p.m. PT. Now on Bombas' site: up to 20% off packs, 20% off a first order with code COMFORT20, and free shipping on orders over $75. Bonus Days is on now through 11:59 p.m. PT tonight, Dec 6: a $20 bonus code for every $50 spent at bombas.com (after discounts, before tax and shipping), one code per order. Gift cards don't count; bonus codes expire 90 days after they're issued.</div>
+    <div class="sub"><span>Apparel &amp; Basics</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://bombas.com/pages/promo-offer-terms" target="_blank" rel="noopener">Source<span class="sr"> for the Bombas offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">The holiday sale (up to 40% off packs, 25% off everything else, code BIGHOLIDAY25) ran through Dec 2 at 11:59 p.m. PT. Now on Bombas' site: up to 20% off packs, 20% off a first order with code COMFORT20, and free shipping on orders over $75. Bonus Days ($20 bonus code for every $50 spent) ended Dec 6.</div>
     <div class="note">Hold. Deep discounts are done for now but who knows what a few days before Christmas will bring.</div>
     <div class="shop"><a class="shopbtn" href="https://bombas.com/" target="_blank" rel="noopener">Shop Bombas<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -624,8 +644,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-calvin-klein">
     <h3><a class="rlink" href="https://hillslist.com/calvin-klein/">Calvin Klein</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · Hillary + retailer site</span><a class="srclink" href="https://www.calvinklein.us/en/calvin-klein-coupons" target="_blank" rel="noopener">Source<span class="sr"> for the Calvin Klein offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">The Cyber Monday sale ended Dec 2 at 3 a.m. PT. Now: Gift More, Save More, an extra 20% off $100+ or an extra 30% off $150+, taken in cart, no code, at calvinklein.us through Dec 7 at 11:59 p.m. PT. Excludes Calvin Klein Collection and gift cards. Members also get a $10 reward on $100+ or $20 on $150+ (online through Dec 7, in stores through Dec 17). Sale styles up to 70% off. Free standard shipping on all orders through tonight, Dec 6, at 11:59 p.m. PT.</div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · Hillary + retailer site</span><a class="srclink" href="https://www.calvinklein.us/en/calvin-klein-coupons" target="_blank" rel="noopener">Source<span class="sr"> for the Calvin Klein offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Gift More, Save More (extra 30% off $150+) ended Dec 7. Now at calvinklein.us, taken in your bag, no code: an extra 20% off your purchase, prices as marked, through Dec 13 at 11:59 p.m. PT, and 60% off the Winter Ready Shop through Dec 10 at 11:59 p.m. PT. Excludes Calvin Klein Collection and gift cards. Also panties 3 for $13 each, and men's underwear 3 for $18 each or 5 for $15 each. Free standard shipping on $75+ ($50+ for members).</div>
     <div class="note">Hit. Extra 30% off $150+ through Dec 7.</div>
     <div class="shop"><a class="shopbtn" href="https://www.calvinklein.us/en/women/apparel/" target="_blank" rel="noopener">Shop Calvin Klein<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -666,9 +686,9 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hold" id="r-dolce-vita">
     <h3><a class="rlink" href="https://hillslist.com/dolce-vita/">Dolce Vita</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Shoes</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 6, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.dolcevita.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Dolce Vita offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">The Cyber Monday 30% off (code CYBER) has ended. Now: 30% off select styles with code GIFT, online, in the app and in Dolce Vita stores, through Dec 7 at 6 a.m. ET, per Dolce Vita's Dec 4 email. Excludes gift cards and final sale. Free shipping at $125.</div>
-    <div class="note">Hold. The Cyber Monday code was set to end this morning.</div>
+    <div class="sub"><span>Shoes</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.dolcevita.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Dolce Vita offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">This sale has ended. The 30% off select styles with code GIFT ran through Dec 7 at 6 a.m. ET. Its site now shows new markdowns, with no code or sitewide discount posted. Free shipping at $125; free standard shipping in the Dolce Vita app.</div>
+    <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://www.dolcevita.com/" target="_blank" rel="noopener">Shop Dolce Vita<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-dsw">
@@ -743,10 +763,10 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hold" id="r-kate-spade">
     <h3><a class="rlink" href="https://hillslist.com/kate-spade/">Kate Spade</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · Hillary + retailer site + brand email</span><a class="srclink" href="https://www.katespadeoutlet.com/promo-codes-discounts-coupons" target="_blank" rel="noopener">Source<span class="sr"> for the Kate Spade offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Kate Spade's Cyber Sale has ended. Now it's only an extra 40% off sale items at katespade.com and full-price stores (not the Outlet), applied in cart, through Jan 3 at 11:59 p.m. PT, per its Dec 4 email. Sale items at 50% off or more are final sale. The Outlet shows up to 75% off plus an extra 25% off select styles through Dec 28 at 11:59 p.m. PT, and $25 off $150+ through Dec 7 at 11:59 p.m. PT, online only at katespadeoutlet.com, applied automatically.</div>
+    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · Hillary + brand email</span><a class="srclink" href="https://www.katespade.com/shop/sale/view-all" target="_blank" rel="noopener">Source<span class="sr"> for the Kate Spade offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Kate Spade's Cyber Sale has ended. Now it's only an extra 40% off sale items at katespade.com and full-price stores (not the Outlet), applied in cart, through Jan 3 at 11:59 p.m. PT, per its Dec 4 email. Sale items at 50% off or more are final sale.</div>
     <div class="note">Hold. It's only 40% off sale items now.</div>
-    <div class="shop"><a class="shopbtn" href="https://www.katespadeoutlet.com/shop/deals/" target="_blank" rel="noopener">Shop Kate Spade<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="shop"><a class="shopbtn" href="https://www.katespade.com/shop/sale/view-all" target="_blank" rel="noopener">Shop Kate Spade<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-kiehl-s">
     <h3><a class="rlink" href="https://hillslist.com/kiehls/">Kiehl's</a></h3><span class="tag hold">Hold</span>
@@ -771,8 +791,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-loft">
     <h3><a class="rlink" href="https://hillslist.com/loft/">LOFT</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 6, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.loft.com/sale/current-offers/cat1780006/" target="_blank" rel="noopener">Source<span class="sr"> for the LOFT offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">50% off everything, Dec 4 through Dec 6 at 11:59 p.m. ET, no code, prices as marked, at loft.com and in U.S. LOFT stores (not Outlet), per LOFT's Dec 6 email (its site lists Dec 7 as the end, with no time). Also all sweaters $25 and all pants $30, same dates, and an extra 20% off everything Dec 5–6. Excludes cashmere, Sneak Preview and third-party brands. Free standard shipping, no minimum, Dec 4–6. Separately, 25% off cashmere through Dec 25.</div>
+    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 8, 2026 · brand email</span><a class="srclink" href="https://www.loft.com/sale/current-offers/cat1780006/" target="_blank" rel="noopener">Source<span class="sr"> for the LOFT offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Extended: 50% off everything plus an extra 20% off everything, no code, prices as marked, Dec 7–8, at loft.com and in U.S. LOFT stores (not Outlet), per LOFT's Dec 8 email; it ends Dec 9 at 2:59 a.m. ET. Also all sweaters $25, all pants $30, all outerwear $75 (online) and free standard shipping with no minimum, same dates. Excludes cashmere, Sneak Preview and third-party brands. Separately, 25% off cashmere through Dec 25.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.loft.com/" target="_blank" rel="noopener">Shop LOFT<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -855,8 +875,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hold" id="r-nordstrom">
     <h3><a class="rlink" href="https://hillslist.com/nordstrom/">Nordstrom</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 4, 2026 · retailer site</span><a class="srclink" href="https://www.nordstrom.com/browse/sale/limited-time" target="_blank" rel="noopener">Source<span class="sr"> for the Nordstrom offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">The Black Friday Sale has ended. Now: an extra 25% off select designer clearance and savings on select styles, through Dec 6, plus new markdowns up to 40% off. Restrictions apply.</div>
+    <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.nordstrom.com/browse/sale/limited-time" target="_blank" rel="noopener">Source<span class="sr"> for the Nordstrom offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">The extra 25% off designer clearance ended Dec 6. Now: a Savings Event with markdowns on select items, no code or end date posted.</div>
     <div class="note">Hold. Here's hoping for some deals right before the holidays.</div>
     <div class="shop"><a class="shopbtn" href="https://www.nordstrom.com/" target="_blank" rel="noopener">Shop Nordstrom<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -904,15 +924,15 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-perricone-md">
     <h3><a class="rlink" href="https://hillslist.com/perricone-md/">Perricone MD</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Dec 4, 2026 · retailer site</span><a class="srclink" href="https://www.perriconemd.com/c/offers/" target="_blank" rel="noopener">Source<span class="sr"> for the Perricone MD offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Festive Flash Sale, Dec 4 through Dec 7: favorites from $15 to $99, plus a free gift ($252 value) with $200+. Holiday sale: code HH26 takes up to 40% off nearly everything through Dec 27 at 11:59 p.m. PT. Jumbo sizes up to 54% off through Dec 31, online only. New clearance up to 62% off and Essential Routines up to 35% off. Excludes subscriptions. Free shipping on $75+.</div>
+    <div class="sub"><span>Beauty</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · brand email</span><a class="srclink" href="https://www.perriconemd.com/c/offers/" target="_blank" rel="noopener">Source<span class="sr"> for the Perricone MD offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">The Festive Flash Sale (favorites from $15) has ended. Now, per Perricone's Dec 7 email: up to 40% off holiday best sellers with code HH26, through Dec 28 or while supplies last; jumbo sizes up to 54% off and boxed sets up to 49% off, prices as marked. Clearance up to 62% off. Can't be combined; excludes subscriptions. Free shipping on $75+.</div>
     <div class="note">Perricone started Cyber Week early, and these are its biggest savings of the year. Best value if you already use the product: bigger size, lower price.</div>
     <div class="shop"><a class="shopbtn" href="https://www.perriconemd.com/" target="_blank" rel="noopener">Shop Perricone MD<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hit" id="r-pottery-barn">
     <h3><a class="rlink" href="https://hillslist.com/pottery-barn/">Pottery Barn</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site</span><a class="srclink" href="https://www.potterybarn.com/shop/sale/exclusive-savings/" target="_blank" rel="noopener">Source<span class="sr"> for the Pottery Barn offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Cyber Week: up to 70% off. No end date or code posted. Free shipping on thousands of items; some exclusions apply. Order gifts by Dec 19 at 6 a.m. PT.</div>
+    <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.potterybarn.com/shop/sale/exclusive-savings/" target="_blank" rel="noopener">Source<span class="sr"> for the Pottery Barn offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Holiday Sale: up to 70% off. No end date or code posted. Free shipping on thousands of items; some exclusions apply. Order gifts by Dec 19 at 6 a.m. PT for Christmas.</div>
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.potterybarn.com/" target="_blank" rel="noopener">Shop Pottery Barn<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -939,8 +959,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-sharkninja">
     <h3><a class="rlink" href="https://hillslist.com/sharkninja/">SharkNinja</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Tech &amp; Appliances</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site + brand email</span><a class="srclink" href="https://www.sharkninja.com/sales-offers/shop-all-sale" target="_blank" rel="noopener">Source<span class="sr"> for the SharkNinja offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Daily deals with code DAILYDEAL (Dec 6: 25% off the CryoGlow PLUS). Code GIFTWORTHY takes 15% off $200+ or 20% off $250+ through Dec 7 at 2:59 a.m. ET, with many models excluded. Free gifts with select purchases, applied in cart while supplies last. Free shipping on $99+.</div>
+    <div class="sub"><span>Tech &amp; Appliances</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.sharkninja.com/sales-offers/shop-all-sale" target="_blank" rel="noopener">Source<span class="sr"> for the SharkNinja offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">12 Days of Deals, a new deal each day with code DAILYDEAL (Dec 8: an extra 30% off the Shark NeverChange Air Purifier). The GIFTWORTHY code ended Dec 7, and the free gifts no longer show. Subscribe &amp; Save takes 15% off some items. Free shipping on $99+.</div>
     <div class="note">Hit. Deals vary by model, so check yours.</div>
     <div class="shop"><a class="shopbtn" href="https://www.sharkninja.com/" target="_blank" rel="noopener">Shop SharkNinja<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -974,8 +994,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hold" id="r-target">
     <h3><a class="rlink" href="https://hillslist.com/target/">Target</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Department &amp; Big Box</span><span>Checked Dec 4, 2026 · retailer site</span><a class="srclink" href="https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information" target="_blank" rel="noopener">Source<span class="sr"> for the Target offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">This sale has ended. Cyber Monday and the Target Plus deals (Dec 1–2) have ended. Next: Target Circle members get 10% off Target GiftCards Dec 5–6 (up to $50 off per transaction). Deal of the Day and Holiday Price Match continue through Dec 24, with Saturday Spotlight events every weekend in December.</div>
+    <div class="sub"><span>Department &amp; Big Box</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information" target="_blank" rel="noopener">Source<span class="sr"> for the Target offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">This sale has ended. Cyber Monday, the Target Plus deals (Dec 1–2) and the GiftCard offer (Dec 5–6) have ended. Still on: a new Deal of the Day each day and the Holiday Price Match Guarantee, both through Dec 24, and Saturday Spotlight events every weekend in December.</div>
     <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://www.target.com/" target="_blank" rel="noopener">Shop Target<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -986,18 +1006,18 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hit.</div>
     <div class="shop"><a class="shopbtn" href="https://www.homedepot.com/" target="_blank" rel="noopener">Shop The Home Depot<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hit" id="r-the-noli-shop">
-    <h3><a class="rlink" href="https://hillslist.com/the-noli-shop/">The Noli Shop</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 6, 2026 · brand email</span><a class="srclink" href="https://www.thenolishop.com/collections/sale" target="_blank" rel="noopener">Source<span class="sr"> for the The Noli Shop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Holiday Sale: 30% off everything, taken off automatically in your bag, no code, through tonight, Dec 6, at 11:59 p.m. ET, per The Noli Shop's Dec 5 email. Excludes gift cards. Free exchanges; free shipping over $200. (Its sale page shows only per-item markdowns.)</div>
-    <div class="note">Sitewide with no code. Popular pieces are selling down.</div>
+<article class="item hold" id="r-the-noli-shop">
+    <h3><a class="rlink" href="https://hillslist.com/the-noli-shop/">The Noli Shop</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Apparel</span><span>Checked Dec 8, 2026 · brand email</span><a class="srclink" href="https://www.thenolishop.com/collections/sale" target="_blank" rel="noopener">Source<span class="sr"> for the The Noli Shop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">This sale has ended. The 30% off everything ran through Dec 6. Per The Noli Shop's Dec 6 email: sale styles up to 70% off, plus an extra 30% off in your bag, no code, no end date given, while quantities last. Sale styles can be exchanged or returned for store credit. Free shipping over $200. (Its sale page shows only per-item markdowns.)</div>
+    <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://thenolishop.com/" target="_blank" rel="noopener">Shop The Noli Shop<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-think-royln">
     <h3><a class="rlink" href="https://hillslist.com/think-royln/">Think Royln</a></h3><span class="tag hold">Hold</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site</span><a class="srclink" href="https://thinkroyln.com/collections/sale" target="_blank" rel="noopener">Source<span class="sr"> for the Think Royln offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">25% off sitewide (code EXTRA25 on the sale page) is extended through Dec 7, per its site banner; no end time or terms posted. 15% off for email sign-up. Free shipping at $150. Many sale markdowns are final sale.</div>
-    <div class="note">Hold. The 25% off sitewide has ended.</div>
+    <div class="sub"><span>Bags &amp; Travel</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://thinkroyln.com/collections/sale" target="_blank" rel="noopener">Source<span class="sr"> for the Think Royln offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">This sale has ended. The 25% off sitewide (code EXTRA25) was extended through Dec 7. Its sale page still shows code EXTRA25 but no longer says what it takes off, and nothing new is confirmed. Now: up to 20% off a first order, 15% off for email sign-up and free shipping at $150. Sale markdowns are mostly final sale.</div>
+    <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://thinkroyln.com/" target="_blank" rel="noopener">Shop Think Royln<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-tj-maxx">
@@ -1009,17 +1029,10 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item split" id="r-tommy-john">
     <h3><a class="rlink" href="https://hillslist.com/tommy-john/">Tommy John</a></h3><span class="tag split">Split</span>
-    <div class="sub"><span>Underwear &amp; Sleepwear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · brand email</span><a class="srclink" href="https://tommyjohn.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Tommy John offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Per Tommy John's Dec 5–6 emails: 30% off sitewide with subscriber code NICE30 through Dec 7. Also, prices as marked through Dec 8: select men's underwear 3 for $50, women's underwear 5 for $45 and sleep sets $60 and under. At tommyjohn.com and Tommy John stores. Excludes gift cards and final sale; can't be combined. The Cyber Monday 50% off ended Dec 1.</div>
+    <div class="sub"><span>Underwear &amp; Sleepwear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · brand email</span><a class="srclink" href="https://tommyjohn.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Tommy John offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">The 30% off sitewide (code NICE30) ended Dec 7. Through tonight, Dec 8, prices as marked, per Tommy John's Dec 7 email: select men's underwear 3 for $50, women's underwear 5 for $45 and sleep sets $60 and under, at tommyjohn.com and Tommy John stores. Excludes gift cards and final sale; can't be combined.</div>
     <div class="note">Split. Multipacks and clearance are discounted; the rest isn't.</div>
     <div class="shop"><a class="shopbtn" href="https://tommyjohn.com/" target="_blank" rel="noopener">Shop Tommy John<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
-  </article>
-<article class="item hit" id="r-travelpro">
-    <h3><a class="rlink" href="https://hillslist.com/travelpro/">Travelpro</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Bags &amp; Travel</span><span class="status confirmed">Confirmed</span><span class="endsb">Ends tonight</span><span>Checked Dec 6, 2026 · retailer site + brand email</span><a class="srclink" href="https://travelpro.com/collections/sale" target="_blank" rel="noopener">Source<span class="sr"> for the Travelpro offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Cyber Week sale: up to 60% off sitewide, no code, ends tonight, Dec 6, at 11:59 p.m. ET, per Travelpro's Dec 6 email. Free ground shipping on orders over $100. Deals include the VersaPack+ Carry-On at $162.50 and the WalkAbout 6 Large Check-In Spinner at $120 (was $225).</div>
-    <div class="note">Buy now if you need it before you travel.</div>
-    <div class="shop"><a class="shopbtn" href="https://www.travelpro.com/" target="_blank" rel="noopener">Shop Travelpro<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-tumi">
     <h3><a class="rlink" href="https://hillslist.com/tumi/">TUMI</a></h3><span class="tag hold">Hold</span>
@@ -1058,8 +1071,8 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   </article>
 <article class="item hit" id="r-williams-sonoma">
     <h3><a class="rlink" href="https://hillslist.com/williams-sonoma/">Williams Sonoma</a></h3><span class="tag hit">Hit</span>
-    <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 6, 2026 · retailer site</span><a class="srclink" href="https://www.williams-sonoma.com/shop/sale-special-offer/" target="_blank" rel="noopener">Source<span class="sr"> for the Williams Sonoma offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
-    <div class="off">Cyber Week deals: up to 60% off, including Staub up to 60% off, Le Creuset up to 40% off and Breville up to $300 off. A new Gift of the Day each day (Dec 5: 20% off Peppermint Bark). Free shipping on thousands of items. No end date posted. Order Christmas Shop items by Dec 19 at 6 a.m. PT.</div>
+    <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · retailer site</span><a class="srclink" href="https://www.williams-sonoma.com/shop/sale-special-offer/" target="_blank" rel="noopener">Source<span class="sr"> for the Williams Sonoma offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Limited-time deals: Staub up to 60% off, Le Creuset up to 40% off, KitchenAid, All-Clad, WÜSTHOF, Shun and GreenPan up to 30% off, and Breville up to $300 off. A new Gift of the Day each day (most recently 20% off gift crates and baskets). Free shipping on thousands of items. No end dates posted. Order Christmas Shop items by Dec 19 at 6 a.m. PT.</div>
     <div class="note">Hit. Cyber Week deals are up to 60% off.</div>
     <div class="shop"><a class="shopbtn" href="https://www.williams-sonoma.com/" target="_blank" rel="noopener">Shop Williams Sonoma<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
@@ -1089,12 +1102,12 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <h2 style="margin-bottom:18px"><span class="edition">Cyber Monday 2026</span> <em>FAQ</em></h2>
+  <h2 style="margin-bottom:18px"><span class="edition">Holiday 2026</span> <em>FAQ</em></h2>
   <div class="faq">
-    <div class="faqi"><h3>When is Cyber Monday 2026?</h3><p>Cyber Monday 2026 is Monday, November 30. It's the grand finale of the pre-holiday shopping frenzy that kicked off before Black Friday. Many retailers started their Cyber Monday deals over the weekend, and some run through December 1 or 2.</p></div>
+    <div class="faqi"><h3>Are there still holiday deals after Cyber Monday?</h3><p>Yes. Cyber Monday was November 30, and most of the deepest discounts are done for now, but plenty of retailers are running holiday sales through Christmas. If you need gifts by December 24, check each store's order-by date.</p></div>
     <div class="faqi"><h3>Should I buy now or wait for a better deal?</h3><p>It depends on the store. Every retailer on Hill's List gets my call: Hit means buy now, because I don't expect it to get cheaper. Split means buy some things now and wait on the rest. Hold means wait, because a better deal is likely coming.</p></div>
-    <div class="faqi"><h3>Which Cyber Monday sales have already started?</h3><p>Lots of them. Filter the deal floor by Hit to see the sales I think are worth buying now, and check the date on each card to see when I last confirmed it.</p></div>
-    <div class="faqi"><h3>How often is Hill's List updated?</h3><p>Every day through the Cyber Monday finale. I check retailer sites and sale emails, read the fine print, and update the offers and my calls.</p></div>
+    <div class="faqi"><h3>Which holiday sales are on right now?</h3><p>Lots of them. Filter the deal floor by Hit to see the sales I think are worth buying now, and check the date on each card to see when I last confirmed it.</p></div>
+    <div class="faqi"><h3>How often is Hill's List updated?</h3><p>Every day through the holidays. I check retailer sites and sale emails, read the fine print, and update the offers and my calls.</p></div>
     <div class="faqi"><h3>Sales I've confirmed are live</h3><p id="liveList">Loading…</p></div>
   </div>
 </div></section>
@@ -1124,7 +1137,7 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 
 <script>
 /* ---------- SITE: change the edition for each new drop ---------- */
-const SITE = { edition: "Cyber Monday 2026" };
+const SITE = { edition: "Holiday 2026" };
 document.querySelectorAll(".edition").forEach(e => e.textContent = SITE.edition);
 document.getElementById("yr").textContent = new Date().getFullYear();
 
@@ -1171,7 +1184,7 @@ const LINKS = {
   "H&M": "https://www2.hm.com/en_us/",
   "HOKA": "https://www.hoka.com/en/us/",
   "J.Crew": "https://www.jcrew.com/",
-  "Kate Spade": "https://www.katespadeoutlet.com/shop/deals/",
+  "Kate Spade": "https://www.katespade.com/shop/sale/view-all",
   "Kiehl's": "https://www.kiehls.com/",
   "Indie Lee": "https://indielee.com/",
   "Laura Mercier": "https://www.lauramercier.com/",
@@ -1214,7 +1227,6 @@ const LINKS = {
   "The Noli Shop": "https://thenolishop.com/",
   "Think Royln": "https://thinkroyln.com/",
   "Tommy John": "https://tommyjohn.com/",
-  "Travelpro": "https://www.travelpro.com/",
   "Ulta": "https://www.ulta.com/",
   "Uncommon Goods": "https://www.uncommongoods.com/",
   "Uniqlo": "https://www.uniqlo.com/us/en/",
@@ -1236,9 +1248,9 @@ function shopUrl(d){
 */
 const DEALS = [
   {name:"Bombas", category:"Apparel & Basics", verdict:"hold", status:"confirmed", discount:20,
-   offer:"The holiday sale (up to 40% off packs, 25% off everything else, code BIGHOLIDAY25) ran through Dec 2 at 11:59 p.m. PT. Now on Bombas' site: up to 20% off packs, 20% off a first order with code COMFORT20, and free shipping on orders over $75. Bonus Days is on now through 11:59 p.m. PT tonight, Dec 6: a $20 bonus code for every $50 spent at bombas.com (after discounts, before tax and shipping), one code per order. Gift cards don't count; bonus codes expire 90 days after they're issued.",
+   offer:"The holiday sale (up to 40% off packs, 25% off everything else, code BIGHOLIDAY25) ran through Dec 2 at 11:59 p.m. PT. Now on Bombas' site: up to 20% off packs, 20% off a first order with code COMFORT20, and free shipping on orders over $75. Bonus Days ($20 bonus code for every $50 spent) ended Dec 6.",
    note:"Hold. Deep discounts are done for now but who knows what a few days before Christmas will bring.",
-   checked:"Dec 6, 2026 · retailer site", source:"https://bombas.com/pages/promo-offer-terms"},
+   checked:"Dec 8, 2026 · retailer site", source:"https://bombas.com/pages/promo-offer-terms"},
   {name:"Quince", category:"Bags & Travel", verdict:"hit", status:"review", discount:0,
    offer:"",
    note:"",
@@ -1250,10 +1262,10 @@ DEALS.push(
    offer:"The Black Friday 40% off everything ended Dec 3. Now on Athleta's sale page: up to 60% off your gift list, plus an extra 30% off all sale, no code, no end date posted. Exclusions apply. (Its coupons page still shows the old Black Friday banner.)",
    note:"Hold. Deep discounts are done for now but who knows what a few days before Christmas will bring.",
    checked:"Dec 4, 2026 · retailer site", source:"https://athleta.gap.com/browse/sale/all-sale?cid=1023728"},
-  {ends:"2026-12-08T04:59:00Z", name:"Think Royln", category:"Bags & Travel", verdict:"hold", status:"confirmed", discount:25,
-   offer:"25% off sitewide (code EXTRA25 on the sale page) is extended through Dec 7, per its site banner; no end time or terms posted. 15% off for email sign-up. Free shipping at $150. Many sale markdowns are final sale.",
+  {ends:"2026-12-08T04:59:00Z", name:"Think Royln", category:"Bags & Travel", verdict:"hold", status:"review", discount:25,
+   offer:"The 25% off sitewide (code EXTRA25) was extended through Dec 7. Its sale page still shows code EXTRA25 but no longer says what it takes off, and nothing new is confirmed. Now: up to 20% off a first order, 15% off for email sign-up and free shipping at $150. Sale markdowns are mostly final sale.",
    note:"Hold. The 25% off sitewide has ended.",
-   checked:"Dec 6, 2026 · retailer site", source:"https://thinkroyln.com/collections/sale"}
+   checked:"Dec 8, 2026 · retailer site", source:"https://thinkroyln.com/collections/sale"}
 );
 
 /* Rest of the list: offer details still to be filled in (defaults: Hold) */
@@ -1261,7 +1273,7 @@ const MORE = {
   "Activewear": ["ASICS","Adidas","Alo","Nike","lululemon"],
   "Apparel": ["Ann Taylor","Anthropologie","Avec Les Filles","Banana Republic","Calvin Klein","Everlane","Free People","Gap","H&M","J.Crew","LOFT","Lulus","Madewell","Mango","NYDJ","Old Navy","Parke","Boem","rag & bone","Spanx","Uniqlo","White House Black Market","Zara"],
   "Underwear & Sleepwear": ["SKIMS","Tommy John"],
-  "Bags & Travel": ["Away","BÉIS","Coach","Coach Outlet","Kipling","Marc Jacobs","TUMI","Travelpro"],
+  "Bags & Travel": ["Away","BÉIS","Coach","Coach Outlet","Kipling","Marc Jacobs","TUMI"],
   "Shoes": ["DSW","Dolce Vita","FitFlop","HOKA","Naturalizer","New Balance"],
   "Beauty": ["Charlotte Tilbury","Kiehl's","Indie Lee","Laura Mercier","NuFACE","Paula's Choice","Perricone MD","Sephora","Sick Science","Supergoop!","Ulta"],
   "Home": ["Brooklinen","The Home Depot","Crate & Barrel","Pottery Barn","Williams Sonoma"],
@@ -1283,11 +1295,11 @@ const UPDATES = {
   "ASICS": {source:"https://www.asics.com/us/en-us/customer-service/promotional-terms/", verdict:"hold", status:"confirmed", discount:40, checked:"Dec 4, 2026 · retailer site",
     offer:"The Cyber Deals ended Nov 30. New: OneASICS members (free to join) get 40% off select clothing and accessories, applied automatically when logged in, online only at asics.com, Dec 3 through Dec 30 at 11:59 p.m. ET. Also for members through Dec 31: 2 graphic tees for $25 and 50% off a second pair of socks.",
     note:"Hold. Here's hoping for some deals right before the holidays."},
-  "Ann Taylor": {ends:"2026-12-07T07:59:00Z", top:"Up to 50% off your purchase, Dec 4–6.", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 6, 2026 · Hillary + retailer site + brand email", source:"https://www.anntaylor.com/sale/ann-coupons-and-special-offers/cat1510004/",
-    offer:"Up to 50% off your purchase, including new arrivals, prices as marked, Dec 4–6, in U.S. Ann Taylor stores (not Factory) and at anntaylor.com. Its site lists the end as Dec 7 at 2:59 a.m. ET (11:59 p.m. PT Dec 6). Also online through then: winter favorites from $30 and free standard shipping, no minimum. Excludes The Premium Collection, The Preview and third-party brands.",
+  "Ann Taylor": {ends:"2026-12-11T04:59:00Z", top:"Up to 40% off full-price styles through Dec 10, plus an extra 50% off sale through Dec 9.", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 8, 2026 · Hillary + brand email", source:"https://www.anntaylor.com/sale/ann-coupons-and-special-offers/cat1510004/",
+    offer:"The Dec 4–6 up to 50% off has ended. New, per Ann Taylor's Dec 7 email: 4 Days of Holiday Deals, up to 40% off your full-price purchase, prices as marked, Dec 7–10, plus an extra 50% off sale styles Dec 7–9 (final sale can't be returned), in U.S. Ann Taylor stores (not Factory) and at anntaylor.com. The 50% off select outerwear was online Dec 7 only. Excludes Core Suiting, The Premium Collection, The Preview and third-party brands.",
     note:"Hit."},
-  "LOFT": {top:"50% off everything, plus $25 sweaters and $30 pants, through Dec 6.", ends:"2026-12-07T04:59:00Z", source:"https://www.loft.com/sale/current-offers/cat1780006/", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 6, 2026 · retailer site + brand email",
-    offer:"50% off everything, Dec 4 through Dec 6 at 11:59 p.m. ET, no code, prices as marked, at loft.com and in U.S. LOFT stores (not Outlet), per LOFT's Dec 6 email (its site lists Dec 7 as the end, with no time). Also all sweaters $25 and all pants $30, same dates, and an extra 20% off everything Dec 5–6. Excludes cashmere, Sneak Preview and third-party brands. Free standard shipping, no minimum, Dec 4–6. Separately, 25% off cashmere through Dec 25.",
+  "LOFT": {top:"50% off everything plus an extra 20% off, through tonight, Dec 8.", ends:"2026-12-09T07:59:00Z", source:"https://www.loft.com/sale/current-offers/cat1780006/", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 8, 2026 · brand email",
+    offer:"Extended: 50% off everything plus an extra 20% off everything, no code, prices as marked, Dec 7–8, at loft.com and in U.S. LOFT stores (not Outlet), per LOFT's Dec 8 email; it ends Dec 9 at 2:59 a.m. ET. Also all sweaters $25, all pants $30, all outerwear $75 (online) and free standard shipping with no minimum, same dates. Excludes cashmere, Sneak Preview and third-party brands. Separately, 25% off cashmere through Dec 25.",
     note:"Hit."},
   "Everlane": {ends:"2026-12-03T07:59:00Z", source:"https://www.everlane.com/collections/womens-promotion", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 4, 2026 · retailer site",
     offer:"Everlane's 40% off everything ended Dec 2 at 11:59 p.m. PT. New: 40% off cozy gifts for women, for a limited time, no code or end date posted. Markdowns up to 70% off, 20% off a first order with email sign-up, and free U.S. shipping over $75.",
@@ -1298,11 +1310,11 @@ const UPDATES = {
   "Charlotte Tilbury": {source:"https://www.charlottetilbury.com/us/products/black-friday-beauty-deals", verdict:"split", status:"confirmed", discount:45, checked:"Dec 4, 2026 · retailer site",
     offer:"The Cyber Monday 25% off everything has ended. Still on, no end dates posted: up to 45% off select beauty kits, up to 70% off select fragrance, and a free mini mascara and lipstick with $125+. Free delivery and returns on orders over $50.",
     note:"Split. Kits and fragrance are deeply discounted now; wait on everything else."},
-  "SharkNinja": {source:"https://www.sharkninja.com/sales-offers/shop-all-sale", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 6, 2026 · retailer site + brand email",
-    offer:"Daily deals with code DAILYDEAL (Dec 6: 25% off the CryoGlow PLUS). Code GIFTWORTHY takes 15% off $200+ or 20% off $250+ through Dec 7 at 2:59 a.m. ET, with many models excluded. Free gifts with select purchases, applied in cart while supplies last. Free shipping on $99+.",
+  "SharkNinja": {source:"https://www.sharkninja.com/sales-offers/shop-all-sale", verdict:"hit", status:"confirmed", discount:0, checked:"Dec 8, 2026 · retailer site",
+    offer:"12 Days of Deals, a new deal each day with code DAILYDEAL (Dec 8: an extra 30% off the Shark NeverChange Air Purifier). The GIFTWORTHY code ended Dec 7, and the free gifts no longer show. Subscribe & Save takes 15% off some items. Free shipping on $99+.",
     note:"Hit. Deals vary by model, so check yours."},
-  "Tommy John": {source:"https://tommyjohn.com/", verdict:"split", status:"confirmed", discount:30, checked:"Dec 6, 2026 · brand email",
-    offer:"Per Tommy John's Dec 5–6 emails: 30% off sitewide with subscriber code NICE30 through Dec 7. Also, prices as marked through Dec 8: select men's underwear 3 for $50, women's underwear 5 for $45 and sleep sets $60 and under. At tommyjohn.com and Tommy John stores. Excludes gift cards and final sale; can't be combined. The Cyber Monday 50% off ended Dec 1.",
+  "Tommy John": {source:"https://tommyjohn.com/", verdict:"split", status:"confirmed", discount:30, checked:"Dec 8, 2026 · brand email",
+    offer:"The 30% off sitewide (code NICE30) ended Dec 7. Through tonight, Dec 8, prices as marked, per Tommy John's Dec 7 email: select men's underwear 3 for $50, women's underwear 5 for $45 and sleep sets $60 and under, at tommyjohn.com and Tommy John stores. Excludes gift cards and final sale; can't be combined.",
     note:"Split. Multipacks and clearance are discounted; the rest isn't."},
   "Ulta": {source:"https://www.ulta.com/promotion/big-holiday-beauty-sale", verdict:"hit", status:"confirmed", discount:40, checked:"Dec 6, 2026 · retailer site + brand email",
     offer:"Big Holiday Beauty Sale, up to 40% off, in stores and online through Dec 24, with deals changing weekly. This week, Dec 6–12: up to 40% off select K-beauty, skin, sun and body care, 40% off Peach & Lily kits, 50% off select Lancôme and 20% off select Clinique makeup. Also 20% off 100+ brands when you buy online and pick up, code HOLIDAY20, through Dec 9 at 11:59 p.m. CT. Free same-day delivery on select orders of $35+ through Dec 31.",
@@ -1310,14 +1322,14 @@ const UPDATES = {
   "Naturalizer": {verdict:"hold", status:"confirmed", discount:60, checked:"Dec 6, 2026 · brand email",
     offer:"The Cyber Monday extra 40% off (code MONDAY40) ended Dec 1. Now, per Naturalizer's Dec 6 email: up to 60% off select styles, prices as marked, with boots from $69.99, through Dec 25 at 11:59 p.m. CT. Excludes select styles; final sale items can't be returned. Not valid in Alaska or Hawaii.",
     note:"Hold. The Cyber Monday code has ended."},
-  "Dolce Vita": {ends:"2026-12-07T11:00:00Z", source:"https://www.dolcevita.com/", verdict:"hold", status:"confirmed", discount:30, checked:"Dec 6, 2026 · retailer site + brand email",
-    offer:"The Cyber Monday 30% off (code CYBER) has ended. Now: 30% off select styles with code GIFT, online, in the app and in Dolce Vita stores, through Dec 7 at 6 a.m. ET, per Dolce Vita's Dec 4 email. Excludes gift cards and final sale. Free shipping at $125.",
+  "Dolce Vita": {ends:"2026-12-07T11:00:00Z", source:"https://www.dolcevita.com/", verdict:"hold", status:"review", discount:30, checked:"Dec 8, 2026 · retailer site",
+    offer:"The 30% off select styles with code GIFT ran through Dec 7 at 6 a.m. ET. Its site now shows new markdowns, with no code or sitewide discount posted. Free shipping at $125; free standard shipping in the Dolce Vita app.",
     note:"Hold. The Cyber Monday code was set to end this morning."},
-  "The Noli Shop": {ends:"2026-12-07T04:59:00Z", category:"Apparel", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 6, 2026 · brand email", source:"https://www.thenolishop.com/collections/sale",
-    offer:"Holiday Sale: 30% off everything, taken off automatically in your bag, no code, through tonight, Dec 6, at 11:59 p.m. ET, per The Noli Shop's Dec 5 email. Excludes gift cards. Free exchanges; free shipping over $200. (Its sale page shows only per-item markdowns.)",
+  "The Noli Shop": {ends:"2026-12-07T04:59:00Z", category:"Apparel", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 8, 2026 · brand email", source:"https://www.thenolishop.com/collections/sale",
+    offer:"The 30% off everything ran through Dec 6. Per The Noli Shop's Dec 6 email: sale styles up to 70% off, plus an extra 30% off in your bag, no code, no end date given, while quantities last. Sale styles can be exchanged or returned for store credit. Free shipping over $200. (Its sale page shows only per-item markdowns.)",
     note:"Sitewide with no code. Popular pieces are selling down."},
-  "Perricone MD": {source:"https://www.perriconemd.com/c/offers/", verdict:"hit", status:"confirmed", discount:62, checked:"Dec 4, 2026 · retailer site",
-    offer:"Festive Flash Sale, Dec 4 through Dec 7: favorites from $15 to $99, plus a free gift ($252 value) with $200+. Holiday sale: code HH26 takes up to 40% off nearly everything through Dec 27 at 11:59 p.m. PT. Jumbo sizes up to 54% off through Dec 31, online only. New clearance up to 62% off and Essential Routines up to 35% off. Excludes subscriptions. Free shipping on $75+.",
+  "Perricone MD": {source:"https://www.perriconemd.com/c/offers/", verdict:"hit", status:"confirmed", discount:62, checked:"Dec 8, 2026 · brand email",
+    offer:"The Festive Flash Sale (favorites from $15) has ended. Now, per Perricone's Dec 7 email: up to 40% off holiday best sellers with code HH26, through Dec 28 or while supplies last; jumbo sizes up to 54% off and boxed sets up to 49% off, prices as marked. Clearance up to 62% off. Can't be combined; excludes subscriptions. Free shipping on $75+.",
     note:"Perricone started Cyber Week early, and these are its biggest savings of the year. Best value if you already use the product: bigger size, lower price."},
   "NuFACE": {ends:"2026-12-03T04:59:00Z", source:"https://www.mynuface.com/", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 6, 2026 · retailer site + brand email",
     offer:"NuFACE's up-to-50%-off tiers have ended. Now: The Gift of Lift, 30% off when you buy 2 or more devices, no code needed, through Jan 3, per NuFACE's Dec 5 email. Can't be combined with other offers or subscriptions. Free shipping.",
@@ -1328,9 +1340,6 @@ const UPDATES = {
   "Marc Jacobs": {verdict:"hold", status:"review", discount:50, checked:"Dec 1, 2026 · brand email",
     offer:"Marc Jacobs' Winter Sale extra 25% off select sale items and its Cyber Specials ran through Dec 1. I couldn't confirm what's running now: its site blocks automated checks.",
     note:"Hold until I can confirm what's running now."},
-  "Travelpro": {ends:"2026-12-07T04:59:00Z", source:"https://travelpro.com/collections/sale", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 6, 2026 · retailer site + brand email",
-    offer:"Cyber Week sale: up to 60% off sitewide, no code, ends tonight, Dec 6, at 11:59 p.m. ET, per Travelpro's Dec 6 email. Free ground shipping on orders over $100. Deals include the VersaPack+ Carry-On at $162.50 and the WalkAbout 6 Large Check-In Spinner at $120 (was $225).",
-    note:"Buy now if you need it before you travel."},
   "Supergoop!": {verdict:"hold", status:"confirmed", discount:40, checked:"Dec 6, 2026 · retailer site", source:"https://supergoop.com/",
     offer:"The 20% off sitewide and free gifts have ended. Now: Super Steals, up to 40% off select SPF, no code or end date posted, and a free full-size Mattescreen SPF 40 with $75+, while supplies last. 10% off a first order with email sign-up.",
     note:"Hold. The sale was set to end Dec 1."},
@@ -1340,25 +1349,25 @@ const UPDATES = {
   "lululemon": {source:"https://shop.lululemon.com/story/black-friday", verdict:"hold", status:"review", discount:40, checked:"Dec 4, 2026 · retailer site",
     offer:"The Black Friday and Cyber Monday sale (marked styles up to 50% off, in stores, online and in the app) ended Nov 30 at 11:59 p.m. PT. No new offer confirmed yet.",
     note:"Hold. The Black Friday sale has ended. We Made Too Much markdowns are still there."},
-  "Kate Spade": {category:"Bags & Travel", verdict:"hold", status:"confirmed", discount:40, checked:"Dec 6, 2026 · Hillary + retailer site + brand email",
-    source:"https://www.katespadeoutlet.com/promo-codes-discounts-coupons",
-    offer:"Kate Spade's Cyber Sale has ended. Now it's only an extra 40% off sale items at katespade.com and full-price stores (not the Outlet), applied in cart, through Jan 3 at 11:59 p.m. PT, per its Dec 4 email. Sale items at 50% off or more are final sale. The Outlet shows up to 75% off plus an extra 25% off select styles through Dec 28 at 11:59 p.m. PT, and $25 off $150+ through Dec 7 at 11:59 p.m. PT, online only at katespadeoutlet.com, applied automatically.",
+  "Kate Spade": {category:"Bags & Travel", verdict:"hold", status:"confirmed", discount:40, checked:"Dec 8, 2026 · Hillary + brand email",
+    source:"https://www.katespade.com/shop/sale/view-all",
+    offer:"Kate Spade's Cyber Sale has ended. Now it's only an extra 40% off sale items at katespade.com and full-price stores (not the Outlet), applied in cart, through Jan 3 at 11:59 p.m. PT, per its Dec 4 email. Sale items at 50% off or more are final sale.",
     note:"Hold. It's only 40% off sale items now."},
   "Amazon": {verdict:"hold", status:"review", discount:60, checked:"Dec 1, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/when-is-amazon-cyber-monday-faq",
     offer:"Amazon's Black Friday Week and Cyber Monday event (Nov 19–30) has ended. No new sale confirmed yet.",
     note:"Hold. The Cyber Monday event has ended. Wait for the next deal drop.",
     pick:{q:"Amazon on Cyber Monday: buy now or wait?", call:"Don't wait around. Amazon's sale runs through Cyber Monday, Nov 30, and offers are disappearing quickly. Extra deal drops land on Cyber Monday at midnight and 8 a.m. PT. If something on your list is in today's deals, buy it."}},
-  "Best Buy": {verdict:"hit", status:"confirmed", discount:0, checked:"Dec 6, 2026 · retailer site", source:"https://corporate.bestbuy.com/2026/holiday-deals/",
-    offer:"Cyber Week deals run through today, Dec 6. Next: an Apple Sales Event Dec 7–10, Gift-Ready Deals (up to 50% off) Dec 11–17 and Last-Minute Savings Dec 18–24, plus 24 Days of More, a one-day offer each day through Dec 24.",
+  "Best Buy": {verdict:"hit", status:"confirmed", discount:0, checked:"Dec 8, 2026 · retailer site", source:"https://corporate.bestbuy.com/2026/holiday-deals/",
+    offer:"Cyber Week deals ended Dec 6. Now: an Apple Sales Event, Dec 7–10. Next: Gift-Ready Deals (up to 50% off) Dec 11–17 and Last-Minute Savings Dec 18–24, plus 24 Days of More, a one-day offer each day at BestBuy.com through Dec 24.",
     note:"Hit. Cyber Week deals run through Dec 6."},
-  "Target": {ends:"2026-12-03T04:59:00Z", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 4, 2026 · retailer site", source:"https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information",
-    offer:"Cyber Monday and the Target Plus deals (Dec 1–2) have ended. Next: Target Circle members get 10% off Target GiftCards Dec 5–6 (up to $50 off per transaction). Deal of the Day and Holiday Price Match continue through Dec 24, with Saturday Spotlight events every weekend in December.",
+  "Target": {ends:"2026-12-03T04:59:00Z", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 8, 2026 · retailer site", source:"https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information",
+    offer:"Cyber Monday, the Target Plus deals (Dec 1–2) and the GiftCard offer (Dec 5–6) have ended. Still on: a new Deal of the Day each day and the Holiday Price Match Guarantee, both through Dec 24, and Saturday Spotlight events every weekend in December.",
     note:"Hit for the Target Plus deals, which end tonight."},
   "Macy's": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 6, 2026 · retailer site", source:"https://www.macys.com/shop/sale?id=3536",
     offer:"Friends & Family Sale: an extra 30% off with code FRIEND, up to 70% off holiday décor, and up to 70% off furniture and mattress closeouts (with a free base or box spring). Members earn $20 Star Money for every $100 on select items. No end dates posted.",
     note:"Hit. Extra 30% off with code FRIEND, plus Cyber Week deals."},
-  "Nordstrom": {verdict:"hold", status:"confirmed", discount:40, checked:"Dec 4, 2026 · retailer site", source:"https://www.nordstrom.com/browse/sale/limited-time",
-    offer:"The Black Friday Sale has ended. Now: an extra 25% off select designer clearance and savings on select styles, through Dec 6, plus new markdowns up to 40% off. Restrictions apply.",
+  "Nordstrom": {verdict:"hold", status:"confirmed", discount:40, checked:"Dec 8, 2026 · retailer site", source:"https://www.nordstrom.com/browse/sale/limited-time",
+    offer:"The extra 25% off designer clearance ended Dec 6. Now: a Savings Event with markdowns on select items, no code or end date posted.",
     note:"Hold. Here's hoping for some deals right before the holidays."},
   "Nordstrom Rack": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 6, 2026 · retailer site", source:"https://www.nordstromrack.com/clearance/limited-time-deals",
     offer:"Now: extra 20% off select cold-weather accessories; flash events with PAIGE and Peter Millar up to 60% off and Vince up to 50% off; beauty deals up to 60% off. No end dates posted. Last week's boots, Stuart Weitzman, jewelry, luggage and home extras no longer show.",
@@ -1411,11 +1420,11 @@ const UPDATES = {
   "Free People": {verdict:"hold", status:"review", discount:40, checked:"Dec 4, 2026 · retailer site", source:"https://www.freepeople.com/current-sale/",
     offer:"The Cyber Monday extra 40% off sale no longer shows on Free People's site. Still on: free standard shipping and returns on all orders. No new sale confirmed yet.",
     note:"Hold. The extra 40% off sale has ended."},
-  "Pottery Barn": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 6, 2026 · retailer site", source:"https://www.potterybarn.com/shop/sale/exclusive-savings/",
-    offer:"Cyber Week: up to 70% off. No end date or code posted. Free shipping on thousands of items; some exclusions apply. Order gifts by Dec 19 at 6 a.m. PT.",
+  "Pottery Barn": {verdict:"hit", status:"confirmed", discount:70, checked:"Dec 8, 2026 · retailer site", source:"https://www.potterybarn.com/shop/sale/exclusive-savings/",
+    offer:"Holiday Sale: up to 70% off. No end date or code posted. Free shipping on thousands of items; some exclusions apply. Order gifts by Dec 19 at 6 a.m. PT for Christmas.",
     note:"Hit."},
-  "Williams Sonoma": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 6, 2026 · retailer site", source:"https://www.williams-sonoma.com/shop/sale-special-offer/",
-    offer:"Cyber Week deals: up to 60% off, including Staub up to 60% off, Le Creuset up to 40% off and Breville up to $300 off. A new Gift of the Day each day (Dec 5: 20% off Peppermint Bark). Free shipping on thousands of items. No end date posted. Order Christmas Shop items by Dec 19 at 6 a.m. PT.",
+  "Williams Sonoma": {verdict:"hit", status:"confirmed", discount:60, checked:"Dec 8, 2026 · retailer site", source:"https://www.williams-sonoma.com/shop/sale-special-offer/",
+    offer:"Limited-time deals: Staub up to 60% off, Le Creuset up to 40% off, KitchenAid, All-Clad, WÜSTHOF, Shun and GreenPan up to 30% off, and Breville up to $300 off. A new Gift of the Day each day (most recently 20% off gift crates and baskets). Free shipping on thousands of items. No end dates posted. Order Christmas Shop items by Dec 19 at 6 a.m. PT.",
     note:"Hit. Cyber Week deals are up to 60% off."},
   "Crate & Barrel": {verdict:"hit", status:"confirmed", discount:40, checked:"Dec 4, 2026 · retailer site", source:"https://www.crateandbarrel.com/sale/the-very-merry-sale/",
     offer:"Cyber Deals have ended. Now: The Very Merry Sale, up to 40% off, with up to 35% off top kitchen brands and cookware, holiday décor and Hanukkah up to 40% off, 20% off ornaments and holiday candy, and up to 30% off holiday dinnerware. No codes or end dates posted. Free shipping on $79+.",
@@ -1441,14 +1450,14 @@ const UPDATES = {
   "Uncommon Goods": {verdict:"hold", status:"confirmed", discount:70, checked:"Dec 4, 2026 · retailer site", source:"https://www.uncommongoods.com/sale",
     offer:"Uncommon Goods' Cyber Monday deals on select gifts ended Nov 30. Its sale page shows markdowns, no coupon needed, some marked Limited-Time Deal. No end dates posted.",
     note:"Hold. The Cyber Monday deals have ended. Still good for gifting."},
-  "Bloomingdale's": {ends:"2026-12-17T04:59:00Z", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 4, 2026 · retailer site", source:"https://www.bloomingdales.com/",
-    offer:"Friends & Family: 25% off a large selection of items, through Dec 16. Loyallists also get a $25 reward for every $100 spent on select items, through Dec 16. Designer Sale: an extra 20% off, through Dec 6. Free holiday shipping for everyone through Dec 22. No codes.",
+  "Bloomingdale's": {ends:"2026-12-17T04:59:00Z", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 8, 2026 · retailer site", source:"https://www.bloomingdales.com/",
+    offer:"Friends & Family: 25% off a large selection of items (20–25% off jewelry and home), through Dec 16. Loyallists also get a $25 reward for every $100 spent on select items, through Dec 16. The Designer Sale's extra 20% off ended Dec 6; the Designer Sale itself shows up to 60% off, no end date posted. Free holiday shipping for everyone through Dec 22, plus extended returns. No codes.",
     note:"Hit."},
   "Alo": {verdict:"hold", status:"review", discount:30, checked:"Dec 4, 2026 · Hillary", source:"https://www.aloyoga.com/",
     offer:"Alo's Black Friday sale (30% off sitewide, prices as marked, at aloyoga.com) ended Nov 30, per Alo's \"Ends tonight\" email. It excluded gift cards, Gift of Glow, Gear Sets, ALO Atelier, cashmere and the new sunglasses collection. No new offer confirmed yet.",
     note:"Hold. The Black Friday sale has ended. Wait for the next one."},
-  "Calvin Klein": {top:"Extra 30% off $150+ through Dec 7, and sale styles up to 70% off.", verdict:"hit", status:"confirmed", discount:30, checked:"Dec 6, 2026 · Hillary + retailer site", source:"https://www.calvinklein.us/en/calvin-klein-coupons",
-    offer:"The Cyber Monday sale ended Dec 2 at 3 a.m. PT. Now: Gift More, Save More, an extra 20% off $100+ or an extra 30% off $150+, taken in cart, no code, at calvinklein.us through Dec 7 at 11:59 p.m. PT. Excludes Calvin Klein Collection and gift cards. Members also get a $10 reward on $100+ or $20 on $150+ (online through Dec 7, in stores through Dec 17). Sale styles up to 70% off. Free standard shipping on all orders through tonight, Dec 6, at 11:59 p.m. PT.",
+  "Calvin Klein": {top:"Extra 20% off your purchase through Dec 13, and 60% off the Winter Ready Shop through Dec 10.", verdict:"hit", status:"confirmed", discount:60, checked:"Dec 8, 2026 · Hillary + retailer site", source:"https://www.calvinklein.us/en/calvin-klein-coupons",
+    offer:"Gift More, Save More (extra 30% off $150+) ended Dec 7. Now at calvinklein.us, taken in your bag, no code: an extra 20% off your purchase, prices as marked, through Dec 13 at 11:59 p.m. PT, and 60% off the Winter Ready Shop through Dec 10 at 11:59 p.m. PT. Excludes Calvin Klein Collection and gift cards. Also panties 3 for $13 each, and men's underwear 3 for $18 each or 5 for $15 each. Free standard shipping on $75+ ($50+ for members).",
     note:"Hit. Extra 30% off $150+ through Dec 7."},
   "Indie Lee": {verdict:"hold", status:"confirmed", discount:50, checked:"Dec 4, 2026 · retailer site", source:"https://indielee.com/",
     offer:"New: buy one, get one 50% off with code GIFTOFGLOW, plus a free Botanicals Discovery Set with $100+. Some products are marked 30% off. No dates or terms posted. Free shipping on $75+.",
@@ -1842,11 +1851,44 @@ $("#spin").addEventListener("click", () => {
 })();
 </script>
 <script>
+/* ---------- Holiday countdown: Hanukkah greeting + days to Christmas (Eastern Time) ---------- */
+(function(){
+  const bar = document.getElementById("bfbar"); if(!bar) return;
+  const HAN_END = Date.UTC(2026,11,13,5), XMAS = Date.UTC(2026,11,25,5), END = Date.UTC(2026,11,26,5); // midnight ET
+  const lbl = document.getElementById("bfLbl"), cd = document.getElementById("bfCd"), sr = document.getElementById("bfSr");
+  const el = {d:document.getElementById("cdD"), h:document.getElementById("cdH"), m:document.getElementById("cdM"), s:document.getElementById("cdS")};
+  const pad = n => String(n).padStart(2,"0");
+  let lastSr = "", timer;
+  function set(node, val){ node.firstChild.nodeValue = val; }
+  function tick(){
+    const now = Date.now();
+    if(now >= END){ bar.hidden = true; clearInterval(timer); return; }
+    let html, spoken;
+    if(now >= XMAS){
+      html = "Merry Christmas from <em>Hill's List</em>";
+      cd.hidden = true; spoken = "Merry Christmas from Hill's List.";
+    } else {
+      html = (now < HAN_END ? "<span class=\"bfw\">Happy Hanukkah! · </span>" : "") + "Christmas <em>in</em>";
+      const t = Math.max(0, Math.floor((XMAS - now)/1000));
+      const d = Math.floor(t/86400), h = Math.floor(t%86400/3600), m = Math.floor(t%3600/60), sec = t%60;
+      set(el.d, d); set(el.h, pad(h)); set(el.m, pad(m)); set(el.s, pad(sec));
+      cd.hidden = false;
+      const days = d + (h||m||sec ? 1 : 0);
+      spoken = (now < HAN_END ? "Happy Hanukkah! " : "") + "Christmas is Friday, December 25" +
+               (days > 1 ? ", " + days + " days away." : days === 1 ? ", within a day." : ".");
+    }
+    if(lbl.innerHTML !== html) lbl.innerHTML = html;
+    if(spoken !== lastSr){ sr.textContent = spoken; lastSr = spoken; } // changes about once a day; not a live region
+  }
+  tick(); timer = setInterval(tick, 1000);
+})();
+</script>
+<script>
 /* ---------- Share Hill's List ---------- */
 (function(){
   const btn = document.getElementById("shareBtn"), msg = document.getElementById("shareMsg");
   if(!btn) return;
-  const url = "https://hillslist.com/", text = "Cyber Monday is the grand finale! Hillary read the fine print on every sale and calls each one. Shop smart:";
+  const url = "https://hillslist.com/", text = "Holiday shopping? Hillary read the fine print on every sale and calls each one. Shop smart:";
   btn.addEventListener("click", async () => {
     if(navigator.share){
       try{ await navigator.share({title:"Hill's List", text, url}); return; }catch(e){ if(e && e.name === "AbortError") return; }
