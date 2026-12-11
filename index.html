@@ -1476,7 +1476,7 @@ const UPDATES = {
   "rag & bone": {ends:"2026-12-15T08:00:00Z", top:"25% off everything this weekend, through Dec 14.", verdict:"hit", status:"confirmed", discount:25, checked:"Dec 11, 2026 · Hillary + brand email", source:"https://www.rag-bone.com/",
     offer:"December Flash Sale: 25% off everything this weekend, applied in cart online and at checkout in U.S. rag & bone stores (not outlets), no code, Dec 10 at 11 p.m. ET through Dec 15 at 3 a.m. ET, per rag & bone's Dec 11 email. Exclusions apply; can't be combined; excludes gift cards. Items 40% off or more are final sale. Free U.S. shipping and returns.",
     note:"Hit. 25% off everything this weekend.",
-    pick:{v:"hit", q:"rag & bone's picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. rag & bone added a Cyber Sale, up to 75% off.", call:"Hit. It's the final stretch at rag & bone, with its Cyber Sale up to 75% off. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/black-friday-sale/", shop:"rag & bone"}},
+    pick:{v:"hit", q:"rag & bone's picks", offer:"For her: the cherry-red Marissa Scarf Leather Bomber, the Jada Brushed Cashmere Full-Zip and the crystal-embellished Cam Low-Rise Jean. For him: the Manston Leather Flight Jacket, the Vernon Cashmere Crewneck and the Slim Fit 2 Jean. And this weekend, everything is 25% off, through Dec 14.", call:"Hit. It's 25% off everything at rag & bone this weekend. These pieces rarely last to the end of the sale.", url:"https://www.rag-bone.com/", shop:"rag & bone"}},
   "The Home Depot": {verdict:"hit", status:"confirmed", discount:30, checked:"Dec 4, 2026 · retailer site", source:"https://www.homedepot.com/daily-deals",
     offer:"Daily Deals, online only, while supplies last, resetting each night at 3 a.m. ET (Dec 4: up to 30% off select generators and hand tools, up to 25% off outdoor power equipment). Fast free delivery, excluding major appliances. The big appliance deals look to have ended.",
     note:"Hit."},
@@ -1599,6 +1599,9 @@ const TAKES = [
   {label:"Uncommon Goods", off:true, v:"hit", q:"Gifts that give back",
    offer:"With every purchase, Uncommon Goods donates $1 to a nonprofit you pick at checkout ($2 for Perks members), through its Better to Give program.",
    call:"Hit for gifting. Choose your cause at checkout.", url:"https://www.uncommongoods.com/", shop:"Uncommon Goods"},
+  {label:"Quince", v:"hit", q:"Confessions of a Quince-a-holic",
+   offer:"This season I've bought the Transit Quilted Carry-All Tote (in two colors), bamboo sheets, a quilt and pillowcases, washable silk dresses and a silk cami, linen and organic cotton poplin shirts, Bella stretch jeans and ponte flare pants, a cropped cable sweater and two pairs of polarized sunglasses. For him: performance tees and a Mongolian cashmere crewneck.",
+   call:"Hit. I love Quince and I keep going back for more, sometimes in a second color.", url:"https://www.quince.com/", shop:"Quince"},
 ];
 $("#picksGrid").innerHTML = TAKES.filter(t => !t.off && (!t.ends || Date.parse(t.ends) > NOW)).map(t => ({name:t.label, verdict:t.v, offer:t.offer, pick:t})).concat(DEALS.filter(d => d.pick && !d.pick.off && d.status !== "review" && d.verdict !== "hold")).sort((a,b) => (b.pick.special?1:0)-(a.pick.special?1:0)).map(d => `
   <article class="pick${d.pick.special?" special":""}">
