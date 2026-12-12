@@ -392,7 +392,7 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 <a class="skip" href="#content">Skip to content</a>
 
 <div class="bfbar" id="bfbar" role="region" aria-label="Holiday countdown"><div class="wrap">
-  <p class="lbl" id="bfLbl">Happy Hanukkah! · <em>Christmas is Dec 25</em></p>
+  <p class="lbl" id="bfLbl"><em>Christmas is Dec 25</em></p>
   <div class="cd" id="bfCd" aria-hidden="true" hidden><span id="cdD">0<small>d</small></span><span id="cdH">00<small>h</small></span><span id="cdM">00<small>m</small></span><span id="cdS">00<small>s</small></span></div>
   <p class="sr" id="bfSr"></p>
   <a class="bflink" href="#floor">See what's on sale now <span aria-hidden="true">→</span></a>
@@ -1903,7 +1903,7 @@ $("#spin").addEventListener("click", () => {
 /* ---------- Holiday countdown: Hanukkah greeting + days to Christmas (Eastern Time) ---------- */
 (function(){
   const bar = document.getElementById("bfbar"); if(!bar) return;
-  const HAN_END = Date.UTC(2026,11,13,5), XMAS = Date.UTC(2026,11,25,5), END = Date.UTC(2026,11,26,5); // midnight ET
+  const HAN_END = Date.UTC(2026,11,12,5), XMAS = Date.UTC(2026,11,25,5), END = Date.UTC(2026,11,26,5); // midnight ET
   const lbl = document.getElementById("bfLbl"), cd = document.getElementById("bfCd"), sr = document.getElementById("bfSr");
   const el = {d:document.getElementById("cdD"), h:document.getElementById("cdH"), m:document.getElementById("cdM"), s:document.getElementById("cdS")};
   const pad = n => String(n).padStart(2,"0");
