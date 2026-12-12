@@ -291,6 +291,11 @@ h2 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--hol
 .pick .call b{color:var(--hit)}
 .pick.special{border:3px solid #f4ff3a;box-shadow:0 0 0 6px rgba(244,255,58,.12)}
 .pick.special .who{color:#f4ff3a}
+#tendays{padding:40px 0}
+#tendays .sh{margin-bottom:18px}
+#tendays .tdcount{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#f4ff3a;margin:0 0 14px}
+#tendays .pick .src{font-size:13px;color:var(--mute)}
+#tendays .pick .src a{color:var(--mute)}
 
 /* floor */
 .controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
@@ -455,6 +460,12 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
 <section id="thoughts"><div class="wrap">
   <div class="sh"><h2>Hill's <em>Hot Takes</em></h2><p>What's on my mind (and in my cart).</p></div>
   <div class="picks" id="picksGrid"></div>
+</div></section>
+
+<section id="tendays" aria-labelledby="tendaysH" hidden><div class="wrap">
+  <div class="sh"><h2 id="tendaysH">10 Days to <em>Christmas</em></h2><p>My Amazon and TikTok Shop picks, Dec 15–24.</p></div>
+  <p class="tdcount" id="tdCount" aria-live="polite"></p>
+  <div class="picks" id="tdGrid"></div>
 </div></section>
 
 <section id="bought" aria-labelledby="boughtH"><div class="wrap">
@@ -1020,6 +1031,13 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://thinkroyln.com/" target="_blank" rel="noopener">Shop Think Royln<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
+<article class="item hold" id="r-tiktok-shop">
+    <h3><a class="rlink" href="https://hillslist.com/tiktok-shop/">TikTok Shop</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Department &amp; Big Box</span><span>Checked Dec 12, 2026 · retailer site</span><a class="srclink" href="https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894&amp;lang=en" target="_blank" rel="noopener">Source<span class="sr"> for the TikTok Shop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Prices vary by seller and change daily, and TikTok Shop has posted no sitewide holiday sale dates. Most items bought Nov 11–Dec 31 can be returned until Feb 10, 2027 (some categories, like electronics and jewelry, are excluded).</div>
+    
+    <div class="shop"><a class="shopbtn" href="https://shop.tiktok.com/us" target="_blank" rel="noopener">Shop TikTok Shop<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
+  </article>
 <article class="item hold" id="r-tj-maxx">
     <h3><a class="rlink" href="https://hillslist.com/tj-maxx/">TJ Maxx</a></h3><span class="tag hold">Hold</span>
     <div class="sub"><span>Department &amp; Big Box</span><span class="status confirmed">Confirmed</span><span>Checked Dec 8, 2026 · brand email</span><a class="srclink" href="https://tjmaxx.tjx.com/" target="_blank" rel="noopener">Source<span class="sr"> for the TJ Maxx offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
@@ -1221,6 +1239,7 @@ const LINKS = {
   "SharkNinja": "https://www.sharkninja.com/",
   "Sick Science": "https://www.ulta.com/brand/sickscience-labs",
   "Supergoop!": "https://supergoop.com/",
+  "TikTok Shop": "https://shop.tiktok.com/us",
   "TJ Maxx": "https://tjmaxx.tjx.com/",
   "TUMI": "https://www.tumi.com/",
   "Target": "https://www.target.com/",
@@ -1278,7 +1297,7 @@ const MORE = {
   "Beauty": ["Charlotte Tilbury","Kiehl's","Indie Lee","Laura Mercier","NuFACE","Paula's Choice","Perricone MD","Sephora","Sick Science","Supergoop!","Ulta"],
   "Home": ["Brooklinen","The Home Depot","Crate & Barrel","Pottery Barn","Williams Sonoma"],
   "Tech & Appliances": ["Best Buy","SharkNinja"],
-  "Department & Big Box": ["Amazon","Bloomingdale's","Costco","JCPenney","Macy's","Meijer","Nordstrom","Nordstrom Rack","Target","TJ Maxx"],
+  "Department & Big Box": ["Amazon","Bloomingdale's","Costco","JCPenney","Macy's","Meijer","Nordstrom","Nordstrom Rack","Target","TikTok Shop","TJ Maxx"],
   "Sports & Outdoors": ["Academy Sports + Outdoors","Bass Pro Shops"],
   "Kids & Gifts": ["The Noli Shop","Uncommon Goods","Michaels"]
 };
@@ -1505,6 +1524,8 @@ const UPDATES = {
   "Quince": {verdict:"split", status:"confirmed", discount:30, checked:"Dec 12, 2026 · Hillary + retailer site + brand email", source:"https://www.quince.com/end-of-year-sale",
     offer:"Quince's Black Friday deals (its biggest sale ever, with new deals daily) ended Nov 30 at 11:59 p.m. PT. Its site now has an End of Year Sale with markdowns on select items (some with their own dates, like $100 off an at-home laser device through Dec 31); no sitewide discount posted. Quince's Dec 11 email says its app-only Insider Sale is live, up to 30% off, no dates posted. Free shipping and 365-day returns. Order by Dec 16 for free delivery by Dec 24.",
     note:"Split. Buy the End of Year markdowns you love; wait on the rest."},
+  "TikTok Shop": {verdict:"hit", status:"review", discount:0, checked:"Dec 12, 2026 · retailer site", source:"https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894&lang=en",
+    offer:"Prices vary by seller and change daily, and TikTok Shop has posted no sitewide holiday sale dates. Most items bought Nov 11–Dec 31 can be returned until Feb 10, 2027 (some categories, like electronics and jewelry, are excluded)."},
   "TJ Maxx": {note:"Hold. No sale, just everyday prices and new markdowns.", verdict:"hold", status:"confirmed", discount:0, checked:"Dec 8, 2026 · brand email", source:"https://tjmaxx.tjx.com/",
     offer:"No sale or sitewide discount. TJ Maxx's Dec 8 email is about new markdowns and names no discount. Free shipping on $89+ with code SHIP89. Holiday returns are extended."},
   "Parke": {note:"Hold. The sale has ended. Watch for the next drop.", verdict:"hold", status:"review", discount:20, checked:"Dec 2, 2026 · Hillary + retailer site", source:"https://parkeofficial.com/collections/bfcm-sale-2026",
@@ -1611,6 +1632,35 @@ $("#picksGrid").innerHTML = TAKES.filter(t => !t.off && (!t.ends || Date.parse(t
     <div class="call"><b>My call:</b> ${esc(d.pick.call)}</div>
     ${d.pick.url?`<div><a class="shopbtn" href="${esc(d.pick.url)}" target="_blank" rel="noopener">Shop ${esc(d.pick.shop||d.pick.label||d.name)}<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>`:""}
   </article>`).join("");
+
+/* 10 Days to Christmas: Amazon + TikTok Shop picks (Dec 15–24, Eastern).
+   Only picks with a call (v) from Hillary show. from/to: optional ISO times for each pick. */
+const TENDAYS = {start:"2026-12-15T05:00:00Z", end:"2026-12-25T05:00:00Z"};
+const TEN = [
+  {shop:"Amazon", q:"Easy returns into the new year", url:"https://www.amazon.com/", checked:"Dec 12, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy",
+   offer:"Most items bought on Amazon Nov 1–Dec 31 can be returned until Jan 31, 2027. Apple products bought then can be returned until Jan 15, 2027."},
+  {shop:"TikTok Shop", q:"Extended holiday returns", url:"https://shop.tiktok.com/us", checked:"Dec 12, 2026 · retailer site", source:"https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894&lang=en",
+   offer:"Most TikTok Shop items bought Nov 11–Dec 31 can be returned until Feb 10, 2027. Some categories, like electronics and jewelry, are excluded."},
+];
+(() => {
+  const sec = $("#tendays"); if(!sec) return;
+  let preview = false; try { preview = /[?&]preview=10days\b/.test(location.search); } catch(e) {}
+  const live = NOW >= Date.parse(TENDAYS.start) && NOW < Date.parse(TENDAYS.end);
+  const show = TEN.filter(t => (t.v || preview) && (!t.from || Date.parse(t.from) <= NOW) && (!t.to || Date.parse(t.to) > NOW));
+  if(!(live || preview) || !show.length) return;
+  const left = Math.max(0, Math.floor((Date.parse(TENDAYS.end) - NOW) / 864e5));
+  $("#tdCount").textContent = left > 1 ? `${left} days to Christmas` : left === 1 ? "1 day to Christmas" : "Christmas is tomorrow";
+  $("#tdGrid").innerHTML = show.map(t => `
+  <article class="pick">
+    <div class="row"><span class="who">${esc(t.shop)}</span>${t.v?`<span class="tag ${t.v}">${V[t.v]}</span>`:""}</div>
+    <div class="q">${esc(t.q)}</div>
+    <p>${esc(t.offer)}</p>
+    ${t.call?`<div class="call"><b>My call:</b> ${esc(t.call)}</div>`:""}
+    ${t.checked||t.source?`<div class="src">${t.checked?`Checked ${esc(t.checked)}`:""}${t.source?` · <a href="${esc(t.source)}" target="_blank" rel="noopener">Source<span class="sr"> for this ${esc(t.shop)} pick, opens in a new tab</span></a>`:""}</div>`:""}
+    ${t.url?`<div><a class="shopbtn" href="${esc(t.url)}" target="_blank" rel="noopener">Shop ${esc(t.shop)}<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>`:""}
+  </article>`).join("");
+  sec.hidden = false;
+})();
 
 /* floor */
 let verdict = "all", endsOnly = false;
