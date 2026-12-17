@@ -433,7 +433,12 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <li><span class="tag hold">Hold</span> Wait</li>
   </ul>
 </div>
-<section id="today" class="first" aria-labelledby="todayH"><div class="wrap">
+<section id="tendays" class="first" aria-labelledby="tendaysH" hidden><div class="wrap">
+  <div class="sh"><h2 id="tendaysH">Tick Tock, <em>Time to Shop</em></h2><p>My Amazon picks, Dec 15–24.</p></div>
+  <p class="tdcount" id="tdCount" aria-live="polite"></p>
+  <div class="picks" id="tdGrid"></div>
+</div></section>
+<section id="today" aria-labelledby="todayH"><div class="wrap">
   <div class="sh"><h2 id="todayH">Today's <em>strongest deals</em></h2><p>My top calls right now. Every one is a live sale I've checked.</p></div>
   <div class="tops" id="topGrid"></div>
 </div></section>
@@ -470,11 +475,6 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
   <div class="picks" id="picksGrid"></div>
 </div></section>
 
-<section id="tendays" aria-labelledby="tendaysH" hidden><div class="wrap">
-  <div class="sh"><h2 id="tendaysH">Tick Tock, <em>Time to Shop</em></h2><p>My Amazon picks, Dec 15–24.</p></div>
-  <p class="tdcount" id="tdCount" aria-live="polite"></p>
-  <div class="picks" id="tdGrid"></div>
-</div></section>
 
 <section id="bought" aria-labelledby="boughtH"><div class="wrap">
   <div class="sh"><h2 id="boughtH">Already <em>HIT</em></h2><p>Things I didn't wait on. I bought all of these on Black Friday, so prices have changed since.</p></div>
@@ -696,6 +696,13 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hold. The Black Friday deals have ended. Members only.</div>
     <div class="shop"><a class="shopbtn" href="https://www.costco.com/" target="_blank" rel="noopener">Shop Costco<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
+<article class="item hold" id="r-cozy-earth">
+    <h3><a class="rlink" href="https://hillslist.com/cozy-earth/">Cozy Earth</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 17, 2026 · brand email</span><a class="srclink" href="https://cozyearth.com/" target="_blank" rel="noopener">Source<span class="sr"> for the Cozy Earth offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Per Cozy Earth's Dec 15 and Dec 17 emails: up to 30% off, with three days left as of Dec 17 (no exact end date given), plus a free gift on orders of $299+.</div>
+    
+    <div class="shop"><a class="shopbtn" href="https://cozyearth.com/" target="_blank" rel="noopener">Shop Cozy Earth<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
+  </article>
 <article class="item hit" id="r-crate-barrel">
     <h3><a class="rlink" href="https://hillslist.com/crate-and-barrel/">Crate &amp; Barrel</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Home</span><span class="status confirmed">Confirmed</span><span>Checked Dec 16, 2026 · retailer site</span><a class="srclink" href="https://www.crateandbarrel.com/sale/" target="_blank" rel="noopener">Source<span class="sr"> for the Crate &amp; Barrel offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
@@ -724,11 +731,11 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hold. This sale has ended. I'll update my call soon.</div>
     <div class="shop"><a class="shopbtn" href="https://www.everlane.com/" target="_blank" rel="noopener">Shop Everlane<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
-<article class="item hold" id="r-fitflop">
-    <h3><a class="rlink" href="https://hillslist.com/fitflop/">FitFlop</a></h3><span class="tag hold">Hold</span>
+<article class="item hit" id="r-fitflop">
+    <h3><a class="rlink" href="https://hillslist.com/fitflop/">FitFlop</a></h3><span class="tag hit">Hit</span>
     <div class="sub"><span>Shoes</span><span class="status confirmed">Confirmed</span><span>Checked Dec 17, 2026 · brand email</span><a class="srclink" href="https://www.fitflop.com/us/en/shop/sale-all-us" target="_blank" rel="noopener">Source<span class="sr"> for the FitFlop offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
     <div class="off">FitFlop's Black Friday sale has ended. New, per its Dec 17 email: the End of Season Sale, up to 50% off select styles, at fitflop.com only, for a limited time while stocks last, no code or end date given. Free shipping over $129; 15% off for email sign-up.</div>
-    <div class="note">Hold. Up to 50% off select styles in the End of Season Sale. Buy only if your size is there.</div>
+    <div class="note">Hit. Up to 50% off select styles in the End of Season Sale. Buy only if your size is there.</div>
     <div class="shop"><a class="shopbtn" href="https://www.fitflop.com/us/en/" target="_blank" rel="noopener">Shop FitFlop<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
 <article class="item hold" id="r-free-people">
@@ -1074,6 +1081,13 @@ footer .fr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;al
     <div class="note">Hold. The big deals have ended. Still good for gifting.</div>
     <div class="shop"><a class="shopbtn" href="https://www.uncommongoods.com/" target="_blank" rel="noopener">Shop Uncommon Goods<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
   </article>
+<article class="item hold" id="r-under-armour">
+    <h3><a class="rlink" href="https://hillslist.com/under-armour/">Under Armour</a></h3><span class="tag hold">Hold</span>
+    <div class="sub"><span>Activewear</span><span class="status confirmed">Confirmed</span><span>Checked Dec 17, 2026 · brand email</span><a class="srclink" href="https://www.underarmour.com/en-us/" target="_blank" rel="noopener">Source<span class="sr"> for the Under Armour offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
+    <div class="off">Per Under Armour's Dec 17 email: up to 50% off, Dec 6 through Dec 18, at UA.com and in the UA app only (not Factory House or Brand House stores); many styles excluded, and it can't be combined. Also 40% off fleece styles until Dec 18. Free standard shipping on $75+ until Dec 18 at 11:59 a.m. ET.</div>
+    
+    <div class="shop"><a class="shopbtn" href="https://www.underarmour.com/en-us/" target="_blank" rel="noopener">Shop Under Armour<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>
+  </article>
 <article class="item split" id="r-uniqlo">
     <h3><a class="rlink" href="https://hillslist.com/uniqlo/">Uniqlo</a></h3><span class="tag split">Split</span>
     <div class="sub"><span>Apparel</span><span class="status confirmed">Confirmed</span><span>Checked Dec 12, 2026 · retailer site</span><a class="srclink" href="https://www.uniqlo.com/us/en/spl/coupons-and-offers" target="_blank" rel="noopener">Source<span class="sr"> for the Uniqlo offer, opens in a new tab</span> <span aria-hidden="true">↗</span></a></div>
@@ -1192,6 +1206,7 @@ const LINKS = {
   "BÉIS": "https://beistravel.com/",
   "Charlotte Tilbury": "https://www.charlottetilbury.com/us",
   "Coach": "https://www.coach.com/",
+  "Cozy Earth": "https://cozyearth.com/",
   "Coach Outlet": "https://www.coachoutlet.com/",
   "Crate & Barrel": "https://www.crateandbarrel.com/",
   "DSW": "https://www.dsw.com/",
@@ -1249,6 +1264,7 @@ const LINKS = {
   "Ulta": "https://www.ulta.com/",
   "Uncommon Goods": "https://www.uncommongoods.com/",
   "Uniqlo": "https://www.uniqlo.com/us/en/",
+  "Under Armour": "https://www.underarmour.com/en-us/",
   "Williams Sonoma": "https://www.williams-sonoma.com/",
   "lululemon": "https://shop.lululemon.com/"
 };
@@ -1289,13 +1305,13 @@ DEALS.push(
 
 /* Rest of the list: offer details still to be filled in (defaults: Hold) */
 const MORE = {
-  "Activewear": ["ASICS","Adidas","Alo","Nike","lululemon"],
+  "Activewear": ["ASICS","Adidas","Alo","Nike","lululemon","Under Armour"],
   "Apparel": ["Ann Taylor","Anthropologie","Avec Les Filles","Banana Republic","Calvin Klein","Everlane","Free People","Gap","H&M","J.Crew","LOFT","Lulus","Madewell","Mango","NYDJ","Old Navy","Parke","Boem","rag & bone","Spanx","Uniqlo","White House Black Market","Zara"],
   "Underwear & Sleepwear": ["SKIMS","Tommy John"],
   "Bags & Travel": ["Away","BÉIS","Coach","Coach Outlet","Kipling","Marc Jacobs","TUMI"],
   "Shoes": ["DSW","Dolce Vita","FitFlop","HOKA","Naturalizer","New Balance"],
   "Beauty": ["Charlotte Tilbury","Kiehl's","Indie Lee","Laura Mercier","NuFACE","Paula's Choice","Perricone MD","Sephora","Sick Science","Supergoop!","Ulta"],
-  "Home": ["Brooklinen","The Home Depot","Crate & Barrel","Pottery Barn","Williams Sonoma"],
+  "Home": ["Brooklinen","Cozy Earth","The Home Depot","Crate & Barrel","Pottery Barn","Williams Sonoma"],
   "Tech & Appliances": ["Best Buy","SharkNinja"],
   "Department & Big Box": ["Amazon","Bloomingdale's","Costco","JCPenney","Macy's","Meijer","Nordstrom","Nordstrom Rack","Target","TJ Maxx"],
   "Sports & Outdoors": ["Academy Sports + Outdoors","Bass Pro Shops"],
@@ -1308,6 +1324,12 @@ Object.entries(MORE).forEach(([category, names]) => names.forEach(name =>
 const W = "Nov 18, 2026 · retailer site";
 const E = "Nov 18, 2026 · brand email", E17 = "Nov 17, 2026 · brand email", E15 = "Nov 15, 2026 · brand email";
 const UPDATES = {
+  "Under Armour": {ends:"2026-12-19T04:59:00Z", verdict:"hold", status:"confirmed", discount:50, checked:"Dec 17, 2026 · brand email", source:"https://www.underarmour.com/en-us/",
+    offer:"Per Under Armour's Dec 17 email: up to 50% off, Dec 6 through Dec 18, at UA.com and in the UA app only (not Factory House or Brand House stores); many styles excluded, and it can't be combined. Also 40% off fleece styles until Dec 18. Free standard shipping on $75+ until Dec 18 at 11:59 a.m. ET.",
+    note:""},
+  "Cozy Earth": {verdict:"hold", status:"confirmed", discount:30, checked:"Dec 17, 2026 · brand email", source:"https://cozyearth.com/",
+    offer:"Per Cozy Earth's Dec 15 and Dec 17 emails: up to 30% off, with three days left as of Dec 17 (no exact end date given), plus a free gift on orders of $299+.",
+    note:""},
   "Adidas": {ends:"2026-12-03T07:59:00Z", source:"https://www.adidas.com/us/holiday-sale", verdict:"hold", status:"confirmed", discount:50, checked:"Dec 11, 2026 · Hillary + retailer site",
     offer:"adidas' extra 40% off (code CYBER) ran through Dec 2. No sitewide code now. Its site shows a Holiday Gifting Sale, up to 50% off select styles, no code or end date. Member Appreciation Weekend, per adidas' Dec 10 email, is a points-for-rewards event for members, not a price discount.",
     note:"Hit. Extra 40% off with code CYBER, ending tonight."},
@@ -1408,9 +1430,9 @@ const UPDATES = {
   "Banana Republic": {verdict:"hold", status:"review", discount:40, checked:"Dec 16, 2026 · Hillary", source:"https://bananarepublic.gap.com/browse/sale?cid=1014329",
     offer:"No sale running at Banana Republic right now, per Hillary's check on Dec 16. Its earlier offers (up to 40% off select styles and an extra 20% off sale) have ended.",
     note:"Hold. No sale right now."},
-  "FitFlop": {source:"https://www.fitflop.com/us/en/shop/sale-all-us", verdict:"hold", status:"confirmed", discount:50, checked:"Dec 17, 2026 · brand email",
+  "FitFlop": {source:"https://www.fitflop.com/us/en/shop/sale-all-us", verdict:"hit", status:"confirmed", discount:50, checked:"Dec 17, 2026 · brand email",
     offer:"FitFlop's Black Friday sale has ended. New, per its Dec 17 email: the End of Season Sale, up to 50% off select styles, at fitflop.com only, for a limited time while stocks last, no code or end date given. Free shipping over $129; 15% off for email sign-up.",
-    note:"Hold. Up to 50% off select styles in the End of Season Sale. Buy only if your size is there."},
+    note:"Hit. Up to 50% off select styles in the End of Season Sale. Buy only if your size is there."},
   "HOKA": {source:"https://www.hoka.com/en/us/sale/", verdict:"hit", status:"confirmed", discount:20, checked:"Dec 16, 2026 · Hillary + retailer site + brand email",
     offer:"End-of-season sale: sale styles up to 30% off (a few show a bit more), including 20% off the Bondi 9 and other select styles and colors, through Dec 31, prices as marked, while supplies last. The members' 20% off two items ended Dec 8, and the free HOKA run hat with $250+ ended Dec 14. The Rincon 3 is back for a limited run at $99 (was $125). Order by Dec 17 at 11:59 p.m. PT with standard shipping for delivery by Dec 24.",
     note:"Hit."},
