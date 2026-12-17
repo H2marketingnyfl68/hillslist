@@ -296,6 +296,14 @@ h2 em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--hol
 #tendays .tdcount{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#f4ff3a;margin:0 0 14px}
 #tendays .pick .src{font-size:13px;color:var(--mute)}
 #tendays .pick .src a{color:var(--mute)}
+#tendays .tdlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:720px){#tendays .tdlist{grid-template-columns:repeat(2,1fr);column-gap:22px}}
+#tendays .tdlist li{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:3px}
+#tendays .tdlist .lbl{font-size:13px;color:var(--mute)}
+#tendays .tdlist .nm{font-size:16px;color:var(--ink)}
+#tendays .tdlist .pr{font-size:15px;color:#d0cbd9}
+#tendays .tdlist .pr s{color:var(--mute)}
+#tendays .tdlist a{font-size:14px;color:var(--hit)}
 
 /* floor */
 .controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
@@ -1628,6 +1636,19 @@ $("#picksGrid").innerHTML = TAKES.filter(t => !t.off && (!t.ends || Date.parse(t
    Only picks with a call (v) from Hillary show. from/to: optional ISO times for each pick. */
 const TENDAYS = {start:"2026-12-15T05:00:00Z", end:"2026-12-25T05:00:00Z"};
 const TEN = [
+  {shop:"Amazon", v:"hit", special:true, q:"Super Saturday travel deals", from:"2026-12-17T05:00:00Z", to:"2026-12-21T05:00:00Z",
+   offer:"Travel + Leisure's early picks for Amazon's Super Saturday sale, made for holiday travel. Prices may change.",
+   credit:{name:"Travel + Leisure", url:"https://www.travelandleisure.com/amazon-super-saturday-sale-announcement-best-early-deals-2026-12361026"},
+   disclose:"As an Amazon Associate, I earn from qualifying purchases.",
+   items:[
+    {label:"Easiest one-and-done airport outfit", name:"Anrabess 2-piece Lounge Set", price:"$37", was:"$55", url:"https://link.amazon/B0d9uI4HH"},
+    {label:"$7 capsule wardrobe staple", name:"Tnnzeet Long Sleeve Shirt", price:"$7", url:"https://link.amazon/B00FHjmpY"},
+    {label:"Chic winter layer", name:"Cicy Bell Cropped Peacoat", price:"$45", was:"$80", url:"https://link.amazon/B05mUE9Pt"},
+    {label:"If sweatpants and trousers had a baby", name:"Ewedoos Wide-leg Stretchy Trousers", price:"$25", was:"$36", url:"https://link.amazon/B0dGYirhZ"},
+    {label:"Packs as much as a carry-on", name:"Matein Travel Backpack with Shoe Compartment", price:"$34", was:"$56", url:"https://link.amazon/B06xCJT2D"},
+    {label:"Pickpockets don't stand a chance", name:"Topeast Anti-theft Crossbody Bag", price:"$20", was:"$30", url:"https://link.amazon/B0f8VxYSM"},
+    {label:"Outside pockets for in-flight essentials", name:"Bagsmart Weekender Duffel Bag", price:"$22", was:"$30", url:"https://link.amazon/B0hOLxV3W"},
+    {label:"Never run out of charge", name:"Zmmyuluo Portable Charger with Built-in Cables", price:"$21", was:"$33", url:"https://link.amazon/B0aUT758D"}]},
   {shop:"Amazon", q:"Easy returns into the new year", url:"https://www.amazon.com/", checked:"Dec 12, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy",
    offer:"Most items bought on Amazon Nov 1–Dec 31 can be returned until Jan 31, 2027. Apple products bought then can be returned until Jan 15, 2027."},
   {shop:"Amazon", q:"Need it in 30 minutes?", url:"https://www.amazon.com/now/browse", checked:"Dec 16, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery", from:"2026-12-15T05:00:00Z", to:"2027-01-01T05:00:00Z",
@@ -1642,10 +1663,12 @@ const TEN = [
   const left = Math.max(0, Math.floor((Date.parse(TENDAYS.end) - NOW) / 864e5));
   $("#tdCount").textContent = left > 1 ? `${left} days to Christmas` : left === 1 ? "1 day to Christmas" : "Christmas is tomorrow";
   $("#tdGrid").innerHTML = show.map(t => `
-  <article class="pick">
+  <article class="pick${t.special?" special":""}">
     <div class="row"><span class="who">${esc(t.shop)}</span>${t.v?`<span class="tag ${t.v}">${V[t.v]}</span>`:""}</div>
     <div class="q">${esc(t.q)}</div>
     <p>${esc(t.offer)}</p>
+    ${t.items?`<ul class="tdlist">${t.items.map(i => `<li><span class="lbl">${esc(i.label)}</span><span class="nm">${esc(i.name)}</span><span class="pr">${esc(i.price)}${i.was?` <s><span class="sr">originally </span>${esc(i.was)}</s>`:""}</span><a href="${esc(i.url)}" target="_blank" rel="noopener">Shop on Amazon<span class="sr">: ${esc(i.name)} (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>`).join("")}</ul>`:""}
+    ${t.credit?`<div class="src">Picks and prices via <a href="${esc(t.credit.url)}" target="_blank" rel="noopener">${esc(t.credit.name)}<span class="sr"> (opens in a new tab)</span></a>.${t.disclose?` ${esc(t.disclose)}`:""}</div>`:""}
     ${t.call?`<div class="call"><b>My call:</b> ${esc(t.call)}</div>`:""}
     ${t.checked||t.source?`<div class="src">${t.checked?`Checked ${esc(t.checked)}`:""}${t.source?` · <a href="${esc(t.source)}" target="_blank" rel="noopener">Source<span class="sr"> for this ${esc(t.shop)} pick, opens in a new tab</span></a>`:""}</div>`:""}
     ${t.url?`<div><a class="shopbtn" href="${esc(t.url)}" target="_blank" rel="noopener">Shop ${esc(t.shop)}<span class="sr"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></div>`:""}
