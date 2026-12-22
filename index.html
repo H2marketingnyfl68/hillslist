@@ -1657,37 +1657,7 @@ $("#picksGrid").innerHTML = TAKES.filter(t => !t.off && (!t.ends || Date.parse(t
 /* Tick Tock, Time to Shop: Amazon picks (Dec 15–24, Eastern).
    Only picks with a call (v) from Hillary show. from/to: optional ISO times for each pick. */
 const TENDAYS = {start:"2026-12-15T05:00:00Z", end:"2026-12-25T05:00:00Z"};
-const TEN = [
-  {shop:"Amazon", v:"hit", special:true, q:"Super Saturday travel deals", from:"2026-12-17T05:00:00Z", to:"2026-12-21T05:00:00Z",
-   offer:"Travel + Leisure's early picks for Amazon's Super Saturday sale, made for holiday travel. Prices may change.",
-   credit:{name:"Travel + Leisure", url:"https://www.travelandleisure.com/amazon-super-saturday-sale-announcement-best-early-deals-2026-12361026"},
-   disclose:"As an Amazon Associate, I earn from qualifying purchases.",
-   items:[
-    {label:"Easiest one-and-done airport outfit", name:"Anrabess 2-piece Lounge Set", price:"$37", was:"$55", url:"https://link.amazon/B0d9uI4HH"},
-    {label:"$7 capsule wardrobe staple", name:"Tnnzeet Long Sleeve Shirt", price:"$7", url:"https://link.amazon/B00FHjmpY"},
-    {label:"Chic winter layer", name:"Cicy Bell Cropped Peacoat", price:"$45", was:"$80", url:"https://link.amazon/B05mUE9Pt"},
-    {label:"If sweatpants and trousers had a baby", name:"Ewedoos Wide-leg Stretchy Trousers", price:"$25", was:"$36", url:"https://link.amazon/B0dGYirhZ"},
-    {label:"Podiatrist-loved versatile sneakers", name:"Dr. Scholl's Time Off Sneakers", price:"$69", was:"$110", url:"https://link.amazon/B0039ccM0"},
-    {label:"Packs as much as a carry-on", name:"Matein Travel Backpack with Shoe Compartment", price:"$34", was:"$56", url:"https://link.amazon/B0aO5KTK0"},
-    {label:"The carry-on we swear by", name:"Samsonite Freeform Hardside Carry-on", price:"$120", was:"$220", url:"https://link.amazon/B07D9wJVj"},
-    {label:"Pickpockets don't stand a chance", name:"Topeast Anti-theft Crossbody Bag", price:"$20", was:"$30", url:"https://link.amazon/B0f8VxYSM"},
-    {label:"Outside pockets for in-flight essentials", name:"Bagsmart Weekender Duffel Bag", price:"$22", was:"$30", url:"https://link.amazon/B0hOLxV3W"},
-    {label:"Never run out of charge", name:"Zmmyuluo Portable Charger with Built-in Cables", price:"$21", was:"$33", url:"https://link.amazon/B0aUT758D"}]},
-  {shop:"Amazon", v:"hit", q:"Easy returns into the new year", url:"https://www.amazon.com/", checked:"Dec 12, 2026 · retailer site", source:"https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy",
-   offer:"Most items bought on Amazon Nov 1–Dec 31 can be returned until Jan 31, 2027. Apple products bought then can be returned until Jan 15, 2027."},
-  {shop:"Amazon", v:"hit", q:"Need it in 30 minutes?", url:"https://www.amazon.com/now/browse", checked:"Dec 16, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery", from:"2026-12-15T05:00:00Z", to:"2027-01-01T05:00:00Z",
-   offer:"Through the end of the year, Prime members get free Amazon Now 30-minute delivery on orders over $25 in most areas (normally $3.99 an order with Prime). It's in more than 300 cities and towns in 18 states, with groceries, electronics, beauty, toys and more."},
-  {shop:"Amazon", v:"hit", q:"Same-day delivery through Christmas Eve", url:"https://www.amazon.com/", checked:"Dec 19, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals", from:"2026-12-19T05:00:00Z", to:"2026-12-25T05:00:00Z",
-   offer:"Amazon Same-Day Delivery runs through Christmas Eve in more than 10,000 U.S. cities and towns. Look for \"Arrives before Christmas\" on the item."},
-  {shop:"Amazon", v:"hit", q:"Half-price holiday movies", url:"https://www.amazon.com/", checked:"Dec 18, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals", from:"2026-12-18T05:00:00Z", to:"2026-12-26T05:00:00Z",
-   offer:"Holiday movies are half price on Prime Video, Dec 18–25. An easy movie night once the gifts are wrapped."},
-  {shop:"Amazon", v:"hit", q:"Amazon's own last-minute gift list", url:"https://www.amazon.com/", checked:"Dec 20, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/last-minute-christmas-gifts-amazon-2026", from:"2026-12-20T05:00:00Z", to:"2026-12-25T05:00:00Z",
-   offer:"Amazon's Dec 17 list of last-minute gifts for her, him, kids, hosts and tech lovers, plus stocking stuffers, from the UGG Ultra Mini boot and Shark FlexStyle to a Kindle Paperwhite and Magna-Tiles. No prices listed; look for \"Arrives before Christmas\" on the item."},
-  {shop:"Amazon", v:"hit", q:"E-gift cards, even on Christmas Eve", url:"https://www.amazon.com/", checked:"Dec 20, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/last-minute-christmas-gifts-amazon-2026", from:"2026-12-21T05:00:00Z", to:"2026-12-25T05:00:00Z",
-   offer:"Amazon e-gift cards arrive in minutes by email or text, including on Christmas Eve. The easy answer once shipping runs out."},
-  {shop:"Amazon", v:"hit", q:"Delivery in as little as an hour", url:"https://www.amazon.com/", checked:"Dec 21, 2026 · Amazon news", source:"https://www.aboutamazon.com/news/retail/amazon-holiday-delivery", from:"2026-12-21T05:00:00Z", to:"2026-12-25T05:00:00Z",
-   offer:"In a growing number of cities, more than 90,000 items can arrive in 1 or 3 hours, and Prime Same-Day Delivery is free on qualifying orders over $25. Order early on Christmas Eve, and look for \"Arrives before Christmas\" on the item."},
-];
+const TEN = [];
 (() => {
   const sec = $("#tendays"); if(!sec) return;
   let preview = false; try { preview = /[?&]preview=10days\b/.test(location.search); } catch(e) {}
