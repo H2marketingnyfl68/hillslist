@@ -98,8 +98,8 @@ ${d.offer ? `<meta name="robots" content="index, follow, max-image-preview:large
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${SITE}/og.png?v=8">
-<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? The Holiday Edit, at hillslist.com">
+<meta property="og:image" content="${SITE}/og.png?v=9">
+<meta property="og:image:alt" content="Hill's List: Hit, Split or Hold? The Year-End Blowout, at hillslist.com">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Hillary Herskowitz">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
